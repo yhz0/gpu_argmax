@@ -1,0 +1,4 @@
+# build artifacts (rebuild with `make`)
+bench_twosd
+bench_twosd_check
+*.o
