@@ -7,9 +7,16 @@
 set -e
 
 # Configuration
-PROJECT_ROOT="/home/zhangyih/gpu_argmax"
+# Auto-detect the gpu_argmax project root as the parent dir of this script (scripts/..)
+PROJECT_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 RESULTS_DIR="scaling_results_$(date +%Y%m%d_%H%M%S)"
-C_BINARY="$PROJECT_ROOT/reference_implementation/argmax_benchmark"
+# C baseline = the CPLEX-free twoSD argmax harness (see benchmarks/twosd_argmax/README.md)
+C_BINARY="$PROJECT_ROOT/benchmarks/twosd_argmax/bench_twosd"
+
+# Build the C baseline harness if missing (gcc + make + libm only; no CPLEX)
+if [ ! -x "$C_BINARY" ]; then
+    make -C "$PROJECT_ROOT/benchmarks/twosd_argmax"
+fi
 
 # Create results directory
 mkdir -p "$RESULTS_DIR"
@@ -120,14 +127,14 @@ main() {
         fi
     done
     
-    # Test PyTorch CPU (K=0 to K=10, max N=102,400)  
+    # Test PyTorch CPU (K=0 to K=11, max N=204,800)
     log "\n=== Testing PyTorch CPU Implementation ==="
-    for k in {0..10}; do
+    for k in {0..11}; do
         read n m <<< $(calc_params $k)
-        if [ $n -le 200000 ]; then
+        if [ $n -le 204800 ]; then
             test_pytorch "cpu" $k $n $m
         else
-            log "Skipping PyTorch CPU K=$k (N=$n > 200,000 limit)"
+            log "Skipping PyTorch CPU K=$k (N=$n > 204,800 limit)"
             break
         fi
     done

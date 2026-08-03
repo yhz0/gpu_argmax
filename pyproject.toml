@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
     "numpy",
-    "gurobipy",
+    "gurobipy>=13.0",
     "scipy",
     "h5py",
     "cachetools",
@@ -20,6 +20,11 @@ cpu = [
 ]
 cu126 = [
   "torch>=2.3.0",
+]
+# Figure-generation only (Table 1 scaling plot, SSN KDE); install with: uv sync --extra plot
+plot = [
+  "matplotlib>=3.8",
+  "seaborn>=0.13",
 ]
 
 [tool.uv]

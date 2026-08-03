@@ -684,12 +684,41 @@ class BendersSolver:
                 self.logger.info("Reached maximum iterations.")
 
         self.logger.info("--- Benders Decomposition Loop Finished ---")
-        
+
+        # Persist the final incumbent x̄ so downstream tools can reuse it
+        # (e.g. scripts/eval_q_distribution.py for the Figure 2 SSN KDE).
+        self._save_incumbent()
+
         # Validate the incumbent solution
         if self.config.get('enable_validation', True):
             self._validate_incumbent_solution()
-        
+
         self.cleanup()
+
+    def _save_incumbent(self):
+        """Persist the final incumbent x̄ to HDF5.
+
+        Reuses the same dataset path build_saa.py writes (``/solution/primal/x``) so the
+        same loader works for both the SAA optimum and this refined Benders incumbent.
+        Output path comes from the optional config key ``incumbent_output_h5``
+        (default ``<problem_name>_incumbent.h5`` in the working directory). Consumed by
+        scripts/eval_q_distribution.py to regenerate Figure 2.
+        """
+        if self.x_incumbent is None:
+            self.logger.warning("No incumbent solution to save; skipping HDF5 dump.")
+            return
+        problem_name = getattr(self.reader, 'problem_name', 'unknown')
+        out_path = self.config.get('incumbent_output_h5', f"{problem_name}_incumbent.h5")
+        try:
+            x = np.asarray(self.x_incumbent, dtype=np.float64)
+            with h5py.File(out_path, 'w') as hf:
+                dset = hf.create_dataset('/solution/primal/x', data=x)
+                dset.attrs['problem_name'] = problem_name
+                dset.attrs['source'] = 'incumbent_benders'
+                dset.attrs['num_vars'] = x.shape[0]
+            self.logger.info(f"Saved incumbent x̄ ({x.shape[0]} vars) to {out_path}")
+        except Exception as e:
+            self.logger.error(f"Failed to save incumbent to {out_path}: {e}", exc_info=True)
 
     def cleanup(self):
         """

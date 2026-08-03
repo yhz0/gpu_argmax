@@ -178,3 +178,6 @@ pyrightconfig.json
 # Exclude data files and intermediate description files.
 *.h5
 combined_docstrings.txt
+
+# Local C benchmark build artifact (rebuild with `make -C benchmarks`).
+benchmarks/argmax_benchmark

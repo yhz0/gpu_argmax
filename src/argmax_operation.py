@@ -5,6 +5,7 @@ import hashlib
 import time
 import math
 import logging
+import warnings
 from typing import Tuple, Optional, Union, TYPE_CHECKING
 from cachetools import LRUCache
 # from memory_monitor import MemoryMonitor # TODO: remove after debugging
@@ -166,24 +167,34 @@ class ArgmaxOperation:
         self.r_sparse_indices_gpu = torch.from_numpy(self.r_sparse_indices_cpu).to(dtype=torch.long, device=self.device) # LongTensor for indexing
         self.short_delta_r_gpu = torch.zeros((MAX_OMEGA, self.R_SPARSE_LEN), dtype=torch_dtype, device=self.device)
 
-        # --- Calculate C_gpu_fp64_transpose (Transpose of C, float64) ---
-        CT_csr64 = C.transpose().tocsr().astype(np.float64, copy=False)
+        # --- Build C as sparse CSR tensors (fp64 transpose + fp32) ---
+        # torch.sparse_csr_tensor emits a benign "Sparse CSR tensor support is in beta
+        # state" UserWarning; scope-suppress it so test/benchmark logs stay clean.
+        with warnings.catch_warnings():
+            warnings.filterwarnings(
+                "ignore",
+                message=".*[Ss]parse CSR.*",
+                category=UserWarning,
+            )
 
-        self.C_gpu_fp64_transpose = torch.sparse_csr_tensor(
-            torch.from_numpy(CT_csr64.indptr).long().to(self.device),
-            torch.from_numpy(CT_csr64.indices).long().to(self.device),
-            torch.from_numpy(CT_csr64.data).to(dtype=torch.float64, device=self.device),
-            size=CT_csr64.shape, dtype=torch.float64, device=self.device
-        )
+            # --- Calculate C_gpu_fp64_transpose (Transpose of C, float64) ---
+            CT_csr64 = C.transpose().tocsr().astype(np.float64, copy=False)
 
-        # --- Original code for C_gpu (float32 CSR) ---
-        C_csr32 = C.astype(np.float32, copy=False)
-        self.C_gpu = torch.sparse_csr_tensor(
-            torch.from_numpy(C_csr32.indptr).long().to(self.device),
-            torch.from_numpy(C_csr32.indices).long().to(self.device),
-            torch.from_numpy(C_csr32.data).to(dtype=torch.float32, device=self.device),
-            size=C_csr32.shape, dtype=torch.float32, device=self.device
-        )
+            self.C_gpu_fp64_transpose = torch.sparse_csr_tensor(
+                torch.from_numpy(CT_csr64.indptr).long().to(self.device),
+                torch.from_numpy(CT_csr64.indices).long().to(self.device),
+                torch.from_numpy(CT_csr64.data).to(dtype=torch.float64, device=self.device),
+                size=CT_csr64.shape, dtype=torch.float64, device=self.device
+            )
+
+            # --- Original code for C_gpu (float32 CSR) ---
+            C_csr32 = C.astype(np.float32, copy=False)
+            self.C_gpu = torch.sparse_csr_tensor(
+                torch.from_numpy(C_csr32.indptr).long().to(self.device),
+                torch.from_numpy(C_csr32.indices).long().to(self.device),
+                torch.from_numpy(C_csr32.data).to(dtype=torch.float32, device=self.device),
+                size=C_csr32.shape, dtype=torch.float32, device=self.device
+            )
 
         # Data requirements for optimality check 
         # Let z = [y, s] where s is the slack variables s>=0
