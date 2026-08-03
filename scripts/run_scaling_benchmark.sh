@@ -13,8 +13,14 @@ RESULTS_DIR="scaling_results_$(date +%Y%m%d_%H%M%S)"
 # C baseline = the CPLEX-free twoSD argmax harness (see benchmarks/twosd_argmax/README.md)
 C_BINARY="$PROJECT_ROOT/benchmarks/twosd_argmax/bench_twosd"
 
-# Build the C baseline harness if missing (gcc + make + libm only; no CPLEX)
-if [ ! -x "$C_BINARY" ]; then
+if [ "${1:-}" != "--column" ] || ! [[ "${2:-}" =~ ^(c|cpu|gpu|all)$ ]]; then
+    echo "Usage: $0 --column {c|cpu|gpu|all}" >&2
+    exit 2
+fi
+COLUMN="$2"
+
+# Build the C baseline harness only when its column was requested.
+if [[ "$COLUMN" == "c" || "$COLUMN" == "all" ]] && [ ! -x "$C_BINARY" ]; then
     make -C "$PROJECT_ROOT/benchmarks/twosd_argmax"
 fi
 
@@ -116,32 +122,36 @@ main() {
     fi
     
     # Test canonical twoSD C baseline with five repetitions at every measured size
-    # (K=0 to K=10, max N=102,400). Larger C values are extrapolated separately.
-    log "\n=== Testing C Reference Implementation ==="
-    for k in {0..10}; do
-        read n m <<< $(calc_params $k)
-        if [ $n -le 102400 ]; then
-            test_c_reference $k $n $m
-        else
-            log "Skipping C Reference K=$k (N=$n > 102,400 measured limit)"
-            break
-        fi
-    done
+    # (K=0 to K=11, max N=204,800). This runner records measured values only.
+    if [[ "$COLUMN" == "c" || "$COLUMN" == "all" ]]; then
+        log "\n=== Testing C Reference Implementation ==="
+        for k in {0..11}; do
+            read n m <<< $(calc_params $k)
+            if [ $n -le 204800 ]; then
+                test_c_reference $k $n $m
+            else
+                log "Skipping C Reference K=$k (N=$n > 204,800 measured limit)"
+                break
+            fi
+        done
+    fi
     
-    # Test PyTorch CPU (K=0 to K=11, max N=204,800)
-    log "\n=== Testing PyTorch CPU Implementation ==="
-    for k in {0..11}; do
-        read n m <<< $(calc_params $k)
-        if [ $n -le 204800 ]; then
-            test_pytorch "cpu" $k $n $m
-        else
-            log "Skipping PyTorch CPU K=$k (N=$n > 204,800 limit)"
-            break
-        fi
-    done
+    # Test PyTorch CPU (K=0 to K=14, max N=1,638,400)
+    if [[ "$COLUMN" == "cpu" || "$COLUMN" == "all" ]]; then
+        log "\n=== Testing PyTorch CPU Implementation ==="
+        for k in {0..14}; do
+            read n m <<< $(calc_params $k)
+            if [ $n -le 1638400 ]; then
+                test_pytorch "cpu" $k $n $m
+            else
+                log "Skipping PyTorch CPU K=$k (N=$n > 1,638,400 limit)"
+                break
+            fi
+        done
+    fi
     
     # Test PyTorch GPU (K=0 to K=14, max N=1,638,400)
-    if command -v nvidia-smi &> /dev/null; then
+    if [[ "$COLUMN" == "gpu" || "$COLUMN" == "all" ]] && command -v nvidia-smi &> /dev/null; then
         log "\n=== Testing PyTorch GPU Implementation ==="
         for k in {0..14}; do
             read n m <<< $(calc_params $k)
@@ -152,7 +162,7 @@ main() {
                 break
             fi
         done
-    else
+    elif [[ "$COLUMN" == "gpu" || "$COLUMN" == "all" ]]; then
         log "\n=== Skipping PyTorch GPU (NVIDIA GPU not available) ==="
     fi
     
