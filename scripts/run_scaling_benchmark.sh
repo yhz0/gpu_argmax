@@ -9,15 +9,18 @@ set -e
 # Configuration
 # Auto-detect the gpu_argmax project root as the parent dir of this script (scripts/..)
 PROJECT_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-RESULTS_DIR="scaling_results_$(date +%Y%m%d_%H%M%S)"
+RESULTS_DIR="$PWD/scaling_results_$(date +%Y%m%d_%H%M%S)"
 # C baseline = the CPLEX-free twoSD argmax harness (see benchmarks/twosd_argmax/README.md)
 C_BINARY="$PROJECT_ROOT/benchmarks/twosd_argmax/bench_twosd"
 
-if [ "${1:-}" != "--column" ] || ! [[ "${2:-}" =~ ^(c|cpu|gpu|all)$ ]]; then
-    echo "Usage: $0 --column {c|cpu|gpu|all}" >&2
+if { [ "$#" -ne 2 ] && [ "$#" -ne 4 ]; } || \
+   [ "${1:-}" != "--column" ] || ! [[ "${2:-}" =~ ^(c|cpu|gpu|all)$ ]] || \
+   { [ "$#" -eq 4 ] && { [ "${3:-}" != "--max-k" ] || ! [[ "${4:-}" =~ ^[0-9]+$ ]]; }; }; then
+    echo "Usage: $0 --column {c|cpu|gpu|all} [--max-k K]" >&2
     exit 2
 fi
 COLUMN="$2"
+MAX_K="${4:-}"
 
 # Build the C baseline harness only when its column was requested.
 if [[ "$COLUMN" == "c" || "$COLUMN" == "all" ]] && [ ! -x "$C_BINARY" ]; then
@@ -42,6 +45,14 @@ calc_params() {
     local n=$((100 * (2**k)))
     local m=$((n / 10))
     echo "$n $m"
+}
+
+last_k() {
+    if [ -n "$MAX_K" ] && [ "$MAX_K" -lt "$1" ]; then
+        echo "$MAX_K"
+    else
+        echo "$1"
+    fi
 }
 
 # Test C Reference implementation
@@ -130,7 +141,7 @@ main() {
     # (K=0 to K=11, max N=204,800). This runner records measured values only.
     if [[ "$COLUMN" == "c" || "$COLUMN" == "all" ]]; then
         log "\n=== Testing C Reference Implementation ==="
-        for k in {0..11}; do
+        for k in $(seq 0 "$(last_k 11)"); do
             read n m <<< $(calc_params $k)
             if [ $n -le 204800 ]; then
                 test_c_reference $k $n $m
@@ -144,7 +155,7 @@ main() {
     # Test PyTorch CPU (K=0 to K=14, max N=1,638,400)
     if [[ "$COLUMN" == "cpu" || "$COLUMN" == "all" ]]; then
         log "\n=== Testing PyTorch CPU Implementation ==="
-        for k in {0..14}; do
+        for k in $(seq 0 "$(last_k 14)"); do
             read n m <<< $(calc_params $k)
             if [ $n -le 1638400 ]; then
                 test_pytorch "cpu" $k $n $m
@@ -158,7 +169,7 @@ main() {
     # Test PyTorch GPU (K=0 to K=14, max N=1,638,400)
     if [[ "$COLUMN" == "gpu" || "$COLUMN" == "all" ]] && command -v nvidia-smi &> /dev/null; then
         log "\n=== Testing PyTorch GPU Implementation ==="
-        for k in {0..14}; do
+        for k in $(seq 0 "$(last_k 14)"); do
             read n m <<< $(calc_params $k)
             if [ $n -le 2000000 ]; then
                 test_pytorch "cuda" $k $n $m
