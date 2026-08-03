@@ -176,7 +176,7 @@ static void run_timing(int N, int M, int reps) {
     double avg_ms = total_ms / reps;
     double thrpt  = ((double) N * reps * 1000.0) / total_ms;
     printf("\nResults:\n");
-    printf("  Average time: %.2f ms\n", avg_ms);          /* greppable by run_scaling_benchmark.sh */
+    printf("  Average time: %.2f ms\n", avg_ms);          /* parsed by run_scaling_benchmark.py */
     printf("  Total time: %.2f ms\n", total_ms);
     printf("  Throughput: %.0f scenarios/sec\n", thrpt);
     printf("  Argmax operations: %ld\n", (long) N * reps);

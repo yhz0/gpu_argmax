@@ -1,9 +1,9 @@
 #!/usr/bin/env python
 """Plot the argmax scaling benchmark (manuscript Table 1) as a log-log time-vs-N figure.
 
-Reads the *long-format* CSV produced by ``scripts/run_scaling_benchmark.sh``:
+Reads the *long-format* CSV produced by ``scripts/run_scaling_benchmark.py``:
 
-    Implementation,Device,K,N,M,Time_ms,Std_ms,Status,Notes
+    Implementation,Device,N,M,Time_ms,Std_ms
 
 with one row per (implementation, device, problem size). Three series are expected:
 ``C Reference / CPU``, ``PyTorch (Full) / CPU`` and ``PyTorch (Full) / CUDA``.

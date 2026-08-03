@@ -64,5 +64,5 @@ honest) GPU speedup — never a strawman of the baseline.
 ## Status
 
 This directory is the definitive C baseline for the revision and is wired into
-`../../scripts/run_scaling_benchmark.sh`. The older `benchmarks/argmax.c` micro-kernel and its
+`../../scripts/run_scaling_benchmark.py`. The older `benchmarks/argmax.c` micro-kernel and its
 pre-revision results are not used. The definitive Table 1 campaign must still be run on Karush.
