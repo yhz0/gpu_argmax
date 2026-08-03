@@ -58,8 +58,8 @@ test_c_reference() {
         return
     fi
     
-    # Run without timeout
-    if "$C_BINARY" "$n" "$m" 5 > "c_output_k${k}.txt" 2>&1; then
+    if /usr/bin/time -v -o "c_resources_k${k}.txt" \
+        "$C_BINARY" "$n" "$m" 5 > "c_output_k${k}.txt" 2>&1; then
         # Parse output for timing
         local avg_time=$(grep "Average time:" "c_output_k${k}.txt" | awk '{print $3}')
         if [ -n "$avg_time" ]; then
@@ -85,8 +85,13 @@ test_pytorch() {
     log "Testing PyTorch $device: K=$k, N=$n, M=$m"
     
     cd "$PROJECT_ROOT"
+
+    local time_args=()
+    if [ "$device" = "cpu" ]; then
+        time_args=(/usr/bin/time -v -o "$RESULTS_DIR/pytorch_cpu_resources_k${k}.txt")
+    fi
     
-    if python run.py benchmark --n "$n" --m "$m" --device "$device" > "$RESULTS_DIR/pytorch_${device}_k${k}.txt" 2>&1; then
+    if "${time_args[@]}" python run.py benchmark --n "$n" --m "$m" --device "$device" > "$RESULTS_DIR/pytorch_${device}_k${k}.txt" 2>&1; then
         # Parse output for full method timing 
         local core_time=$(grep "Full method:" "$RESULTS_DIR/pytorch_${device}_k${k}.txt" | awk -F'±' '{print $1}' | awk '{print $NF}')
         local core_std=$(grep "Full method:" "$RESULTS_DIR/pytorch_${device}_k${k}.txt" | awk -F'±' '{print $2}' | awk '{print $1}')
@@ -171,6 +176,7 @@ main() {
     log "  - scaling_results.csv: Main results table"
     log "  - benchmark.log: Detailed execution log"
     log "  - *_output_k*.txt: Individual test outputs"
+    log "  - *_resources_k*.txt: CPU utilization and peak RAM"
     
     # Generate summary
     log "\n=== Results Summary ==="
