@@ -2,6 +2,7 @@ import os
 import time
 import numpy as np
 import torch
+import psutil
 import argparse
 import sys
 
@@ -43,6 +44,10 @@ def run_benchmark(N: int, M: int, DEVICE: str):
         print(f"\nError: Could not load SMPS files. Make sure the 'smps_data/ssn' directory is accessible.")
         print(f"Details: {e}")
         return
+
+    if DEVICE == 'cuda':
+        # Track all PyTorch-managed allocations made by the argmax operation.
+        torch.cuda.reset_peak_memory_stats()
 
     # 2. Initialize ArgmaxOperation
     # ============================================
@@ -103,6 +108,16 @@ def run_benchmark(N: int, M: int, DEVICE: str):
     # ============================================
     print(f"[{time.strftime('%H:%M:%S')}] Skipping finalization (using fake bases for fast argmax only)...")
 
+    process = psutil.Process()
+    cpu_affinity = process.cpu_affinity() if hasattr(process, 'cpu_affinity') else []
+    print(f"PyTorch intra-op threads: {torch.get_num_threads()}")
+    print(f"PyTorch inter-op threads: {torch.get_num_interop_threads()}")
+    print(f"Process threads before timed region: {process.num_threads()}")
+    if cpu_affinity:
+        print(f"Process CPU affinity: {len(cpu_affinity)} logical CPUs")
+    print("PyTorch parallel configuration:")
+    print(torch.__config__.parallel_info())
+
     # 6. Run and time the methods
     # ============================================
     # Generate a random first-stage decision vector 'x'
@@ -110,7 +125,7 @@ def run_benchmark(N: int, M: int, DEVICE: str):
     x_vector = np.random.rand(x_dim).astype(np.float32)
     
     # Number of benchmark runs for statistical reliability
-    NUM_RUNS = 10
+    NUM_RUNS = 5
     print(f"\n[{time.strftime('%H:%M:%S')}] Running {NUM_RUNS} benchmark iterations...")
 
     # --- Benchmark find_optimal_basis_fast (Full Method) ---
@@ -133,7 +148,19 @@ def run_benchmark(N: int, M: int, DEVICE: str):
     
     avg_time_full = np.mean(times_full)
     std_time_full = np.std(times_full)
+    process_threads = process.num_threads()
+
+    peak_cuda_allocated_mib = None
+    peak_cuda_reserved_mib = None
+    if DEVICE == 'cuda':
+        peak_cuda_allocated_mib = torch.cuda.max_memory_allocated() / (1024 ** 2)
+        peak_cuda_reserved_mib = torch.cuda.max_memory_reserved() / (1024 ** 2)
+
     print(f"[{time.strftime('%H:%M:%S')}] Full method: {avg_time_full:.2f} ± {std_time_full:.2f} ms")
+    print(f"Process threads after timed region: {process_threads}")
+    if DEVICE == 'cuda':
+        print(f"CUDA peak memory allocated: {peak_cuda_allocated_mib:.2f} MiB")
+        print(f"CUDA peak memory reserved: {peak_cuda_reserved_mib:.2f} MiB")
 
     # Return structured results for external processing
     return {
@@ -142,4 +169,8 @@ def run_benchmark(N: int, M: int, DEVICE: str):
         'M': M,
         'full_method_avg_ms': avg_time_full,
         'full_method_std_ms': std_time_full,
+        'process_threads': process_threads,
+        'cpu_affinity_count': len(cpu_affinity),
+        'peak_cuda_allocated_mib': peak_cuda_allocated_mib,
+        'peak_cuda_reserved_mib': peak_cuda_reserved_mib,
     }
