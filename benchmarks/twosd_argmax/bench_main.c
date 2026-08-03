@@ -15,7 +15,7 @@
  * Usage:  ./bench_twosd N M [reps]
  *         ./bench_twosd --dump N M [reps]   (deterministic; feeds check_argmax.py)
  *
- * SSN-shaped constants match gpu_argmax/benchmarks/argmax.c: rows(m2)=175, K=86.
+ * SSN-shaped constants match the PyTorch SSN benchmark: rows(m2)=175, K=86.
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -70,7 +70,7 @@ static void setup(Bench *b, int N, int M) {
     b->coord->rvbOmRows = (intvec) calloc(K_RV + 1, sizeof(int));
     b->coord->rvRows    = (intvec) calloc(K_RV + 1, sizeof(int));
     for (j = 1; j <= K_RV; j++) {
-        int row = M2_ROWS - K_RV + j;          /* contiguous tail rows, like argmax.c:43 */
+        int row = M2_ROWS - K_RV + j;          /* contiguous stochastic tail rows */
         b->coord->rvbOmRows[j] = row;
         b->coord->rvRows[j]    = row;
     }

@@ -115,14 +115,15 @@ main() {
         log "  GPU: Not available"
     fi
     
-    # Test C Reference (K=0 to K=7, max N=12,800)
+    # Test canonical twoSD C baseline with five repetitions at every measured size
+    # (K=0 to K=10, max N=102,400). Larger C values are extrapolated separately.
     log "\n=== Testing C Reference Implementation ==="
-    for k in {0..7}; do
+    for k in {0..10}; do
         read n m <<< $(calc_params $k)
-        if [ $n -le 20000 ]; then
+        if [ $n -le 102400 ]; then
             test_c_reference $k $n $m
         else
-            log "Skipping C Reference K=$k (N=$n > 20,000 limit)"
+            log "Skipping C Reference K=$k (N=$n > 102,400 measured limit)"
             break
         fi
     done

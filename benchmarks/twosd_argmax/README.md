@@ -1,4 +1,4 @@
-# twoSD argmax micro-benchmark (honest C baseline for Table 1)
+# Canonical twoSD C argmax baseline for Table 1
 
 A standalone, **CPLEX-free** benchmark that times the *real* USC `twoSD` argmax — the
 same operation the PyTorch benchmark times — so that Table 1's "C baseline" reflects
@@ -25,7 +25,7 @@ make check                                         # bench_twosd_check (-O0, IEE
 ```
 
 `gcc` + `make` + Python/NumPy only. No GPU, no CPLEX, no Gurobi. SSN-shaped constants
-(`m_2 = 175`, `K = 86`) match `../argmax.c` and the PyTorch SSN benchmark.
+(`m_2 = 175`, `K = 86`) match the PyTorch SSN benchmark.
 
 ## Provenance & license
 
@@ -49,10 +49,8 @@ honest) GPU speedup — never a strawman of the baseline.
    pool once per rep *inside* the timed region, mirroring PyTorch computing its constant
    (`active_pi @ h_bar`, `Cx`) once per call. It is O(M·cntCcols), negligible vs the dominant
    O(M·N·K), but never hoisted out.
-3. **Warm-reuse timing matches PyTorch, not `argmax.c`.** The pool and scenario buffers are
-   built once and reused across reps (as PyTorch reuses resident tensors), so reps measure the
-   steady-state kernel. This differs from `../argmax.c`, which regenerates data and pays a cold
-   cache every rep — **do not naively compare the two C numbers** without accounting for this.
+3. **Warm-reuse timing matches PyTorch.** The pool and scenario buffers are built once and reused
+   across reps (as PyTorch reuses resident tensors), so reps measure the steady-state kernel.
 4. **δ is rebuilt every call by design.** This measures "argmax a *fresh* batch of N scenarios,"
    exactly matching PyTorch recomputing `scenario @ pi^T` each call. The M·N `expandVector` /
    `vXvSparse` operations equal what production twoSD's `calcDelta` does to build δ — faithful,
@@ -63,13 +61,8 @@ honest) GPU speedup — never a strawman of the baseline.
    (`calcLambda`/`calcSigma`/`newBasisType`); those costs lie outside *both* timed regions. This
    benchmarks the **argmax step** — the key part of an SD iteration — not a full iteration
    (LRU eviction, dual selection, cut calculation are excluded on both sides).
-6. **Precision.** twoSD is inherently `double`; the PyTorch benchmark is `float32` (which favors
-   PyTorch on memory bandwidth). The `check_argmax.py` gate is double-vs-double and validates the
-   *math*, not the float32 path. The float64-PyTorch apples-to-apples column and the Table 1
-   precision caption are produced in the later EXP pass on the GPU machine.
-
 ## Status
 
-Local build + smoke + correctness only. Not yet wired into `../../scripts/run_scaling_benchmark.sh`
-(PROJECT_ROOT auto-detect + new `C_BINARY` path) and not yet swept for the full Table 1 — those are
-the EXP-campaign steps.
+This directory is the definitive C baseline for the revision and is wired into
+`../../scripts/run_scaling_benchmark.sh`. The older `benchmarks/argmax.c` micro-kernel and its
+pre-revision results are not used. The definitive Table 1 campaign must still be run on Karush.

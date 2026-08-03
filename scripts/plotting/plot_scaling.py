@@ -8,9 +8,8 @@ Reads the *long-format* CSV produced by ``scripts/run_scaling_benchmark.sh``:
 with one row per (implementation, device, problem size). Three series are expected:
 ``C Reference / CPU``, ``PyTorch (Full) / CPU`` and ``PyTorch (Full) / CUDA``.
 
-By default it reads the shipped results bundle
-``benchmarks/scaling_results_<ts>.tar.gz`` (member ``*/scaling_results.csv``) in memory,
-so no extraction to disk is needed. Pass ``--csv`` to point at a re-generated CSV.
+Pass ``--csv`` for a regenerated CSV or ``--tarball`` for a campaign archive containing
+``*/scaling_results.csv``. The obsolete pre-revision results bundle is not used by default.
 
 The C baseline is only measurable up to a modest N (the real twoSD argmax becomes hours/run
 at large N); beyond the last measured point the C curve is **extrapolated** from a power-law
@@ -23,17 +22,14 @@ Notes
 * The canonical figure for the paper uses the CSV regenerated on the paper's hardware
   (dual EPYC 9654 + H100) with the twoSD-C baseline; this script is source-agnostic so it
   plots whichever CSV it is given.
-* ``i9_provisional_results.csv`` at the repo root is a *different-machine* (i9, no GPU)
-  wide-format sanity check and is NOT consumed here.
 
 Usage
 -----
-    uv run --extra plot python scripts/plotting/plot_scaling.py
     uv run --extra plot python scripts/plotting/plot_scaling.py --csv path/to/scaling_results.csv
+    uv run --extra plot python scripts/plotting/plot_scaling.py --tarball path/to/campaign.tar.gz
 """
 
 import argparse
-import glob
 import io
 import os
 import sys
@@ -48,18 +44,17 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, os.pardir, os.pardir))
-DEFAULT_TARBALL = os.path.join(
-    PROJECT_ROOT, "benchmarks", "scaling_results_20250904_213046.tar.gz"
-)
 
 
-def load_csv(csv_path: str | None, tarball_path: str) -> pd.DataFrame:
-    """Load the long-format scaling CSV from an explicit path or the shipped tarball."""
+def load_csv(csv_path: str | None, tarball_path: str | None) -> pd.DataFrame:
+    """Load the long-format scaling CSV from an explicit CSV or campaign tarball."""
     if csv_path:
         df = pd.read_csv(csv_path)
     else:
+        if not tarball_path:
+            sys.exit("error: pass --csv or --tarball with definitive campaign results")
         if not os.path.exists(tarball_path):
-            sys.exit(f"error: tarball not found: {tarball_path} (pass --csv instead)")
+            sys.exit(f"error: tarball not found: {tarball_path}")
         with tarfile.open(tarball_path, "r:gz") as tar:
             members = [m for m in tar.getmembers() if m.name.endswith("scaling_results.csv")]
             if not members:
@@ -96,12 +91,12 @@ def fit_power_law(n: np.ndarray, t: np.ndarray, mode: str) -> tuple[float, float
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--csv", default=None, help="path to a scaling_results.csv (overrides --tarball)")
-    p.add_argument("--tarball", default=DEFAULT_TARBALL, help="results bundle to read if --csv not given")
+    p.add_argument("--tarball", default=None, help="results bundle to read if --csv not given")
     p.add_argument("--out", default=os.path.join(PROJECT_ROOT, "benchmarks", "figures", "table1_scaling"),
                    help="output path WITHOUT extension")
     p.add_argument("--format", choices=["pdf", "png", "both"], default="both")
     p.add_argument("--dpi", type=int, default=300)
-    p.add_argument("--fit", choices=["free", "n2"], default="free", help="C-baseline extrapolation fit")
+    p.add_argument("--fit", choices=["free", "n2"], default="n2", help="C-baseline extrapolation fit")
     p.add_argument("--extrapolate-to", type=float, default=None,
                    help="max N for the extrapolated C curve (default: max N in the data)")
     p.add_argument("--no-extrapolate", action="store_true")
