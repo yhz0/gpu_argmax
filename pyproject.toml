@@ -10,8 +10,6 @@ dependencies = [
     "cachetools",
     "psutil>=7.0.0",
     "pyyaml",
-    "matplotlib>=3.10.6",
-    "seaborn>=0.13.2",
 ]
 
 [project.optional-dependencies]
@@ -23,8 +21,8 @@ cu126 = [
 ]
 # Figure-generation only (Table 1 scaling plot, SSN KDE); install with: uv sync --extra plot
 plot = [
-  "matplotlib>=3.8",
-  "seaborn>=0.13",
+  "matplotlib>=3.10.6",
+  "seaborn>=0.13.2",
 ]
 
 [tool.uv]
