@@ -707,7 +707,7 @@ class BendersSolver:
         if self.x_incumbent is None:
             self.logger.warning("No incumbent solution to save; skipping HDF5 dump.")
             return
-        problem_name = getattr(self.reader, 'problem_name', 'unknown')
+        problem_name = Path(self.config['smps_core_file']).stem
         out_path = self.config.get('incumbent_output_h5', f"{problem_name}_incumbent.h5")
         try:
             x = np.asarray(self.x_incumbent, dtype=np.float64)

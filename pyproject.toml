@@ -22,6 +22,7 @@ cu126 = [
 # Figure-generation only (Table 1 scaling plot, SSN KDE); install with: uv sync --extra plot
 plot = [
   "matplotlib>=3.10.6",
+  "pandas>=2.3.2",
   "seaborn>=0.13.2",
 ]
 
