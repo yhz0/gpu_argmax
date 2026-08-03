@@ -7,6 +7,10 @@ Run all three implementations with M/N = 0.1 through N = 12,800::
 
     uv run python scripts/run_scaling_benchmark.py --max-n 12800
 
+Use different limits for the slow C reference and PyTorch columns::
+
+    uv run python scripts/run_scaling_benchmark.py --max-n 1638400 --c-max-n 204800
+
 Run only PyTorch CPU and GPU::
 
     uv run python scripts/run_scaling_benchmark.py --sets cpu gpu --max-n 1638400
@@ -178,7 +182,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--max-n",
         type=positive_int,
         required=True,
-        help="largest Table 1 size to run (sizes are 100 * 2**k)",
+        help="default largest size for selected sets (sizes are 100 * 2**k)",
     )
     parser.add_argument(
         "--min-n",
@@ -186,6 +190,13 @@ def build_parser() -> argparse.ArgumentParser:
         default=100,
         help="smallest Table 1 size to run (default: 100)",
     )
+    for benchmark_set in ("c", "cpu", "gpu"):
+        parser.add_argument(
+            f"--{benchmark_set}-max-n",
+            type=positive_int,
+            default=None,
+            help=f"override --max-n for the {benchmark_set} set",
+        )
     parser.add_argument(
         "--sets",
         nargs="+",
@@ -211,9 +222,12 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def run(args: argparse.Namespace) -> int:
-    sizes = problem_sizes(args.min_n, args.max_n)
     benchmark_sets = unique_in_order(args.sets)
     ratios = unique_in_order(args.ratios)
+    max_n_by_set = {
+        benchmark_set: getattr(args, f"{benchmark_set}_max_n") or args.max_n
+        for benchmark_set in benchmark_sets
+    }
 
     if "c" in benchmark_sets:
         print("Building the twoSD C benchmark...", file=sys.stderr, flush=True)
@@ -232,6 +246,7 @@ def run(args: argparse.Namespace) -> int:
         output_stream.flush()
 
         for benchmark_set in benchmark_sets:
+            sizes = problem_sizes(args.min_n, max_n_by_set[benchmark_set])
             for ratio in ratios:
                 for n in sizes:
                     m = pool_size(n, ratio)
