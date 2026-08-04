@@ -72,7 +72,8 @@ class BendersSolver:
             MAX_OMEGA=self.config['MAX_OMEGA'],
             scenario_batch_size=self.config['SCENARIO_BATCH_SIZE'],
             NUM_CANDIDATES=self.config.get('NUM_CANDIDATES', 8),
-            enable_optimality_check=False   # TODO: remove after debugging
+            # Conservative reported path: exact LP-solve every selected scenario.
+            enable_optimality_check=False
         )
         self.logger.info("ArgmaxOperation initialized.")
 
@@ -277,9 +278,8 @@ class BendersSolver:
         
         added_count = 0
         for s_idx in chosen_indices:
-            # Removed cutoff logic - add all selected duals regardless of score improvement
-            # if scores_difference is not None and scores_difference[s_idx] < ARGMAX_CUTOFF_TOLERANCE:
-            #     continue
+            if scores_difference is not None and scores_difference[s_idx] < ARGMAX_CUTOFF_TOLERANCE:
+                continue
             if self.argmax_op.add_pi(pi_all[s_idx], rc_all[s_idx], vbasis_out[s_idx], cbasis_out[s_idx]):
                 added_count += 1
         

@@ -1,0 +1,1220 @@
+2025-09-06 21:53:32 - BendersSolver - INFO - --- Starting Problem Setup ---
+2025-09-06 21:53:32 - src.smps_reader - INFO - Initialized SMPSReader for core='storm.mps', time='storm.tim', sto='storm.sto'
+2025-09-06 21:53:32 - src.smps_reader - INFO - Loading core file: ./smps_data/storm/storm.mps...
+2025-09-06 21:53:32 - src.smps_reader - INFO - Core file read successfully. Model 'Prob_2' has 1380 vars, 713 constraints.
+2025-09-06 21:53:32 - src.smps_reader - INFO - Parsing implicit time file: ./smps_data/storm/storm.tim...
+2025-09-06 21:53:32 - src.smps_reader - INFO - Found stage 2 start markers: Col='C0000102', Row='R0000102'
+2025-09-06 21:53:32 - src.smps_reader - INFO - Parsing stochastic file: ./smps_data/storm/storm.sto...
+2025-09-06 21:53:32 - src.smps_reader - INFO - Parsed and validated distributions for 117 RHS elements.
+2025-09-06 21:53:32 - src.smps_reader - INFO - Determining stage variable/constraint indices...
+2025-09-06 21:53:32 - src.smps_reader - INFO - Stage 2 starts at var index 121, constraint index 185.
+2025-09-06 21:53:32 - src.smps_reader - INFO - Stage 1: 121 vars, 185 constraints.
+2025-09-06 21:53:32 - src.smps_reader - INFO - Stage 2: 1259 vars, 528 constraints.
+2025-09-06 21:53:32 - src.smps_reader - INFO - Extracting deterministic coefficients...
+2025-09-06 21:53:32 - src.smps_reader - INFO - Found 117 stochastic rows relative to stage 2 constraints.
+2025-09-06 21:53:32 - src.smps_reader - INFO - SMPSReader extraction complete.
+2025-09-06 21:53:32 - BendersSolver - INFO - SMPSReader loaded and data extracted.
+2025-09-06 21:53:32 - src.argmax_operation - INFO - Initializing ArgmaxOperation...
+2025-09-06 21:53:34 - src.argmax_operation - INFO - Using device: cuda
+2025-09-06 21:53:34 - src.argmax_operation - INFO - Enabled TF32
+2025-09-06 21:53:34 - src.argmax_operation - INFO - Allocating CPU memory for basis...
+2025-09-06 21:53:34 - src.argmax_operation - INFO - Allocating memory on device cuda...
+/home/zhangyih/gpu_argmax/src/argmax_operation.py:172: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  self.C_gpu_fp64_transpose = torch.sparse_csr_tensor(
+2025-09-06 21:53:35 - src.argmax_operation - INFO - Initialization complete (2.51s).
+2025-09-06 21:53:35 - BendersSolver - INFO - ArgmaxOperation initialized.
+Set parameter Username
+2025-09-06 21:53:35 - gurobipy - INFO - Set parameter Username
+Set parameter LicenseID to value 2688742
+2025-09-06 21:53:35 - gurobipy - INFO - Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+2025-09-06 21:53:35 - gurobipy - INFO - Academic license - for non-commercial use only - expires 2026-07-17
+2025-09-06 21:53:35 - BendersSolver - INFO - RegularizedBendersMasterProblem initialized.
+2025-09-06 21:53:35 - src.regularized_benders.RegularizedBendersMasterProblem - INFO - Creating/rebuilding regularized Benders master problem: 'InitialBendersMaster'
+2025-09-06 21:53:35 - src.regularized_benders.RegularizedBendersMasterProblem - WARNING - The lower bound for eta ('eta_expected_cost') is currently -GRB.INFINITY. If no cuts are added, the model may be unbounded.
+2025-09-06 21:53:35 - BendersSolver - INFO - Master problem created. ETA lower bound set to -1000000000.0.
+2025-09-06 21:53:35 - BendersSolver - INFO - ParallelSecondStageWorker initialized with 192 workers.
+2025-09-06 21:53:35 - src.control_variate_validator - INFO - ControlVariateValidator initialized successfully
+2025-09-06 21:53:35 - BendersSolver - INFO - ControlVariateValidator initialized.
+2025-09-06 21:53:38 - BendersSolver - INFO - Sample pool of 1000000 scenarios (short_delta_r) generated and added to ArgmaxOperation.
+2025-09-06 21:53:38 - BendersSolver - INFO - Loaded x_init from ./storm_100scen_results.h5 with shape (121,)
+2025-09-06 21:53:38 - BendersSolver - INFO - Loaded and added 100 initial dual solutions to ArgmaxOperation from ./storm_100scen_results.h5.
+2025-09-06 21:53:38 - BendersSolver - INFO - --- Problem Setup Complete ---
+2025-09-06 21:53:38 - BendersSolver - INFO - --- Starting Benders Decomposition Loop (Incumbent Strategy) ---
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+2025-09-06 21:53:49 - BendersSolver - INFO - Iter:   1 | Success: N | FCD: -0.5871 | CostMaster: -9.9478e+08 | CostArgmax: 1.5773e+07 | Rho: 2.00e+02 | CutAdded: Y | TimeIter: 10.79s | (M:0.00s, W:0.15s, A:0.08s, S:10.41s, D:0.10s, C:0.04s) | ArgmaxNumPi: 3634 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 14.4924
+2025-09-06 21:53:49 - BendersSolver - INFO - Iter:   2 | Success: N | FCD: -2.6078 | CostMaster: 1.3657e+07 | CostArgmax: 2.3438e+07 | Rho: 4.00e+02 | CutAdded: Y | TimeIter: 0.87s | (M:0.00s, W:0.00s, A:0.10s, S:0.65s, D:0.09s, C:0.01s) | ArgmaxNumPi: 7031 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 115.2719
+2025-09-06 21:53:50 - BendersSolver - INFO - Iter:   3 | Success: N | FCD: -1.3959 | CostMaster: 1.5050e+07 | CostArgmax: 1.6114e+07 | Rho: 8.00e+02 | CutAdded: Y | TimeIter: 0.81s | (M:0.00s, W:0.00s, A:0.09s, S:0.64s, D:0.05s, C:0.01s) | ArgmaxNumPi: 8422 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 23.4682
+2025-09-06 21:53:51 - BendersSolver - INFO - Iter:   4 | Success: N | FCD: -3.7258 | CostMaster: 1.5358e+07 | CostArgmax: 1.5920e+07 | Rho: 1.60e+03 | CutAdded: Y | TimeIter: 0.94s | (M:0.00s, W:0.00s, A:0.14s, S:0.66s, D:0.11s, C:0.01s) | ArgmaxNumPi: 12787 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 7.1026
+2025-09-06 21:53:52 - BendersSolver - INFO - Iter:   5 | Success: N | FCD: -2.7101 | CostMaster: 1.5439e+07 | CostArgmax: 1.5550e+07 | Rho: 3.20e+03 | CutAdded: Y | TimeIter: 1.02s | (M:0.00s, W:0.00s, A:0.19s, S:0.69s, D:0.13s, C:0.01s) | ArgmaxNumPi: 17556 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 3.1252
+2025-09-06 21:53:53 - BendersSolver - INFO - Iter:   6 | Success: N | FCD: -2.0214 | CostMaster: 1.5455e+07 | CostArgmax: 1.5520e+07 | Rho: 6.40e+03 | CutAdded: Y | TimeIter: 1.06s | (M:0.00s, W:0.00s, A:0.23s, S:0.68s, D:0.12s, C:0.01s) | ArgmaxNumPi: 22469 | LPScenarios: 10000 | CoverageFraction: 0.0637 | Optimal%: 0.00% | delta_x_norm: 1.1026
+2025-09-06 21:53:55 - BendersSolver - INFO - Iter:   7 | Success: N | FCD: -0.3093 | CostMaster: 1.5471e+07 | CostArgmax: 1.5502e+07 | Rho: 1.28e+04 | CutAdded: Y | TimeIter: 1.24s | (M:0.00s, W:0.00s, A:0.26s, S:0.82s, D:0.12s, C:0.01s) | ArgmaxNumPi: 27321 | LPScenarios: 10000 | CoverageFraction: 0.5888 | Optimal%: 0.00% | delta_x_norm: 0.7403
+2025-09-06 21:53:56 - BendersSolver - INFO - Iter:   8 | Success: N | FCD: -1.2267 | CostMaster: 1.5494e+07 | CostArgmax: 1.5501e+07 | Rho: 2.56e+04 | CutAdded: Y | TimeIter: 1.20s | (M:0.00s, W:0.01s, A:0.31s, S:0.74s, D:0.12s, C:0.01s) | ArgmaxNumPi: 32058 | LPScenarios: 10000 | CoverageFraction: 0.5873 | Optimal%: 0.00% | delta_x_norm: 0.3017
+2025-09-06 21:53:57 - BendersSolver - INFO - Iter:   9 | Success: N | FCD: -0.6617 | CostMaster: 1.5497e+07 | CostArgmax: 1.5499e+07 | Rho: 5.12e+04 | CutAdded: Y | TimeIter: 1.25s | (M:0.00s, W:0.00s, A:0.34s, S:0.76s, D:0.13s, C:0.01s) | ArgmaxNumPi: 36887 | LPScenarios: 10000 | CoverageFraction: 0.9969 | Optimal%: 0.00% | delta_x_norm: 0.0644
+2025-09-06 21:53:58 - BendersSolver - INFO - Iter:  10 | Success: Y | FCD: 1.0000 | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 2.56e+04 | CutAdded: N | TimeIter: 1.22s | (M:0.00s, W:0.01s, A:0.38s, S:0.69s, D:0.13s, C:0.01s) | ArgmaxNumPi: 41505 | LPScenarios: 10000 | CoverageFraction: 0.9955 | Optimal%: 0.00% | delta_x_norm: 0.0752
+2025-09-06 21:54:00 - BendersSolver - INFO - Iter:  11 | Success: N | FCD: -0.7912 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 5.12e+04 | CutAdded: Y | TimeIter: 1.31s | (M:0.00s, W:0.01s, A:0.43s, S:0.73s, D:0.12s, C:0.01s) | ArgmaxNumPi: 46026 | LPScenarios: 10000 | CoverageFraction: 0.9946 | Optimal%: 0.00% | delta_x_norm: 0.1505
+2025-09-06 21:54:01 - BendersSolver - INFO - Iter:  12 | Success: Y | FCD: 1.0000 | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 2.56e+04 | CutAdded: N | TimeIter: 1.34s | (M:0.00s, W:0.01s, A:0.45s, S:0.74s, D:0.12s, C:0.01s) | ArgmaxNumPi: 50438 | LPScenarios: 10000 | CoverageFraction: 0.9980 | Optimal%: 0.00% | delta_x_norm: 0.0530
+2025-09-06 21:54:02 - BendersSolver - INFO - Iter:  13 | Success: Y | FCD: 1.0000 | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 1.28e+04 | CutAdded: N | TimeIter: 1.34s | (M:0.00s, W:0.01s, A:0.49s, S:0.71s, D:0.11s, C:0.01s) | ArgmaxNumPi: 54608 | LPScenarios: 10000 | CoverageFraction: 0.9986 | Optimal%: 0.00% | delta_x_norm: 0.0557
+2025-09-06 21:54:04 - BendersSolver - INFO - Iter:  14 | Success: Y | FCD: 1.0000 | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 6.40e+03 | CutAdded: N | TimeIter: 1.44s | (M:0.00s, W:0.01s, A:0.53s, S:0.77s, D:0.11s, C:0.01s) | ArgmaxNumPi: 58840 | LPScenarios: 10000 | CoverageFraction: 0.9990 | Optimal%: 0.00% | delta_x_norm: 0.1114
+2025-09-06 21:54:05 - BendersSolver - INFO - Iter:  15 | Success: N | FCD: -2.9086 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.28e+04 | CutAdded: Y | TimeIter: 1.54s | (M:0.00s, W:0.01s, A:0.63s, S:0.77s, D:0.11s, C:0.01s) | ArgmaxNumPi: 62789 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.2227
+2025-09-06 21:54:07 - BendersSolver - INFO - Iter:  16 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 6.40e+03 | CutAdded: N | TimeIter: 1.61s | (M:0.00s, W:0.01s, A:0.67s, S:0.79s, D:0.11s, C:0.01s) | ArgmaxNumPi: 66745 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0630
+2025-09-06 21:54:08 - BendersSolver - INFO - Iter:  17 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 3.20e+03 | CutAdded: N | TimeIter: 1.55s | (M:0.00s, W:0.01s, A:0.73s, S:0.68s, D:0.10s, C:0.01s) | ArgmaxNumPi: 70538 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.1211
+2025-09-06 21:54:10 - BendersSolver - INFO - Iter:  18 | Success: N | FCD: -4.1092 | CostMaster: 1.5498e+07 | CostArgmax: 1.5500e+07 | Rho: 6.40e+03 | CutAdded: Y | TimeIter: 1.52s | (M:0.00s, W:0.01s, A:0.64s, S:0.74s, D:0.11s, C:0.01s) | ArgmaxNumPi: 74460 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.2422
+2025-09-06 21:54:12 - BendersSolver - INFO - Iter:  19 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 3.20e+03 | CutAdded: N | TimeIter: 1.71s | (M:0.00s, W:0.01s, A:0.77s, S:0.80s, D:0.10s, C:0.01s) | ArgmaxNumPi: 78077 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.1521
+2025-09-06 21:54:13 - BendersSolver - INFO - Iter:  20 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.60e+03 | CutAdded: N | TimeIter: 1.57s | (M:0.00s, W:0.01s, A:0.79s, S:0.65s, D:0.10s, C:0.01s) | ArgmaxNumPi: 81547 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0926
+2025-09-06 21:54:15 - BendersSolver - INFO - Iter:  21 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 8.00e+02 | CutAdded: N | TimeIter: 1.64s | (M:0.00s, W:0.01s, A:0.74s, S:0.77s, D:0.10s, C:0.01s) | ArgmaxNumPi: 84932 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.1851
+2025-09-06 21:54:17 - BendersSolver - INFO - Iter:  22 | Success: N | FCD: -8.5559 | CostMaster: 1.5498e+07 | CostArgmax: 1.5500e+07 | Rho: 1.60e+03 | CutAdded: Y | TimeIter: 1.78s | (M:0.00s, W:0.01s, A:0.87s, S:0.78s, D:0.10s, C:0.01s) | ArgmaxNumPi: 88217 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.3703
+2025-09-06 21:54:18 - BendersSolver - INFO - Iter:  23 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 8.00e+02 | CutAdded: N | TimeIter: 1.58s | (M:0.00s, W:0.01s, A:0.78s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 91512 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.1478
+2025-09-06 21:54:20 - BendersSolver - INFO - Iter:  24 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 4.00e+02 | CutAdded: N | TimeIter: 1.82s | (M:0.00s, W:0.01s, A:0.98s, S:0.71s, D:0.10s, C:0.01s) | ArgmaxNumPi: 94758 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.1242
+2025-09-06 21:54:22 - BendersSolver - INFO - Iter:  25 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.00e+02 | CutAdded: N | TimeIter: 1.81s | (M:0.00s, W:0.01s, A:0.96s, S:0.72s, D:0.10s, C:0.01s) | ArgmaxNumPi: 97917 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.2483
+2025-09-06 21:54:24 - BendersSolver - INFO - Iter:  26 | Success: N | FCD: -28.7274 | CostMaster: 1.5498e+07 | CostArgmax: 1.5500e+07 | Rho: 4.00e+02 | CutAdded: Y | TimeIter: 1.80s | (M:0.00s, W:0.01s, A:0.98s, S:0.67s, D:0.12s, C:0.01s) | ArgmaxNumPi: 102467 | LPScenarios: 10000 | CoverageFraction: 0.6076 | Optimal%: 0.00% | delta_x_norm: 0.4966
+2025-09-06 21:54:25 - BendersSolver - INFO - Iter:  27 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.00e+02 | CutAdded: N | TimeIter: 1.86s | (M:0.00s, W:0.01s, A:1.02s, S:0.71s, D:0.09s, C:0.01s) | ArgmaxNumPi: 105589 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0868
+2025-09-06 21:54:25 - BendersSolver - WARNING - Iteration 28: Perceived decrease is negative (-0.9359). Numerical issues may be present.
+2025-09-06 21:54:27 - BendersSolver - INFO - Iter:  28 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 4.00e+02 | CutAdded: N | TimeIter: 1.98s | (M:0.00s, W:0.01s, A:1.17s, S:0.65s, D:0.12s, C:0.01s) | ArgmaxNumPi: 110330 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0432
+2025-09-06 21:54:29 - BendersSolver - INFO - Iter:  29 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.00e+02 | CutAdded: N | TimeIter: 1.96s | (M:0.00s, W:0.01s, A:1.17s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 113363 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0353
+2025-09-06 21:54:29 - BendersSolver - WARNING - Iteration 30: Perceived decrease is negative (-1.7301). Numerical issues may be present.
+2025-09-06 21:54:31 - BendersSolver - INFO - Iter:  30 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 4.00e+02 | CutAdded: N | TimeIter: 2.03s | (M:0.01s, W:0.01s, A:1.25s, S:0.64s, D:0.11s, C:0.01s) | ArgmaxNumPi: 117702 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0307
+2025-09-06 21:54:34 - BendersSolver - INFO - Iter:  31 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.00e+02 | CutAdded: N | TimeIter: 2.08s | (M:0.00s, W:0.02s, A:1.31s, S:0.65s, D:0.09s, C:0.01s) | ArgmaxNumPi: 120591 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0353
+2025-09-06 21:54:36 - BendersSolver - INFO - Iter:  32 | Success: N | FCD: -169.5067 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 4.00e+02 | CutAdded: Y | TimeIter: 2.19s | (M:0.01s, W:0.01s, A:1.28s, S:0.77s, D:0.09s, C:0.01s) | ArgmaxNumPi: 123460 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0706
+2025-09-06 21:54:38 - BendersSolver - INFO - Iter:  33 | Success: N | FCD: -0.3516 | CostMaster: 1.5498e+07 | CostArgmax: 1.5500e+07 | Rho: 8.00e+02 | CutAdded: Y | TimeIter: 2.15s | (M:0.01s, W:0.02s, A:1.29s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 126477 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.3549
+2025-09-06 21:54:40 - BendersSolver - INFO - Iter:  34 | Success: Y | FCD: 1.0000 | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 4.00e+02 | CutAdded: N | TimeIter: 2.21s | (M:0.00s, W:0.02s, A:1.37s, S:0.70s, D:0.10s, C:0.01s) | ArgmaxNumPi: 129934 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.3728
+2025-09-06 21:54:42 - BendersSolver - INFO - Iter:  35 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.00e+02 | CutAdded: N | TimeIter: 1.96s | (M:0.00s, W:0.02s, A:1.12s, S:0.70s, D:0.10s, C:0.01s) | ArgmaxNumPi: 133344 | LPScenarios: 10000 | CoverageFraction: 0.9993 | Optimal%: 0.00% | delta_x_norm: 0.1067
+2025-09-06 21:54:44 - BendersSolver - INFO - Iter:  36 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+02 | CutAdded: N | TimeIter: 2.37s | (M:0.00s, W:0.01s, A:1.40s, S:0.84s, D:0.10s, C:0.01s) | ArgmaxNumPi: 136644 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.2134
+2025-09-06 21:54:47 - BendersSolver - INFO - Iter:  37 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 5.00e+01 | CutAdded: N | TimeIter: 2.24s | (M:0.00s, W:0.02s, A:1.41s, S:0.70s, D:0.09s, C:0.01s) | ArgmaxNumPi: 139893 | LPScenarios: 10000 | CoverageFraction: 0.9989 | Optimal%: 0.00% | delta_x_norm: 0.4268
+2025-09-06 21:54:49 - BendersSolver - INFO - Iter:  38 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.50e+01 | CutAdded: N | TimeIter: 2.51s | (M:0.01s, W:0.02s, A:1.65s, S:0.70s, D:0.12s, C:0.01s) | ArgmaxNumPi: 144289 | LPScenarios: 10000 | CoverageFraction: 0.9995 | Optimal%: 0.00% | delta_x_norm: 0.2807
+2025-09-06 21:54:51 - BendersSolver - INFO - Iter:  39 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.25e+01 | CutAdded: N | TimeIter: 2.08s | (M:0.00s, W:0.02s, A:1.25s, S:0.71s, D:0.09s, C:0.01s) | ArgmaxNumPi: 147384 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0115
+2025-09-06 21:54:54 - BendersSolver - INFO - Iter:  40 | Success: N | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.50e+01 | CutAdded: N | TimeIter: 2.32s | (M:0.00s, W:0.01s, A:1.53s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 150460 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:54:54 - BendersSolver - WARNING - Iteration 41: Perceived decrease is negative (-0.0690). Numerical issues may be present.
+2025-09-06 21:54:56 - BendersSolver - INFO - Iter:  41 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 5.00e+01 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.55s, S:0.76s, D:0.10s, C:0.01s) | ArgmaxNumPi: 153479 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0002
+2025-09-06 21:54:56 - BendersSolver - WARNING - Iteration 42: Perceived decrease is negative (-3.6873). Numerical issues may be present.
+2025-09-06 21:54:58 - BendersSolver - INFO - Iter:  42 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+02 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.62s, S:0.66s, D:0.11s, C:0.01s) | ArgmaxNumPi: 157707 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0076
+2025-09-06 21:55:01 - BendersSolver - INFO - Iter:  43 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 5.00e+01 | CutAdded: N | TimeIter: 2.14s | (M:0.01s, W:0.02s, A:1.35s, S:0.66s, D:0.09s, C:0.01s) | ArgmaxNumPi: 160760 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0000
+2025-09-06 21:55:01 - BendersSolver - WARNING - Iteration 44: Perceived decrease is negative (-3.6993). Numerical issues may be present.
+2025-09-06 21:55:03 - BendersSolver - INFO - Iter:  44 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+02 | CutAdded: N | TimeIter: 2.67s | (M:0.01s, W:0.02s, A:1.88s, S:0.64s, D:0.11s, C:0.01s) | ArgmaxNumPi: 164849 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0076
+2025-09-06 21:55:03 - BendersSolver - WARNING - Iteration 45: Perceived decrease is negative (-11.1528). Numerical issues may be present.
+2025-09-06 21:55:06 - BendersSolver - INFO - Iter:  45 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.00e+02 | CutAdded: N | TimeIter: 2.56s | (M:0.01s, W:0.02s, A:1.71s, S:0.69s, D:0.11s, C:0.01s) | ArgmaxNumPi: 168821 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0505
+2025-09-06 21:55:06 - BendersSolver - WARNING - Iteration 46: Perceived decrease is negative (-0.3441). Numerical issues may be present.
+2025-09-06 21:55:08 - BendersSolver - INFO - Iter:  46 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 4.00e+02 | CutAdded: N | TimeIter: 2.64s | (M:0.01s, W:0.02s, A:1.80s, S:0.70s, D:0.09s, C:0.01s) | ArgmaxNumPi: 171794 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.0008
+2025-09-06 21:55:08 - BendersSolver - WARNING - Iteration 47: Perceived decrease is negative (-0.1221). Numerical issues may be present.
+2025-09-06 21:55:11 - BendersSolver - INFO - Iter:  47 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 8.00e+02 | CutAdded: N | TimeIter: 2.88s | (M:0.01s, W:0.02s, A:1.86s, S:0.88s, D:0.10s, C:0.01s) | ArgmaxNumPi: 174754 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.0002
+2025-09-06 21:55:11 - BendersSolver - WARNING - Iteration 48: Perceived decrease is negative (-116.5382). Numerical issues may be present.
+2025-09-06 21:55:14 - BendersSolver - INFO - Iter:  48 | Success: N | FCD: inf | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 1.60e+03 | CutAdded: N | TimeIter: 2.43s | (M:0.01s, W:0.02s, A:1.48s, S:0.77s, D:0.13s, C:0.01s) | ArgmaxNumPi: 178816 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0193
+2025-09-06 21:55:14 - BendersSolver - WARNING - Iteration 49: Perceived decrease is negative (-25.1429). Numerical issues may be present.
+2025-09-06 21:55:17 - BendersSolver - INFO - Iter:  49 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 3.20e+03 | CutAdded: N | TimeIter: 2.96s | (M:0.01s, W:0.02s, A:2.03s, S:0.77s, D:0.11s, C:0.01s) | ArgmaxNumPi: 182628 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0135
+2025-09-06 21:55:17 - BendersSolver - WARNING - Iteration 50: Perceived decrease is negative (-2.3784). Numerical issues may be present.
+2025-09-06 21:55:20 - BendersSolver - INFO - Iter:  50 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 6.40e+03 | CutAdded: N | TimeIter: 2.85s | (M:0.01s, W:0.02s, A:1.91s, S:0.79s, D:0.11s, C:0.01s) | ArgmaxNumPi: 186388 | LPScenarios: 10000 | CoverageFraction: 0.9995 | Optimal%: 0.00% | delta_x_norm: 0.0103
+2025-09-06 21:55:20 - BendersSolver - WARNING - Iteration 51: Perceived decrease is negative (-0.0902). Numerical issues may be present.
+2025-09-06 21:55:22 - BendersSolver - INFO - Iter:  51 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.28e+04 | CutAdded: N | TimeIter: 2.78s | (M:0.01s, W:0.02s, A:1.92s, S:0.71s, D:0.10s, C:0.01s) | ArgmaxNumPi: 189371 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0002
+2025-09-06 21:55:22 - BendersSolver - WARNING - Iteration 52: Perceived decrease is negative (-74.6965). Numerical issues may be present.
+2025-09-06 21:55:25 - BendersSolver - INFO - Iter:  52 | Success: N | FCD: inf | CostMaster: 1.5499e+07 | CostArgmax: 1.5499e+07 | Rho: 2.56e+04 | CutAdded: N | TimeIter: 2.89s | (M:0.01s, W:0.02s, A:1.92s, S:0.81s, D:0.11s, C:0.01s) | ArgmaxNumPi: 193063 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.0100
+2025-09-06 21:55:25 - BendersSolver - WARNING - Iteration 53: Perceived decrease is negative (-0.0154). Numerical issues may be present.
+2025-09-06 21:55:28 - BendersSolver - INFO - Iter:  53 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 5.12e+04 | CutAdded: N | TimeIter: 3.01s | (M:0.00s, W:0.02s, A:1.99s, S:0.88s, D:0.09s, C:0.01s) | ArgmaxNumPi: 195939 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:28 - BendersSolver - WARNING - Iteration 54: Perceived decrease is negative (-0.1386). Numerical issues may be present.
+2025-09-06 21:55:32 - BendersSolver - INFO - Iter:  54 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.02e+05 | CutAdded: N | TimeIter: 3.28s | (M:0.01s, W:0.02s, A:2.37s, S:0.77s, D:0.09s, C:0.01s) | ArgmaxNumPi: 198746 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0003
+2025-09-06 21:55:32 - BendersSolver - WARNING - Iteration 55: Perceived decrease is negative (-0.0480). Numerical issues may be present.
+2025-09-06 21:55:34 - BendersSolver - INFO - Iter:  55 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.05e+05 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.65s, S:0.65s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:37 - BendersSolver - INFO - Iter:  56 | Success: Y | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.02e+05 | CutAdded: N | TimeIter: 2.58s | (M:0.00s, W:0.02s, A:1.64s, S:0.78s, D:0.12s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0000
+2025-09-06 21:55:37 - BendersSolver - WARNING - Iteration 57: Perceived decrease is negative (-0.0479). Numerical issues may be present.
+2025-09-06 21:55:39 - BendersSolver - INFO - Iter:  57 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 2.05e+05 | CutAdded: N | TimeIter: 2.51s | (M:0.01s, W:0.02s, A:1.64s, S:0.73s, D:0.11s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0002
+2025-09-06 21:55:42 - BendersSolver - INFO - Iter:  58 | Success: N | FCD: 1.0000 | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 4.10e+05 | CutAdded: N | TimeIter: 2.55s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.11s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0000
+2025-09-06 21:55:42 - BendersSolver - WARNING - Iteration 59: Perceived decrease is negative (-0.0632). Numerical issues may be present.
+2025-09-06 21:55:44 - BendersSolver - INFO - Iter:  59 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 8.19e+05 | CutAdded: N | TimeIter: 2.56s | (M:0.01s, W:0.02s, A:1.64s, S:0.78s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:44 - BendersSolver - WARNING - Iteration 60: Perceived decrease is negative (-0.0197). Numerical issues may be present.
+2025-09-06 21:55:47 - BendersSolver - INFO - Iter:  60 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.0000
+2025-09-06 21:55:47 - BendersSolver - WARNING - Iteration 61: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:55:49 - BendersSolver - INFO - Iter:  61 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:49 - BendersSolver - WARNING - Iteration 62: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:55:52 - BendersSolver - INFO - Iter:  62 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.59s | (M:0.00s, W:0.02s, A:1.64s, S:0.81s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:52 - BendersSolver - WARNING - Iteration 63: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:55:54 - BendersSolver - INFO - Iter:  63 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.01s, W:0.02s, A:1.64s, S:0.65s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:54 - BendersSolver - WARNING - Iteration 64: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:55:57 - BendersSolver - INFO - Iter:  64 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.53s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:57 - BendersSolver - WARNING - Iteration 65: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:55:59 - BendersSolver - INFO - Iter:  65 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:55:59 - BendersSolver - WARNING - Iteration 66: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:02 - BendersSolver - INFO - Iter:  66 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.01s, W:0.02s, A:1.64s, S:0.64s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:02 - BendersSolver - WARNING - Iteration 67: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:04 - BendersSolver - INFO - Iter:  67 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.64s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:04 - BendersSolver - WARNING - Iteration 68: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:07 - BendersSolver - INFO - Iter:  68 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:07 - BendersSolver - WARNING - Iteration 69: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:09 - BendersSolver - INFO - Iter:  69 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:09 - BendersSolver - WARNING - Iteration 70: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:11 - BendersSolver - INFO - Iter:  70 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.63s, S:0.67s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:11 - BendersSolver - WARNING - Iteration 71: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:14 - BendersSolver - INFO - Iter:  71 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.52s | (M:0.01s, W:0.02s, A:1.64s, S:0.75s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:14 - BendersSolver - WARNING - Iteration 72: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:16 - BendersSolver - INFO - Iter:  72 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.48s | (M:0.01s, W:0.02s, A:1.64s, S:0.71s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:16 - BendersSolver - WARNING - Iteration 73: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:19 - BendersSolver - INFO - Iter:  73 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:19 - BendersSolver - WARNING - Iteration 74: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:21 - BendersSolver - INFO - Iter:  74 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:21 - BendersSolver - WARNING - Iteration 75: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:24 - BendersSolver - INFO - Iter:  75 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:24 - BendersSolver - WARNING - Iteration 76: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:26 - BendersSolver - INFO - Iter:  76 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.01s, W:0.02s, A:1.64s, S:0.66s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:26 - BendersSolver - WARNING - Iteration 77: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:29 - BendersSolver - INFO - Iter:  77 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.54s | (M:0.00s, W:0.02s, A:1.64s, S:0.77s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:29 - BendersSolver - WARNING - Iteration 78: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:31 - BendersSolver - INFO - Iter:  78 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:31 - BendersSolver - WARNING - Iteration 79: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:34 - BendersSolver - INFO - Iter:  79 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.01s, W:0.02s, A:1.63s, S:0.65s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:34 - BendersSolver - WARNING - Iteration 80: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:36 - BendersSolver - INFO - Iter:  80 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:36 - BendersSolver - WARNING - Iteration 81: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:39 - BendersSolver - INFO - Iter:  81 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.59s | (M:0.00s, W:0.02s, A:1.64s, S:0.81s, D:0.10s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:39 - BendersSolver - WARNING - Iteration 82: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:41 - BendersSolver - INFO - Iter:  82 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:41 - BendersSolver - WARNING - Iteration 83: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:44 - BendersSolver - INFO - Iter:  83 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.63s, S:0.68s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:44 - BendersSolver - WARNING - Iteration 84: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:46 - BendersSolver - INFO - Iter:  84 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.01s, W:0.02s, A:1.64s, S:0.65s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9996 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:46 - BendersSolver - WARNING - Iteration 85: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:49 - BendersSolver - INFO - Iter:  85 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.57s | (M:0.00s, W:0.02s, A:1.63s, S:0.80s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:49 - BendersSolver - WARNING - Iteration 86: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:51 - BendersSolver - INFO - Iter:  86 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:51 - BendersSolver - WARNING - Iteration 87: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:53 - BendersSolver - INFO - Iter:  87 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:53 - BendersSolver - WARNING - Iteration 88: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:56 - BendersSolver - INFO - Iter:  88 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.39s | (M:0.00s, W:0.02s, A:1.64s, S:0.62s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:56 - BendersSolver - WARNING - Iteration 89: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:56:58 - BendersSolver - INFO - Iter:  89 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.61s | (M:0.01s, W:0.02s, A:1.64s, S:0.84s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:56:58 - BendersSolver - WARNING - Iteration 90: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:01 - BendersSolver - INFO - Iter:  90 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:01 - BendersSolver - WARNING - Iteration 91: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:03 - BendersSolver - INFO - Iter:  91 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.39s | (M:0.00s, W:0.02s, A:1.63s, S:0.63s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:03 - BendersSolver - WARNING - Iteration 92: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:06 - BendersSolver - INFO - Iter:  92 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:06 - BendersSolver - WARNING - Iteration 93: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:08 - BendersSolver - INFO - Iter:  93 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:08 - BendersSolver - WARNING - Iteration 94: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:11 - BendersSolver - INFO - Iter:  94 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:11 - BendersSolver - WARNING - Iteration 95: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:13 - BendersSolver - INFO - Iter:  95 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:13 - BendersSolver - WARNING - Iteration 96: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:15 - BendersSolver - INFO - Iter:  96 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:15 - BendersSolver - WARNING - Iteration 97: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:18 - BendersSolver - INFO - Iter:  97 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.63s, S:0.70s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:18 - BendersSolver - WARNING - Iteration 98: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:20 - BendersSolver - INFO - Iter:  98 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:20 - BendersSolver - WARNING - Iteration 99: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:23 - BendersSolver - INFO - Iter:  99 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:23 - BendersSolver - WARNING - Iteration 100: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:25 - BendersSolver - INFO - Iter: 100 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.59s | (M:0.01s, W:0.02s, A:1.64s, S:0.83s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:25 - BendersSolver - WARNING - Iteration 101: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:28 - BendersSolver - INFO - Iter: 101 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:28 - BendersSolver - WARNING - Iteration 102: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:30 - BendersSolver - INFO - Iter: 102 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:30 - BendersSolver - WARNING - Iteration 103: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:33 - BendersSolver - INFO - Iter: 103 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:33 - BendersSolver - WARNING - Iteration 104: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:35 - BendersSolver - INFO - Iter: 104 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:35 - BendersSolver - WARNING - Iteration 105: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:38 - BendersSolver - INFO - Iter: 105 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.36s | (M:0.00s, W:0.02s, A:1.64s, S:0.61s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:38 - BendersSolver - WARNING - Iteration 106: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:40 - BendersSolver - INFO - Iter: 106 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:40 - BendersSolver - WARNING - Iteration 107: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:42 - BendersSolver - INFO - Iter: 107 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.01s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:42 - BendersSolver - WARNING - Iteration 108: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:45 - BendersSolver - INFO - Iter: 108 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.48s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.11s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:45 - BendersSolver - WARNING - Iteration 109: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:47 - BendersSolver - INFO - Iter: 109 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9997 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:47 - BendersSolver - WARNING - Iteration 110: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:50 - BendersSolver - INFO - Iter: 110 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.38s | (M:0.00s, W:0.02s, A:1.64s, S:0.62s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:50 - BendersSolver - WARNING - Iteration 111: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:52 - BendersSolver - INFO - Iter: 111 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:52 - BendersSolver - WARNING - Iteration 112: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:55 - BendersSolver - INFO - Iter: 112 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:55 - BendersSolver - WARNING - Iteration 113: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:57 - BendersSolver - INFO - Iter: 113 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.38s | (M:0.00s, W:0.02s, A:1.64s, S:0.62s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:57 - BendersSolver - WARNING - Iteration 114: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:57:59 - BendersSolver - INFO - Iter: 114 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.01s, W:0.02s, A:1.64s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:57:59 - BendersSolver - WARNING - Iteration 115: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:02 - BendersSolver - INFO - Iter: 115 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:02 - BendersSolver - WARNING - Iteration 116: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:04 - BendersSolver - INFO - Iter: 116 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.52s | (M:0.00s, W:0.02s, A:1.64s, S:0.76s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9998 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:04 - BendersSolver - WARNING - Iteration 117: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:07 - BendersSolver - INFO - Iter: 117 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:07 - BendersSolver - WARNING - Iteration 118: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:09 - BendersSolver - INFO - Iter: 118 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.63s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:09 - BendersSolver - WARNING - Iteration 119: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:12 - BendersSolver - INFO - Iter: 119 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:12 - BendersSolver - WARNING - Iteration 120: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:14 - BendersSolver - INFO - Iter: 120 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:14 - BendersSolver - WARNING - Iteration 121: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:17 - BendersSolver - INFO - Iter: 121 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:17 - BendersSolver - WARNING - Iteration 122: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:19 - BendersSolver - INFO - Iter: 122 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.01s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:19 - BendersSolver - WARNING - Iteration 123: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:21 - BendersSolver - INFO - Iter: 123 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.39s | (M:0.00s, W:0.02s, A:1.63s, S:0.63s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:21 - BendersSolver - WARNING - Iteration 124: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:24 - BendersSolver - INFO - Iter: 124 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:24 - BendersSolver - WARNING - Iteration 125: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:26 - BendersSolver - INFO - Iter: 125 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.01s, W:0.02s, A:1.64s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:26 - BendersSolver - WARNING - Iteration 126: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:29 - BendersSolver - INFO - Iter: 126 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.63s, S:0.71s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:29 - BendersSolver - WARNING - Iteration 127: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:31 - BendersSolver - INFO - Iter: 127 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.48s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:31 - BendersSolver - WARNING - Iteration 128: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:34 - BendersSolver - INFO - Iter: 128 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:34 - BendersSolver - WARNING - Iteration 129: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:36 - BendersSolver - INFO - Iter: 129 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:36 - BendersSolver - WARNING - Iteration 130: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:39 - BendersSolver - INFO - Iter: 130 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:39 - BendersSolver - WARNING - Iteration 131: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:41 - BendersSolver - INFO - Iter: 131 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.01s, W:0.02s, A:1.64s, S:0.73s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:41 - BendersSolver - WARNING - Iteration 132: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:44 - BendersSolver - INFO - Iter: 132 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:44 - BendersSolver - WARNING - Iteration 133: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:46 - BendersSolver - INFO - Iter: 133 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.9999 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:46 - BendersSolver - WARNING - Iteration 134: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:49 - BendersSolver - INFO - Iter: 134 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.01s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:49 - BendersSolver - WARNING - Iteration 135: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:51 - BendersSolver - INFO - Iter: 135 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:51 - BendersSolver - WARNING - Iteration 136: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:53 - BendersSolver - INFO - Iter: 136 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.54s | (M:0.00s, W:0.02s, A:1.63s, S:0.78s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:53 - BendersSolver - WARNING - Iteration 137: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:56 - BendersSolver - INFO - Iter: 137 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.63s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:56 - BendersSolver - WARNING - Iteration 138: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:58:58 - BendersSolver - INFO - Iter: 138 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:58:58 - BendersSolver - WARNING - Iteration 139: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:01 - BendersSolver - INFO - Iter: 139 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:01 - BendersSolver - WARNING - Iteration 140: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:03 - BendersSolver - INFO - Iter: 140 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:03 - BendersSolver - WARNING - Iteration 141: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:06 - BendersSolver - INFO - Iter: 141 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.38s | (M:0.00s, W:0.02s, A:1.64s, S:0.62s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:06 - BendersSolver - WARNING - Iteration 142: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:08 - BendersSolver - INFO - Iter: 142 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:08 - BendersSolver - WARNING - Iteration 143: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:11 - BendersSolver - INFO - Iter: 143 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:11 - BendersSolver - WARNING - Iteration 144: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:13 - BendersSolver - INFO - Iter: 144 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:13 - BendersSolver - WARNING - Iteration 145: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:16 - BendersSolver - INFO - Iter: 145 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.60s | (M:0.00s, W:0.02s, A:1.64s, S:0.83s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:16 - BendersSolver - WARNING - Iteration 146: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:18 - BendersSolver - INFO - Iter: 146 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.01s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:18 - BendersSolver - WARNING - Iteration 147: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:20 - BendersSolver - INFO - Iter: 147 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:20 - BendersSolver - WARNING - Iteration 148: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:23 - BendersSolver - INFO - Iter: 148 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:23 - BendersSolver - WARNING - Iteration 149: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:25 - BendersSolver - INFO - Iter: 149 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.63s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:25 - BendersSolver - WARNING - Iteration 150: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:28 - BendersSolver - INFO - Iter: 150 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:28 - BendersSolver - WARNING - Iteration 151: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:30 - BendersSolver - INFO - Iter: 151 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.52s | (M:0.00s, W:0.02s, A:1.64s, S:0.76s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:30 - BendersSolver - WARNING - Iteration 152: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:33 - BendersSolver - INFO - Iter: 152 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.63s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:33 - BendersSolver - WARNING - Iteration 153: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:35 - BendersSolver - INFO - Iter: 153 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:35 - BendersSolver - WARNING - Iteration 154: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:38 - BendersSolver - INFO - Iter: 154 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:38 - BendersSolver - WARNING - Iteration 155: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:40 - BendersSolver - INFO - Iter: 155 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.01s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:40 - BendersSolver - WARNING - Iteration 156: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:43 - BendersSolver - INFO - Iter: 156 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:43 - BendersSolver - WARNING - Iteration 157: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:45 - BendersSolver - INFO - Iter: 157 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:45 - BendersSolver - WARNING - Iteration 158: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:48 - BendersSolver - INFO - Iter: 158 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:48 - BendersSolver - WARNING - Iteration 159: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:50 - BendersSolver - INFO - Iter: 159 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:50 - BendersSolver - WARNING - Iteration 160: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:52 - BendersSolver - INFO - Iter: 160 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:52 - BendersSolver - WARNING - Iteration 161: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:55 - BendersSolver - INFO - Iter: 161 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.01s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:55 - BendersSolver - WARNING - Iteration 162: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 21:59:57 - BendersSolver - INFO - Iter: 162 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 21:59:57 - BendersSolver - WARNING - Iteration 163: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:00 - BendersSolver - INFO - Iter: 163 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:00 - BendersSolver - WARNING - Iteration 164: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:02 - BendersSolver - INFO - Iter: 164 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:02 - BendersSolver - WARNING - Iteration 165: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:05 - BendersSolver - INFO - Iter: 165 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.63s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:05 - BendersSolver - WARNING - Iteration 166: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:07 - BendersSolver - INFO - Iter: 166 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:07 - BendersSolver - WARNING - Iteration 167: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:10 - BendersSolver - INFO - Iter: 167 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.01s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:10 - BendersSolver - WARNING - Iteration 168: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:12 - BendersSolver - INFO - Iter: 168 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.63s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:12 - BendersSolver - WARNING - Iteration 169: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:14 - BendersSolver - INFO - Iter: 169 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:14 - BendersSolver - WARNING - Iteration 170: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:17 - BendersSolver - INFO - Iter: 170 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:17 - BendersSolver - WARNING - Iteration 171: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:19 - BendersSolver - INFO - Iter: 171 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:19 - BendersSolver - WARNING - Iteration 172: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:22 - BendersSolver - INFO - Iter: 172 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:22 - BendersSolver - WARNING - Iteration 173: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:24 - BendersSolver - INFO - Iter: 173 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.01s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:24 - BendersSolver - WARNING - Iteration 174: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:27 - BendersSolver - INFO - Iter: 174 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:27 - BendersSolver - WARNING - Iteration 175: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:29 - BendersSolver - INFO - Iter: 175 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:29 - BendersSolver - WARNING - Iteration 176: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:32 - BendersSolver - INFO - Iter: 176 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:32 - BendersSolver - WARNING - Iteration 177: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:34 - BendersSolver - INFO - Iter: 177 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:34 - BendersSolver - WARNING - Iteration 178: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:36 - BendersSolver - INFO - Iter: 178 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.53s | (M:0.00s, W:0.02s, A:1.64s, S:0.77s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:36 - BendersSolver - WARNING - Iteration 179: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:39 - BendersSolver - INFO - Iter: 179 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:39 - BendersSolver - WARNING - Iteration 180: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:41 - BendersSolver - INFO - Iter: 180 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:41 - BendersSolver - WARNING - Iteration 181: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:44 - BendersSolver - INFO - Iter: 181 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:44 - BendersSolver - WARNING - Iteration 182: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:46 - BendersSolver - INFO - Iter: 182 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.01s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:46 - BendersSolver - WARNING - Iteration 183: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:49 - BendersSolver - INFO - Iter: 183 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.63s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:49 - BendersSolver - WARNING - Iteration 184: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:51 - BendersSolver - INFO - Iter: 184 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.55s | (M:0.00s, W:0.02s, A:1.64s, S:0.78s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:51 - BendersSolver - WARNING - Iteration 185: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:54 - BendersSolver - INFO - Iter: 185 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.01s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:54 - BendersSolver - WARNING - Iteration 186: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:56 - BendersSolver - INFO - Iter: 186 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:56 - BendersSolver - WARNING - Iteration 187: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:00:59 - BendersSolver - INFO - Iter: 187 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.56s | (M:0.00s, W:0.02s, A:1.64s, S:0.79s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:00:59 - BendersSolver - WARNING - Iteration 188: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:01 - BendersSolver - INFO - Iter: 188 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:01 - BendersSolver - WARNING - Iteration 189: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:04 - BendersSolver - INFO - Iter: 189 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.39s | (M:0.00s, W:0.02s, A:1.64s, S:0.63s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:04 - BendersSolver - WARNING - Iteration 190: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:06 - BendersSolver - INFO - Iter: 190 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:06 - BendersSolver - WARNING - Iteration 191: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:08 - BendersSolver - INFO - Iter: 191 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.01s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:08 - BendersSolver - WARNING - Iteration 192: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:11 - BendersSolver - INFO - Iter: 192 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.63s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:11 - BendersSolver - WARNING - Iteration 193: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:13 - BendersSolver - INFO - Iter: 193 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:13 - BendersSolver - WARNING - Iteration 194: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:16 - BendersSolver - INFO - Iter: 194 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:16 - BendersSolver - WARNING - Iteration 195: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:18 - BendersSolver - INFO - Iter: 195 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:18 - BendersSolver - WARNING - Iteration 196: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:21 - BendersSolver - INFO - Iter: 196 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:21 - BendersSolver - WARNING - Iteration 197: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:23 - BendersSolver - INFO - Iter: 197 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:23 - BendersSolver - WARNING - Iteration 198: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:26 - BendersSolver - INFO - Iter: 198 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:26 - BendersSolver - WARNING - Iteration 199: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:28 - BendersSolver - INFO - Iter: 199 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.63s, S:0.70s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:28 - BendersSolver - WARNING - Iteration 200: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:30 - BendersSolver - INFO - Iter: 200 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:30 - BendersSolver - WARNING - Iteration 201: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:33 - BendersSolver - INFO - Iter: 201 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:33 - BendersSolver - WARNING - Iteration 202: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:35 - BendersSolver - INFO - Iter: 202 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:35 - BendersSolver - WARNING - Iteration 203: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:38 - BendersSolver - INFO - Iter: 203 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:38 - BendersSolver - WARNING - Iteration 204: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:40 - BendersSolver - INFO - Iter: 204 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.54s | (M:0.00s, W:0.02s, A:1.64s, S:0.78s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:40 - BendersSolver - WARNING - Iteration 205: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:43 - BendersSolver - INFO - Iter: 205 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.48s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:43 - BendersSolver - WARNING - Iteration 206: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:45 - BendersSolver - INFO - Iter: 206 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:45 - BendersSolver - WARNING - Iteration 207: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:48 - BendersSolver - INFO - Iter: 207 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.60s | (M:0.00s, W:0.02s, A:1.64s, S:0.84s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:48 - BendersSolver - WARNING - Iteration 208: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:50 - BendersSolver - INFO - Iter: 208 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:50 - BendersSolver - WARNING - Iteration 209: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:53 - BendersSolver - INFO - Iter: 209 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.63s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:53 - BendersSolver - WARNING - Iteration 210: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:55 - BendersSolver - INFO - Iter: 210 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:55 - BendersSolver - WARNING - Iteration 211: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:01:58 - BendersSolver - INFO - Iter: 211 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:01:58 - BendersSolver - WARNING - Iteration 212: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:00 - BendersSolver - INFO - Iter: 212 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:00 - BendersSolver - WARNING - Iteration 213: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:03 - BendersSolver - INFO - Iter: 213 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:03 - BendersSolver - WARNING - Iteration 214: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:05 - BendersSolver - INFO - Iter: 214 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:05 - BendersSolver - WARNING - Iteration 215: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:07 - BendersSolver - INFO - Iter: 215 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:07 - BendersSolver - WARNING - Iteration 216: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:10 - BendersSolver - INFO - Iter: 216 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:10 - BendersSolver - WARNING - Iteration 217: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:12 - BendersSolver - INFO - Iter: 217 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.37s | (M:0.01s, W:0.02s, A:1.64s, S:0.61s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:12 - BendersSolver - WARNING - Iteration 218: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:15 - BendersSolver - INFO - Iter: 218 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:15 - BendersSolver - WARNING - Iteration 219: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:17 - BendersSolver - INFO - Iter: 219 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.56s | (M:0.00s, W:0.02s, A:1.64s, S:0.80s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:17 - BendersSolver - WARNING - Iteration 220: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:20 - BendersSolver - INFO - Iter: 220 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:20 - BendersSolver - WARNING - Iteration 221: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:22 - BendersSolver - INFO - Iter: 221 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:22 - BendersSolver - WARNING - Iteration 222: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:25 - BendersSolver - INFO - Iter: 222 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:25 - BendersSolver - WARNING - Iteration 223: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:27 - BendersSolver - INFO - Iter: 223 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:27 - BendersSolver - WARNING - Iteration 224: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:30 - BendersSolver - INFO - Iter: 224 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:30 - BendersSolver - WARNING - Iteration 225: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:32 - BendersSolver - INFO - Iter: 225 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.59s | (M:0.00s, W:0.02s, A:1.64s, S:0.82s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:32 - BendersSolver - WARNING - Iteration 226: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:35 - BendersSolver - INFO - Iter: 226 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.01s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:35 - BendersSolver - WARNING - Iteration 227: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:37 - BendersSolver - INFO - Iter: 227 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.63s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:37 - BendersSolver - WARNING - Iteration 228: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:39 - BendersSolver - INFO - Iter: 228 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:39 - BendersSolver - WARNING - Iteration 229: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:42 - BendersSolver - INFO - Iter: 229 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.60s | (M:0.01s, W:0.02s, A:1.64s, S:0.83s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:42 - BendersSolver - WARNING - Iteration 230: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:44 - BendersSolver - INFO - Iter: 230 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.00s, W:0.02s, A:1.64s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:44 - BendersSolver - WARNING - Iteration 231: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:47 - BendersSolver - INFO - Iter: 231 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:47 - BendersSolver - WARNING - Iteration 232: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:49 - BendersSolver - INFO - Iter: 232 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:49 - BendersSolver - WARNING - Iteration 233: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:52 - BendersSolver - INFO - Iter: 233 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:52 - BendersSolver - WARNING - Iteration 234: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:54 - BendersSolver - INFO - Iter: 234 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.53s | (M:0.00s, W:0.02s, A:1.64s, S:0.77s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:54 - BendersSolver - WARNING - Iteration 235: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:57 - BendersSolver - INFO - Iter: 235 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.52s | (M:0.01s, W:0.02s, A:1.64s, S:0.76s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:57 - BendersSolver - WARNING - Iteration 236: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:02:59 - BendersSolver - INFO - Iter: 236 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.52s | (M:0.00s, W:0.02s, A:1.64s, S:0.76s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:02:59 - BendersSolver - WARNING - Iteration 237: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:02 - BendersSolver - INFO - Iter: 237 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:02 - BendersSolver - WARNING - Iteration 238: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:04 - BendersSolver - INFO - Iter: 238 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.63s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:04 - BendersSolver - WARNING - Iteration 239: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:07 - BendersSolver - INFO - Iter: 239 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.63s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:07 - BendersSolver - WARNING - Iteration 240: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:09 - BendersSolver - INFO - Iter: 240 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.59s | (M:0.00s, W:0.02s, A:1.64s, S:0.82s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:09 - BendersSolver - WARNING - Iteration 241: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:12 - BendersSolver - INFO - Iter: 241 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.01s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:12 - BendersSolver - WARNING - Iteration 242: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:14 - BendersSolver - INFO - Iter: 242 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.48s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:14 - BendersSolver - WARNING - Iteration 243: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:17 - BendersSolver - INFO - Iter: 243 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.55s | (M:0.00s, W:0.02s, A:1.64s, S:0.78s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:17 - BendersSolver - WARNING - Iteration 244: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:19 - BendersSolver - INFO - Iter: 244 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:19 - BendersSolver - WARNING - Iteration 245: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:22 - BendersSolver - INFO - Iter: 245 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:22 - BendersSolver - WARNING - Iteration 246: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:24 - BendersSolver - INFO - Iter: 246 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.57s | (M:0.00s, W:0.02s, A:1.64s, S:0.81s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:24 - BendersSolver - WARNING - Iteration 247: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:27 - BendersSolver - INFO - Iter: 247 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.01s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:27 - BendersSolver - WARNING - Iteration 248: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:29 - BendersSolver - INFO - Iter: 248 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:29 - BendersSolver - WARNING - Iteration 249: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:32 - BendersSolver - INFO - Iter: 249 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:32 - BendersSolver - WARNING - Iteration 250: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:34 - BendersSolver - INFO - Iter: 250 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:34 - BendersSolver - WARNING - Iteration 251: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:37 - BendersSolver - INFO - Iter: 251 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:37 - BendersSolver - WARNING - Iteration 252: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:39 - BendersSolver - INFO - Iter: 252 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.56s | (M:0.00s, W:0.02s, A:1.63s, S:0.80s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:39 - BendersSolver - WARNING - Iteration 253: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:42 - BendersSolver - INFO - Iter: 253 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.01s, W:0.02s, A:1.64s, S:0.73s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:42 - BendersSolver - WARNING - Iteration 254: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:44 - BendersSolver - INFO - Iter: 254 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.00s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:44 - BendersSolver - WARNING - Iteration 255: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:47 - BendersSolver - INFO - Iter: 255 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.58s | (M:0.00s, W:0.02s, A:1.64s, S:0.82s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:47 - BendersSolver - WARNING - Iteration 256: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:49 - BendersSolver - INFO - Iter: 256 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:49 - BendersSolver - WARNING - Iteration 257: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:52 - BendersSolver - INFO - Iter: 257 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.39s | (M:0.00s, W:0.02s, A:1.64s, S:0.63s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:52 - BendersSolver - WARNING - Iteration 258: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:54 - BendersSolver - INFO - Iter: 258 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:54 - BendersSolver - WARNING - Iteration 259: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:56 - BendersSolver - INFO - Iter: 259 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.40s | (M:0.01s, W:0.02s, A:1.63s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:56 - BendersSolver - WARNING - Iteration 260: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:03:59 - BendersSolver - INFO - Iter: 260 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:03:59 - BendersSolver - WARNING - Iteration 261: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:01 - BendersSolver - INFO - Iter: 261 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:01 - BendersSolver - WARNING - Iteration 262: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:04 - BendersSolver - INFO - Iter: 262 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.55s | (M:0.01s, W:0.02s, A:1.63s, S:0.79s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:04 - BendersSolver - WARNING - Iteration 263: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:06 - BendersSolver - INFO - Iter: 263 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:06 - BendersSolver - WARNING - Iteration 264: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:09 - BendersSolver - INFO - Iter: 264 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:09 - BendersSolver - WARNING - Iteration 265: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:11 - BendersSolver - INFO - Iter: 265 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:11 - BendersSolver - WARNING - Iteration 266: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:14 - BendersSolver - INFO - Iter: 266 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:14 - BendersSolver - WARNING - Iteration 267: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:16 - BendersSolver - INFO - Iter: 267 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.58s | (M:0.00s, W:0.02s, A:1.64s, S:0.82s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:16 - BendersSolver - WARNING - Iteration 268: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:19 - BendersSolver - INFO - Iter: 268 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.01s, W:0.02s, A:1.63s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:19 - BendersSolver - WARNING - Iteration 269: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:21 - BendersSolver - INFO - Iter: 269 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.48s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:21 - BendersSolver - WARNING - Iteration 270: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:24 - BendersSolver - INFO - Iter: 270 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:24 - BendersSolver - WARNING - Iteration 271: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:26 - BendersSolver - INFO - Iter: 271 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.55s | (M:0.01s, W:0.02s, A:1.64s, S:0.78s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:26 - BendersSolver - WARNING - Iteration 272: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:29 - BendersSolver - INFO - Iter: 272 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.71s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:29 - BendersSolver - WARNING - Iteration 273: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:31 - BendersSolver - INFO - Iter: 273 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:31 - BendersSolver - WARNING - Iteration 274: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:34 - BendersSolver - INFO - Iter: 274 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.01s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:34 - BendersSolver - WARNING - Iteration 275: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:36 - BendersSolver - INFO - Iter: 275 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.55s | (M:0.00s, W:0.02s, A:1.64s, S:0.79s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:36 - BendersSolver - WARNING - Iteration 276: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:39 - BendersSolver - INFO - Iter: 276 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.73s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:39 - BendersSolver - WARNING - Iteration 277: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:41 - BendersSolver - INFO - Iter: 277 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.01s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:41 - BendersSolver - WARNING - Iteration 278: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:44 - BendersSolver - INFO - Iter: 278 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.39s | (M:0.00s, W:0.02s, A:1.63s, S:0.64s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:44 - BendersSolver - WARNING - Iteration 279: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:46 - BendersSolver - INFO - Iter: 279 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.63s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:46 - BendersSolver - WARNING - Iteration 280: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:48 - BendersSolver - INFO - Iter: 280 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.43s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:48 - BendersSolver - WARNING - Iteration 281: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:51 - BendersSolver - INFO - Iter: 281 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.56s | (M:0.00s, W:0.02s, A:1.64s, S:0.80s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:51 - BendersSolver - WARNING - Iteration 282: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:53 - BendersSolver - INFO - Iter: 282 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:53 - BendersSolver - WARNING - Iteration 283: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:56 - BendersSolver - INFO - Iter: 283 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:56 - BendersSolver - WARNING - Iteration 284: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:04:58 - BendersSolver - INFO - Iter: 284 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:04:58 - BendersSolver - WARNING - Iteration 285: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:01 - BendersSolver - INFO - Iter: 285 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.01s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:01 - BendersSolver - WARNING - Iteration 286: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:03 - BendersSolver - INFO - Iter: 286 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.61s | (M:0.00s, W:0.02s, A:1.64s, S:0.84s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:03 - BendersSolver - WARNING - Iteration 287: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:06 - BendersSolver - INFO - Iter: 287 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.51s | (M:0.01s, W:0.02s, A:1.64s, S:0.75s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:06 - BendersSolver - WARNING - Iteration 288: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:08 - BendersSolver - INFO - Iter: 288 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.01s, W:0.02s, A:1.64s, S:0.66s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:08 - BendersSolver - WARNING - Iteration 289: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:11 - BendersSolver - INFO - Iter: 289 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.63s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:11 - BendersSolver - WARNING - Iteration 290: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:13 - BendersSolver - INFO - Iter: 290 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:13 - BendersSolver - WARNING - Iteration 291: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:16 - BendersSolver - INFO - Iter: 291 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.47s | (M:0.00s, W:0.02s, A:1.64s, S:0.72s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:16 - BendersSolver - WARNING - Iteration 292: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:18 - BendersSolver - INFO - Iter: 292 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.42s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:18 - BendersSolver - WARNING - Iteration 293: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:21 - BendersSolver - INFO - Iter: 293 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.67s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:21 - BendersSolver - WARNING - Iteration 294: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:23 - BendersSolver - INFO - Iter: 294 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.49s | (M:0.01s, W:0.02s, A:1.63s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:23 - BendersSolver - WARNING - Iteration 295: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:26 - BendersSolver - INFO - Iter: 295 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.52s | (M:0.00s, W:0.02s, A:1.64s, S:0.75s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:26 - BendersSolver - WARNING - Iteration 296: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:28 - BendersSolver - INFO - Iter: 296 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.44s | (M:0.00s, W:0.02s, A:1.64s, S:0.68s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:28 - BendersSolver - WARNING - Iteration 297: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:30 - BendersSolver - INFO - Iter: 297 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.41s | (M:0.01s, W:0.02s, A:1.64s, S:0.65s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:30 - BendersSolver - WARNING - Iteration 298: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:33 - BendersSolver - INFO - Iter: 298 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.46s | (M:0.00s, W:0.02s, A:1.64s, S:0.70s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:33 - BendersSolver - WARNING - Iteration 299: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:35 - BendersSolver - INFO - Iter: 299 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.50s | (M:0.00s, W:0.02s, A:1.64s, S:0.74s, D:0.08s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:35 - BendersSolver - WARNING - Iteration 300: Perceived decrease is negative (-0.0305). Numerical issues may be present.
+2025-09-06 22:05:38 - BendersSolver - INFO - Iter: 300 | Success: N | FCD: inf | CostMaster: 1.5498e+07 | CostArgmax: 1.5499e+07 | Rho: 1.00e+06 | CutAdded: N | TimeIter: 2.45s | (M:0.00s, W:0.02s, A:1.64s, S:0.69s, D:0.09s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 1.0000 | Optimal%: 0.00% | delta_x_norm: 0.0001
+2025-09-06 22:05:38 - BendersSolver - INFO - Reached maximum iterations.
+2025-09-06 22:05:38 - BendersSolver - INFO - --- Benders Decomposition Loop Finished ---
+2025-09-06 22:05:38 - BendersSolver - INFO - --- Starting Solution Validation ---
+2025-09-06 22:05:38 - BendersSolver - INFO - Validating incumbent solution using control variate method...
+2025-09-06 22:05:38 - BendersSolver - INFO - Configuration: N1=200,000 LP solves, N2=10,000,000 GPU evaluations, 95.0% confidence
+2025-09-06 22:05:38 - src.control_variate_validator - INFO - Random seed set to 123456 for reproducible results
+2025-09-06 22:05:38 - src.control_variate_validator - INFO - Starting control variate validation with N1=200000, N2=10000000, confidence=0.95
+2025-09-06 22:05:38 - src.control_variate_validator - INFO - Generating independent scenario samples...
+2025-09-06 22:06:11 - src.control_variate_validator - INFO - Computing control variate estimates using 10000000 scenarios...
+2025-09-06 22:06:11 - src.control_variate_validator - INFO - N2=10000000 exceeds MAX_OMEGA=1000000. Using batched processing for large sample.
+2025-09-06 22:06:11 - src.control_variate_validator - INFO - Processing 10000000 scenarios in batches of 1000000
+2025-09-06 22:06:28 - src.argmax_operation - INFO - Disabled TF32
+2025-09-06 22:06:28 - src.control_variate_validator - INFO - Computing exact LP values using 200000 scenarios...
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Computing correction term and final estimate...
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Monte Carlo statistics from exact LP values:
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Mean: 9678519.214592
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Standard deviation: 332290.010640
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Sample size: 200000
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Standard error: 743.023052
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Traditional MC CI (95%): [9677062.907357, 9679975.521827]
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Traditional MC CI width: 2912.614470
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Difference statistics:
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Min difference: -4.750529
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Max difference: 1283.005781
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Mean difference (Δ): 0.960035
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Std of differences: 9.586055
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Sample size for correction: 200000
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Q standard deviation: 332290.010640
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   D standard deviation: 9.586055
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Validation complete in 63.02s. Second-stage value function E[Q(x,ω)]: 9679304.8367
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Second-stage CI (95.0%): [9679099.2751, 9679510.3984]
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Second-stage CI width: 411.1233
+2025-09-06 22:06:41 - src.control_variate_validator - INFO - Timing breakdown:
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Scenario generation: 33.22s (52.7%)
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   GPU computation: 17.39s (27.6%)
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   LP computation: 12.40s (19.7%)
+2025-09-06 22:06:41 - src.control_variate_validator - INFO -   Other (correction & stats): 0.00s (0.0%)
+2025-09-06 22:06:41 - BendersSolver - INFO - Validation completed successfully in 63.03s
+2025-09-06 22:06:41 - BendersSolver - INFO - Expected total cost (c^T x + E[Q(x,ω)]): 15498750.437283 [15498544.875649, 15498955.998918]
+2025-09-06 22:06:41 - BendersSolver - INFO - Total cost CI width: 411.123269
+2025-09-06 22:06:41 - BendersSolver - INFO - Detailed validation results written to: logs/validation_unknown_20250906_220641.log
+2025-09-06 22:06:41 - BendersSolver - INFO - BendersSolver cleanup called.

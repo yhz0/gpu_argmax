@@ -119,7 +119,7 @@ config = {
     
     # Dual management
     'num_duals_to_add_per_iteration': 10000,    # Max duals added per iteration
-    'argmax_tol_cutoff': 1e-4,       # Coverage tolerance (unused in current version)
+    'argmax_tol_cutoff': 1e-4,       # Coverage tolerance
 }
 ```
 

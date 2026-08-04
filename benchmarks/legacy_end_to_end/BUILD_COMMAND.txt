@@ -1,0 +1,1 @@
+make -C SD -B all CPLEXDIR=$HOME/SD/cplex SYSTEM=x86-64_linux LIBFORMAT=static_pic

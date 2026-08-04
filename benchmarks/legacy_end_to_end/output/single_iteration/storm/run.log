@@ -1,0 +1,68 @@
+Successfully read all the files for problem: storm.
+
+Optimal objective function value for (relaxed) mean value problem = 15459266.424983
+Lower bounds computed = 0.000	
+Starting two-stage stochastic decomposition.
+====================================================================================================================================
+Stage optimization problem for given input s_t = (x_t, omega_t) is in the following form : 
+
+				 h_t(s_t) = c_t*x_t + min d_t*u_t
+				                      s.t. D_t u_t = b_t - C_t x_t,
+
+with the following linear dynamics: x_{t+} = a_{t+} + A_{t+}x_t + B_{t+}u_t.
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+====================================================================================================================================
+-------------------------------------------------------- Problem Information -------------------------------------------------------
+====================================================================================================================================
+Problem                            : storm
+Number of stages                   : 2
+------------------------------------------------------------------------------------------------------------------------------------
+Stage 0
+Number of decision variables (u_t) = 121		(Continuous = 121	Integer = 0	Binary = 0)
+Number of constraints              = 185
+Number of random variables (omega) = 0
+------------------------------------------------------------------------------------------------------------------------------------
+Stage 1
+Number of decision variables (u_t) = 1259		(Continuous = 1259	Integer = 0	Binary = 0)
+Number of constraints              = 528
+Number of random variables (omega) = 117		(a_t = 0; b_t = 117; c_t = 0; d_t = 0; A_t = 0; B_t = 0; C_t = 0; D_t = 0)
+====================================================================================================================================
+
+====================================================================================================================================
+Replication-1
+
+Iteration-   1: 
+Iteration- 101: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Iteration- 201: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+--------------------------------------- Problem Information ----------------------------------------
+
+Problem                                : TIME1
+First Stage Rows                       : 185
+First Stage Columns                    : 121
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 247
+Lower bound estimate                   : 15505294.583213
+Total time                             : 2.874161
+Total time to solve master             : 1.639435
+Total time to solve subproblems        : 0.189676
+Total time in argmax procedure         : 0.375581
+Total time in verifying optimality     : 0.000000
+
+Starting evaluation.
+..
+-------------------------------------------- Evaluation --------------------------------------------
+
+Upper bound estimate                   : 15536093.192025
+Error in estimation                    : 0.004646
+Confidence interval at 95%             : [15500005.316114, 15572181.067936]
+Number of observations                 : 250
+
+Wall-clock optimization phase (seconds)   : 2.302936
+Wall-clock validation phase (seconds)     : 0.060022
+
+Successfully completed two-stage stochastic decomposition algorithm.

@@ -61,6 +61,11 @@ cover/
 
 # Django stuff:
 *.log
+!benchmarks/legacy_end_to_end/output/**/run.log
+!benchmarks/legacy_end_to_end/src/spInput/**/*.log
+!benchmarks/results/gpu_end_to_end_logs/*.log
+*~
+
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
@@ -178,3 +183,8 @@ pyrightconfig.json
 # Exclude data files and intermediate description files.
 *.h5
 combined_docstrings.txt
+
+# Retain legacy build provenance even though generic build directories are
+# ignored above.
+!benchmarks/legacy_end_to_end/build/
+!benchmarks/legacy_end_to_end/build/**

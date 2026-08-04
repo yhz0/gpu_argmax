@@ -23,7 +23,6 @@ This group contains attributes providing context about the SAA problem and its s
     * `num_y` (int): Number of second-stage variables per scenario.
     * `num_cons1` (int): Number of first-stage constraints.
     * `num_cons2` (int): Number of second-stage constraints per scenario.
-    * `num_stochastic_elements` (int): Number of unique RHS elements specified as stochastic in the `.sto` file.
     * `solution_status_code` (int): The Gurobi status code after optimization (e.g., 2 for Optimal, 3 for Infeasible). -1 if solve wasn't completed.
     * `optimal_objective` (float): The optimal objective function value (only present if `solution_status_code` is Optimal).
 
@@ -58,18 +57,15 @@ Contains the primal and dual solution information, **populated only if the model
             * These are derived by multiplying the dual values obtained from the SAA extensive form solution by the total number of scenarios (N).
             * Row `s` contains the unscaled dual vector `pi` for the second-stage constraints corresponding to scenario `s`.
             * *Compression: gzip*
+        * `rc` (Dataset, float):
+            * Reduced costs returned by the parallel second-stage re-solves.
+            * *Compression: gzip when populated*
 
 ### 4. `/basis` Group
 
 Contains the optimal basis information, **populated only if the model was solved to optimality**. If not optimal or if basis extraction failed, datasets will exist but may be empty placeholders.
 
 * **Datasets:** (Stored as `int8`, representing Gurobi basis status codes: e.g., 0=basic, -1=nonbasic at lower, -2=nonbasic at upper, -3=superbasic)
-    * `cbasis_x` (Dataset, int8, shape: `(num_cons1,)`):
-        * Basis status for the first-stage constraints.
-        * *Compression: gzip*
-    * `vbasis_x` (Dataset, int8, shape: `(num_x,)`):
-        * Basis status for the first-stage variables.
-        * *Compression: gzip*
     * `cbasis_y_all` (Dataset, int8, shape: `(N, num_cons2)`):
         * Basis status for the second-stage constraints for each scenario.
         * Row `s` corresponds to scenario `s`.
@@ -79,4 +75,7 @@ Contains the optimal basis information, **populated only if the model was solved
         * Row `s` corresponds to scenario `s`.
         * *Compression: gzip*
 
-**Note on Empty Placeholders:** If the model did not solve to optimality, or if certain parts of the problem don't exist (e.g., no second-stage variables), the corresponding datasets under `/solution` and `/basis` will still be created but will be empty arrays with the correct number of dimensions (e.g., shape `(N, 0)` if `num_y` is 0) to maintain a consistent file structure.
+**Note on Empty Placeholders:** If the model did not solve to optimality or the
+second-stage basis could not be extracted, the corresponding datasets under
+`/solution` and `/basis` are written as empty arrays. Consumers should check
+`solution_status_code` and dataset shapes before using them.

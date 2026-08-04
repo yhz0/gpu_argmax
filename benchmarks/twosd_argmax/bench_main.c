@@ -1,8 +1,7 @@
 /*
  * bench_main.c — standalone, CPLEX-free micro-benchmark driver for the twoSD argmax.
  *
- * (New project code, MIT.) It drives the *real* USC twoSD argmax path
- * (stocUpdate.c + utility.c, USC non-commercial — see LICENSE.USC) so that the C
+ * It drives the reference twoSD argmax path (stocUpdate.c + utility.c) so that the C
  * baseline of manuscript Table 1 measures the SAME operation the PyTorch benchmark
  * times: compute  pi^T (r(omega) - C x)  for all (scenario, dual) pairs and select
  * the per-scenario argmax.

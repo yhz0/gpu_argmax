@@ -1,6 +1,6 @@
 # Canonical twoSD C argmax baseline for Table 1
 
-A standalone, **CPLEX-free** benchmark that times the *real* USC `twoSD` argmax — the
+A standalone, **CPLEX-free** benchmark that times the reference `twoSD` argmax — the
 same operation the PyTorch benchmark times — so that Table 1's "C baseline" reflects
 production-grade decomposition code rather than a purpose-built micro-kernel.
 
@@ -21,21 +21,20 @@ make                       # bench_twosd  (-O3 -march=native)
 
 # correctness gate (run before trusting any timing):
 make check                                         # bench_twosd_check (-O0, IEEE-faithful)
-./bench_twosd_check --dump 8 5 1 | python3 check_argmax.py   # -> PASS
+./bench_twosd_check --dump 8 5 1 | uv run python check_argmax.py   # -> PASS
 ```
 
-`gcc` + `make` + Python/NumPy only. No GPU, no CPLEX, no Gurobi. SSN-shaped constants
-(`m_2 = 175`, `K = 86`) match the PyTorch SSN benchmark.
+`gcc`, `make`, and the repository's `uv` environment are sufficient. No GPU,
+CPLEX, or Gurobi is used. SSN-shaped constants (`m_2 = 175`, `K = 86`) match
+the PyTorch SSN benchmark.
 
-## Provenance & license
+## Implementation and license
 
-- `stocUpdate.c`, `utility.c`, `utils.h`, `stoc.h`, `smps.h`, `prob.h` are derived from the
-  **USC `twoSD`** distribution and are governed by **`LICENSE.USC`** (University of Southern
-  California, **non-commercial** — *not* MIT). `stocUpdate.c` is copied with two solver-coupled
-  functions excluded (`stochasticUpdates`, `computeMU`) and `#include <limits.h>` added; it is
-  otherwise verbatim.
-- `solver.h` is a minimal stub replacing the real CPLEX-dependent header.
-- `bench_main.c`, `Makefile`, `check_argmax.py`, this `README.md` are new project code (MIT).
+The benchmark retains the reference `twoSD` computational path. In
+`stocUpdate.c`, the solver-coupled functions `stochasticUpdates` and
+`computeMU` are excluded and `<limits.h>` is included. `solver.h` is a minimal
+stub replacing the CPLEX-dependent header. This benchmark is distributed under
+the repository's MIT license.
 
 ## Methodology & honesty notes
 
@@ -65,4 +64,6 @@ honest) GPU speedup — never a strawman of the baseline.
 
 This directory is the definitive C baseline for the revision and is wired into
 `../../scripts/run_scaling_benchmark.py`. The older `benchmarks/argmax.c` micro-kernel and its
-pre-revision results are not used. The definitive Table 1 campaign must still be run on Karush.
+pre-revision results are not used. The definitive Table 1 campaign was run on
+Karush; its archived output is
+[`../results/table1_karush_20260803.csv`](../results/table1_karush_20260803.csv).

@@ -1,7 +1,7 @@
 Implementing an LRU Eviction Policy for the Dual Solution Pool
 This document outlines the motivation and a concrete plan for integrating a Least Recently Used (LRU) eviction policy into the ArgmaxOperation class. The goal is to intelligently manage a fixed-size pool of dual solutions, ensuring that the most relevant solutions are retained as the decomposition algorithm progresses.
 
-1. Motivation and Goal 🧠
+1. Motivation and Goal
 The ArgmaxOperation class stores a pool of dual solutions (and their corresponding bases) up to a fixed capacity, MAX_PI. The original implementation would fill this pool and then reject any new solutions.
 
 The Problem: In decomposition algorithms like Benders or Stochastic Decomposition, the quality and relevance of dual solutions change over time.

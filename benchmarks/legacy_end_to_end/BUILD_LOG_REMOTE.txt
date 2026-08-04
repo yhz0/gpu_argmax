@@ -1,0 +1,132 @@
+make: Entering directory '/home/zhangyih/SD'
+Building file: src/algo.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/algo.d" -MT"src/algo.o" -o "src/algo.o" -c "src/algo.c"
+Finished building: src/algo.c
+ 
+Building file: src/compromise.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/compromise.d" -MT"src/compromise.o" -o "src/compromise.o" -c "src/compromise.c"
+src/compromise.c: In function ‘buildCompromise’:
+src/compromise.c:115:31: warning: ‘%s’ directive writing up to 31 bytes into a region of size 29 [-Wformat-overflow=]
+  115 |         sprintf(tempName, "eta%s", batchNameSuffix);
+      |                               ^~   ~~~~~~~~~~~~~~~
+src/compromise.c:115:9: note: ‘sprintf’ output between 4 and 35 bytes into a destination of size 32
+  115 |         sprintf(tempName, "eta%s", batchNameSuffix);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Finished building: src/compromise.c
+ 
+Building file: src/cuts.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/cuts.d" -MT"src/cuts.o" -o "src/cuts.o" -c "src/cuts.c"
+Finished building: src/cuts.c
+ 
+Building file: src/evaluate.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/evaluate.d" -MT"src/evaluate.o" -o "src/evaluate.o" -c "src/evaluate.c"
+Finished building: src/evaluate.c
+ 
+Building file: src/master.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/master.d" -MT"src/master.o" -o "src/master.o" -c "src/master.c"
+Finished building: src/master.c
+ 
+Building file: src/optimal.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/optimal.d" -MT"src/optimal.o" -o "src/optimal.o" -c "src/optimal.c"
+Finished building: src/optimal.c
+ 
+Building file: src/prob.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/prob.d" -MT"src/prob.o" -o "src/prob.o" -c "src/prob.c"
+Finished building: src/prob.c
+ 
+Building file: src/randCost.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/randCost.d" -MT"src/randCost.o" -o "src/randCost.o" -c "src/randCost.c"
+src/randCost.c: In function ‘calcBasis’:
+src/randCost.c:18:52: warning: unused variable ‘basisVal’ [-Wunused-variable]
+   18 |         vector  basicCost, costVector, tempPsiRow, basisVal;
+      |                                                    ^~~~~~~~
+Finished building: src/randCost.c
+ 
+Building file: src/rvgen.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/rvgen.d" -MT"src/rvgen.o" -o "src/rvgen.o" -c "src/rvgen.c"
+Finished building: src/rvgen.c
+ 
+Building file: src/setup.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/setup.d" -MT"src/setup.o" -o "src/setup.o" -c "src/setup.c"
+Finished building: src/setup.c
+ 
+Building file: src/smps.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/smps.d" -MT"src/smps.o" -o "src/smps.o" -c "src/smps.c"
+Finished building: src/smps.c
+ 
+Building file: src/soln.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/soln.d" -MT"src/soln.o" -o "src/soln.o" -c "src/soln.c"
+Finished building: src/soln.c
+ 
+Building file: src/solver.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/solver.d" -MT"src/solver.o" -o "src/solver.o" -c "src/solver.c"
+Finished building: src/solver.c
+ 
+Building file: src/stocUpdate.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/stocUpdate.d" -MT"src/stocUpdate.o" -o "src/stocUpdate.o" -c "src/stocUpdate.c"
+Finished building: src/stocUpdate.c
+ 
+Building file: src/subprob.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/subprob.d" -MT"src/subprob.o" -o "src/subprob.o" -c "src/subprob.c"
+Finished building: src/subprob.c
+ 
+Building file: src/twoSD.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/twoSD.d" -MT"src/twoSD.o" -o "src/twoSD.o" -c "src/twoSD.c"
+src/twoSD.c: In function ‘readConfig’:
+src/twoSD.c:118:38: warning: format ‘%ld’ expects argument of type ‘long int *’, but argument 3 has type ‘long long int *’ [-Wformat=]
+  118 |                         fscanf(fptr, "%" PRId64, &config.RUN_SEED[config.NUM_REPS+1]);
+      |                                      ^~~         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                  |
+      |                                                  long long int *
+In file included from src/twoSD.c:14:
+/usr/include/inttypes.h:57:41: note: format string is defined here
+   57 | # define PRId64         __PRI64_PREFIX "d"
+src/twoSD.c:160:38: warning: format ‘%ld’ expects argument of type ‘long int *’, but argument 3 has type ‘long long int *’ [-Wformat=]
+  160 |                         fscanf(fptr, "%" PRId64, &config.EVAL_SEED[r2++]);
+      |                                      ^~~         ~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                  |
+      |                                                  long long int *
+In file included from src/twoSD.c:14:
+/usr/include/inttypes.h:57:41: note: format string is defined here
+   57 | # define PRId64         __PRI64_PREFIX "d"
+Finished building: src/twoSD.c
+ 
+Building file: src/utility.c
+Invoking: Cross GCC Compiler
+gcc -I/home/zhangyih/SD/cplex/include -I./src -O0 -g3 -Wall -c -fmessage-length=0 -fPIC -fexceptions -m64 -MMD -MP -MF"src/utility.d" -MT"src/utility.o" -o "src/utility.o" -c "src/utility.c"
+src/utility.c: In function ‘getLine’:
+src/utility.c:92:26: warning: ‘fgets’ writing 10000 bytes into a region of size 256 overflows the destination [-Wstringop-overflow=]
+   92 |                 strptr = fgets(input_str, 10000, *input);
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/utility.c:85:17: note: destination object ‘input_str’ of size 256
+   85 |         char    input_str[BLOCKSIZE], *strptr, *token;
+      |                 ^~~~~~~~~
+In file included from src/utils.h:11,
+                 from src/utility.c:8:
+/usr/include/stdio.h:592:14: note: in a call to function ‘fgets’ declared with attribute ‘access (write_only, 1, 2)’
+  592 | extern char *fgets (char *__restrict __s, int __n, FILE *__restrict __stream)
+      |              ^~~~~
+Finished building: src/utility.c
+ 
+Building target: twoSD
+Invoking: Cross GCC Linker
+gcc -L/home/zhangyih/SD/cplex/lib/x86-64_linux/static_pic -o "twoSD" ./src/algo.o ./src/compromise.o ./src/cuts.o ./src/evaluate.o ./src/master.o ./src/optimal.o ./src/prob.o ./src/randCost.o ./src/rvgen.o ./src/setup.o ./src/smps.o ./src/soln.o ./src/solver.o ./src/stocUpdate.o ./src/subprob.o ./src/twoSD.o ./src/utility.o  -lilocplex -lcplex -lpthread -lm -ldl
+Finished building target: twoSD
+ 
+make: Leaving directory '/home/zhangyih/SD'

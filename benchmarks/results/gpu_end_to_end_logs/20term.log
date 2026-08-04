@@ -1,0 +1,961 @@
+2025-09-06 18:22:48 - BendersSolver - INFO - --- Starting Problem Setup ---
+2025-09-06 18:22:48 - src.smps_reader - INFO - Initialized SMPSReader for core='20.mps', time='20.tim', sto='20.sto'
+2025-09-06 18:22:48 - src.smps_reader - INFO - Loading core file: ./smps_data/20/20.mps...
+2025-09-06 18:22:48 - src.smps_reader - INFO - Core file read successfully. Model '' has 827 vars, 127 constraints.
+2025-09-06 18:22:48 - src.smps_reader - INFO - Parsing implicit time file: ./smps_data/20/20.tim...
+2025-09-06 18:22:48 - src.smps_reader - INFO - Found stage 2 start markers: Col='COL00064', Row='ROW00004'
+2025-09-06 18:22:48 - src.smps_reader - INFO - Parsing stochastic file: ./smps_data/20/20.sto...
+2025-09-06 18:22:48 - src.smps_reader - INFO - Parsed and validated distributions for 40 RHS elements.
+2025-09-06 18:22:48 - src.smps_reader - INFO - Determining stage variable/constraint indices...
+2025-09-06 18:22:48 - src.smps_reader - INFO - Stage 2 starts at var index 63, constraint index 3.
+2025-09-06 18:22:48 - src.smps_reader - INFO - Stage 1: 63 vars, 3 constraints.
+2025-09-06 18:22:48 - src.smps_reader - INFO - Stage 2: 764 vars, 124 constraints.
+2025-09-06 18:22:48 - src.smps_reader - INFO - Extracting deterministic coefficients...
+2025-09-06 18:22:48 - src.smps_reader - INFO - Found 40 stochastic rows relative to stage 2 constraints.
+2025-09-06 18:22:48 - src.smps_reader - INFO - SMPSReader extraction complete.
+2025-09-06 18:22:48 - BendersSolver - INFO - SMPSReader loaded and data extracted.
+2025-09-06 18:22:48 - src.argmax_operation - INFO - Initializing ArgmaxOperation...
+2025-09-06 18:22:50 - src.argmax_operation - INFO - Using device: cuda
+2025-09-06 18:22:50 - src.argmax_operation - INFO - Enabled TF32
+2025-09-06 18:22:50 - src.argmax_operation - INFO - Allocating CPU memory for basis...
+2025-09-06 18:22:50 - src.argmax_operation - INFO - Allocating memory on device cuda...
+/home/zhangyih/gpu_argmax/src/argmax_operation.py:172: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  self.C_gpu_fp64_transpose = torch.sparse_csr_tensor(
+2025-09-06 18:22:50 - src.argmax_operation - INFO - Initialization complete (2.49s).
+2025-09-06 18:22:50 - BendersSolver - INFO - ArgmaxOperation initialized.
+Set parameter Username
+2025-09-06 18:22:50 - gurobipy - INFO - Set parameter Username
+Set parameter LicenseID to value 2688742
+2025-09-06 18:22:50 - gurobipy - INFO - Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+2025-09-06 18:22:50 - gurobipy - INFO - Academic license - for non-commercial use only - expires 2026-07-17
+2025-09-06 18:22:50 - BendersSolver - INFO - RegularizedBendersMasterProblem initialized.
+2025-09-06 18:22:50 - src.regularized_benders.RegularizedBendersMasterProblem - INFO - Creating/rebuilding regularized Benders master problem: 'InitialBendersMaster'
+2025-09-06 18:22:50 - src.regularized_benders.RegularizedBendersMasterProblem - WARNING - The lower bound for eta ('eta_expected_cost') is currently -GRB.INFINITY. If no cuts are added, the model may be unbounded.
+2025-09-06 18:22:50 - BendersSolver - INFO - Master problem created. ETA lower bound set to -10000000.0.
+2025-09-06 18:22:50 - BendersSolver - INFO - ParallelSecondStageWorker initialized with 192 workers.
+2025-09-06 18:22:50 - src.control_variate_validator - INFO - ControlVariateValidator initialized successfully
+2025-09-06 18:22:50 - BendersSolver - INFO - ControlVariateValidator initialized.
+2025-09-06 18:22:51 - BendersSolver - INFO - Sample pool of 1000000 scenarios (short_delta_r) generated and added to ArgmaxOperation.
+2025-09-06 18:22:51 - BendersSolver - INFO - Loaded x_init from ./20_100scen_results.h5 with shape (63,)
+2025-09-06 18:22:51 - BendersSolver - INFO - Loaded and added 100 initial dual solutions to ArgmaxOperation from ./20_100scen_results.h5.
+2025-09-06 18:22:51 - BendersSolver - INFO - --- Problem Setup Complete ---
+2025-09-06 18:22:51 - BendersSolver - INFO - --- Starting Benders Decomposition Loop (Incumbent Strategy) ---
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Set parameter Username
+Set parameter LicenseID to value 2688742
+Academic license - for non-commercial use only - expires 2026-07-17
+Academic license - for non-commercial use only - expires 2026-07-17
+2025-09-06 18:23:02 - BendersSolver - INFO - Iter:   1 | Success: N | FCD: -10.1529 | CostMaster: -9.9698e+06 | CostArgmax: 4.3775e+05 | Rho: 2.00e+00 | CutAdded: Y | TimeIter: 10.22s | (M:0.00s, W:0.14s, A:0.11s, S:9.80s, D:0.12s, C:0.04s) | ArgmaxNumPi: 5100 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 139.5457
+2025-09-06 18:23:02 - BendersSolver - INFO - Iter:   2 | Success: N | FCD: -0.1052 | CostMaster: -4.2520e+06 | CostArgmax: 9.9798e+05 | Rho: 4.00e+00 | CutAdded: Y | TimeIter: 0.70s | (M:0.00s, W:0.00s, A:0.12s, S:0.48s, D:0.09s, C:0.00s) | ArgmaxNumPi: 8406 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 1905.6067
+2025-09-06 18:23:03 - BendersSolver - INFO - Iter:   3 | Success: N | FCD: -0.8137 | CostMaster: -1.5986e+05 | CostArgmax: 6.5930e+05 | Rho: 8.00e+00 | CutAdded: Y | TimeIter: 0.60s | (M:0.00s, W:0.00s, A:0.11s, S:0.42s, D:0.06s, C:0.00s) | ArgmaxNumPi: 10266 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 386.7084
+2025-09-06 18:23:04 - BendersSolver - INFO - Iter:   4 | Success: N | FCD: -0.2435 | CostMaster: 2.8526e+04 | CostArgmax: 3.0473e+05 | Rho: 1.60e+01 | CutAdded: Y | TimeIter: 0.79s | (M:0.00s, W:0.00s, A:0.17s, S:0.49s, D:0.12s, C:0.00s) | ArgmaxNumPi: 15258 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 165.1477
+2025-09-06 18:23:05 - BendersSolver - INFO - Iter:   5 | Success: N | FCD: -0.6745 | CostMaster: 2.0761e+05 | CostArgmax: 2.9895e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 0.80s | (M:0.00s, W:0.00s, A:0.20s, S:0.46s, D:0.12s, C:0.00s) | ArgmaxNumPi: 20258 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 69.1723
+2025-09-06 18:23:05 - BendersSolver - INFO - Iter:   6 | Success: N | FCD: -0.3924 | CostMaster: 2.3489e+05 | CostArgmax: 2.6021e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 0.90s | (M:0.00s, W:0.00s, A:0.23s, S:0.54s, D:0.12s, C:0.00s) | ArgmaxNumPi: 25258 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 22.4318
+2025-09-06 18:23:06 - BendersSolver - INFO - Iter:   7 | Success: N | FCD: -0.8693 | CostMaster: 2.4931e+05 | CostArgmax: 2.5664e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 0.98s | (M:0.00s, W:0.00s, A:0.27s, S:0.58s, D:0.12s, C:0.00s) | ArgmaxNumPi: 30258 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 7.4780
+2025-09-06 18:23:08 - BendersSolver - INFO - Iter:   8 | Success: N | FCD: -0.8495 | CostMaster: 2.5165e+05 | CostArgmax: 2.5456e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 1.13s | (M:0.00s, W:0.00s, A:0.31s, S:0.67s, D:0.12s, C:0.01s) | ArgmaxNumPi: 35258 | LPScenarios: 10000 | CoverageFraction: 0.0009 | Optimal%: 0.00% | delta_x_norm: 2.7822
+2025-09-06 18:23:09 - BendersSolver - INFO - Iter:   9 | Success: N | FCD: -0.6028 | CostMaster: 2.5316e+05 | CostArgmax: 2.5389e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 1.09s | (M:0.00s, W:0.01s, A:0.35s, S:0.60s, D:0.12s, C:0.00s) | ArgmaxNumPi: 40258 | LPScenarios: 10000 | CoverageFraction: 0.0000 | Optimal%: 0.00% | delta_x_norm: 1.5028
+2025-09-06 18:23:10 - BendersSolver - INFO - Iter:  10 | Success: N | FCD: -0.0139 | CostMaster: 2.5343e+05 | CostArgmax: 2.5368e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 1.07s | (M:0.00s, W:0.01s, A:0.39s, S:0.53s, D:0.12s, C:0.01s) | ArgmaxNumPi: 45258 | LPScenarios: 10000 | CoverageFraction: 0.0014 | Optimal%: 0.00% | delta_x_norm: 0.2449
+2025-09-06 18:23:11 - BendersSolver - INFO - Iter:  11 | Success: N | FCD: -0.4021 | CostMaster: 2.5368e+05 | CostArgmax: 2.5372e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 1.16s | (M:0.00s, W:0.01s, A:0.43s, S:0.59s, D:0.12s, C:0.01s) | ArgmaxNumPi: 50258 | LPScenarios: 10000 | CoverageFraction: 0.0163 | Optimal%: 0.00% | delta_x_norm: 0.0574
+2025-09-06 18:23:12 - BendersSolver - INFO - Iter:  12 | Success: N | FCD: 0.2973 | CostMaster: 2.5372e+05 | CostArgmax: 2.5374e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 1.36s | (M:0.00s, W:0.01s, A:0.57s, S:0.65s, D:0.12s, C:0.01s) | ArgmaxNumPi: 55258 | LPScenarios: 10000 | CoverageFraction: 0.0130 | Optimal%: 0.00% | delta_x_norm: 0.0536
+2025-09-06 18:23:14 - BendersSolver - INFO - Iter:  13 | Success: N | FCD: 0.2429 | CostMaster: 2.5374e+05 | CostArgmax: 2.5378e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 1.36s | (M:0.00s, W:0.01s, A:0.63s, S:0.58s, D:0.12s, C:0.01s) | ArgmaxNumPi: 60258 | LPScenarios: 10000 | CoverageFraction: 0.0302 | Optimal%: 0.00% | delta_x_norm: 0.0136
+2025-09-06 18:23:15 - BendersSolver - INFO - Iter:  14 | Success: N | FCD: 0.4035 | CostMaster: 2.5378e+05 | CostArgmax: 2.5380e+05 | Rho: 1.64e+04 | CutAdded: Y | TimeIter: 1.40s | (M:0.00s, W:0.01s, A:0.67s, S:0.58s, D:0.12s, C:0.01s) | ArgmaxNumPi: 65258 | LPScenarios: 10000 | CoverageFraction: 0.0343 | Optimal%: 0.00% | delta_x_norm: 0.0109
+2025-09-06 18:23:16 - BendersSolver - INFO - Iter:  15 | Success: Y | FCD: 0.5567 | CostMaster: 2.5380e+05 | CostArgmax: 2.5383e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 1.41s | (M:0.00s, W:0.01s, A:0.72s, S:0.55s, D:0.12s, C:0.01s) | ArgmaxNumPi: 70258 | LPScenarios: 10000 | CoverageFraction: 0.0431 | Optimal%: 0.00% | delta_x_norm: 0.0042
+2025-09-06 18:23:18 - BendersSolver - INFO - Iter:  16 | Success: N | FCD: 0.4741 | CostMaster: 2.5383e+05 | CostArgmax: 2.5385e+05 | Rho: 1.64e+04 | CutAdded: Y | TimeIter: 1.49s | (M:0.00s, W:0.02s, A:0.76s, S:0.58s, D:0.12s, C:0.01s) | ArgmaxNumPi: 75258 | LPScenarios: 10000 | CoverageFraction: 0.0526 | Optimal%: 0.00% | delta_x_norm: 0.0092
+2025-09-06 18:23:19 - BendersSolver - INFO - Iter:  17 | Success: N | FCD: 0.2731 | CostMaster: 2.5385e+05 | CostArgmax: 2.5388e+05 | Rho: 3.28e+04 | CutAdded: Y | TimeIter: 1.50s | (M:0.00s, W:0.01s, A:0.81s, S:0.54s, D:0.12s, C:0.00s) | ArgmaxNumPi: 80258 | LPScenarios: 10000 | CoverageFraction: 0.0569 | Optimal%: 0.00% | delta_x_norm: 0.0036
+2025-09-06 18:23:21 - BendersSolver - INFO - Iter:  18 | Success: Y | FCD: 0.5942 | CostMaster: 2.5388e+05 | CostArgmax: 2.5390e+05 | Rho: 1.64e+04 | CutAdded: Y | TimeIter: 1.60s | (M:0.00s, W:0.02s, A:0.86s, S:0.59s, D:0.12s, C:0.01s) | ArgmaxNumPi: 85258 | LPScenarios: 10000 | CoverageFraction: 0.0613 | Optimal%: 0.00% | delta_x_norm: 0.0022
+2025-09-06 18:23:23 - BendersSolver - INFO - Iter:  19 | Success: N | FCD: 0.3660 | CostMaster: 2.5390e+05 | CostArgmax: 2.5393e+05 | Rho: 3.28e+04 | CutAdded: Y | TimeIter: 1.65s | (M:0.00s, W:0.02s, A:0.91s, S:0.58s, D:0.14s, C:0.01s) | ArgmaxNumPi: 90258 | LPScenarios: 10000 | CoverageFraction: 0.0674 | Optimal%: 0.00% | delta_x_norm: 0.0044
+2025-09-06 18:23:24 - BendersSolver - INFO - Iter:  20 | Success: Y | FCD: 0.6670 | CostMaster: 2.5393e+05 | CostArgmax: 2.5395e+05 | Rho: 1.64e+04 | CutAdded: Y | TimeIter: 1.67s | (M:0.00s, W:0.02s, A:0.94s, S:0.58s, D:0.12s, C:0.01s) | ArgmaxNumPi: 95258 | LPScenarios: 10000 | CoverageFraction: 0.0792 | Optimal%: 0.00% | delta_x_norm: 0.0019
+2025-09-06 18:23:26 - BendersSolver - INFO - Iter:  21 | Success: Y | FCD: 0.5251 | CostMaster: 2.5395e+05 | CostArgmax: 2.5396e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 1.78s | (M:0.00s, W:0.02s, A:1.00s, S:0.63s, D:0.12s, C:0.01s) | ArgmaxNumPi: 100258 | LPScenarios: 10000 | CoverageFraction: 0.0873 | Optimal%: 0.00% | delta_x_norm: 0.0041
+2025-09-06 18:23:28 - BendersSolver - INFO - Iter:  22 | Success: Y | FCD: 0.5541 | CostMaster: 2.5396e+05 | CostArgmax: 2.5397e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 1.89s | (M:0.00s, W:0.02s, A:1.12s, S:0.62s, D:0.12s, C:0.00s) | ArgmaxNumPi: 105258 | LPScenarios: 10000 | CoverageFraction: 0.0906 | Optimal%: 0.00% | delta_x_norm: 0.0054
+2025-09-06 18:23:30 - BendersSolver - INFO - Iter:  23 | Success: N | FCD: 0.4020 | CostMaster: 2.5397e+05 | CostArgmax: 2.5399e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 1.97s | (M:0.00s, W:0.02s, A:1.14s, S:0.67s, D:0.12s, C:0.01s) | ArgmaxNumPi: 110258 | LPScenarios: 10000 | CoverageFraction: 0.0883 | Optimal%: 0.00% | delta_x_norm: 0.0090
+2025-09-06 18:23:32 - BendersSolver - INFO - Iter:  24 | Success: Y | FCD: 0.7810 | CostMaster: 2.5399e+05 | CostArgmax: 2.5399e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 1.96s | (M:0.00s, W:0.02s, A:1.18s, S:0.63s, D:0.12s, C:0.00s) | ArgmaxNumPi: 115258 | LPScenarios: 10000 | CoverageFraction: 0.1015 | Optimal%: 0.00% | delta_x_norm: 0.0047
+2025-09-06 18:23:34 - BendersSolver - INFO - Iter:  25 | Success: N | FCD: 0.3829 | CostMaster: 2.5399e+05 | CostArgmax: 2.5401e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 2.00s | (M:0.00s, W:0.02s, A:1.23s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 120258 | LPScenarios: 10000 | CoverageFraction: 0.1009 | Optimal%: 0.00% | delta_x_norm: 0.0102
+2025-09-06 18:23:36 - BendersSolver - INFO - Iter:  26 | Success: Y | FCD: 0.7951 | CostMaster: 2.5401e+05 | CostArgmax: 2.5401e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.01s | (M:0.00s, W:0.02s, A:1.29s, S:0.57s, D:0.12s, C:0.00s) | ArgmaxNumPi: 125258 | LPScenarios: 10000 | CoverageFraction: 0.1140 | Optimal%: 0.00% | delta_x_norm: 0.0043
+2025-09-06 18:23:38 - BendersSolver - INFO - Iter:  27 | Success: N | FCD: 0.3727 | CostMaster: 2.5401e+05 | CostArgmax: 2.5402e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 2.06s | (M:0.00s, W:0.02s, A:1.32s, S:0.58s, D:0.12s, C:0.01s) | ArgmaxNumPi: 130258 | LPScenarios: 10000 | CoverageFraction: 0.1219 | Optimal%: 0.00% | delta_x_norm: 0.0105
+2025-09-06 18:23:40 - BendersSolver - INFO - Iter:  28 | Success: Y | FCD: 1.0308 | CostMaster: 2.5402e+05 | CostArgmax: 2.5403e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.09s | (M:0.00s, W:0.02s, A:1.37s, S:0.56s, D:0.12s, C:0.01s) | ArgmaxNumPi: 135258 | LPScenarios: 10000 | CoverageFraction: 0.1208 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:23:42 - BendersSolver - INFO - Iter:  29 | Success: Y | FCD: 0.5870 | CostMaster: 2.5403e+05 | CostArgmax: 2.5404e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.18s | (M:0.00s, W:0.02s, A:1.43s, S:0.59s, D:0.12s, C:0.00s) | ArgmaxNumPi: 140258 | LPScenarios: 10000 | CoverageFraction: 0.1256 | Optimal%: 0.00% | delta_x_norm: 0.0101
+2025-09-06 18:23:45 - BendersSolver - INFO - Iter:  30 | Success: N | FCD: 0.3155 | CostMaster: 2.5404e+05 | CostArgmax: 2.5404e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.00s, W:0.02s, A:1.61s, S:0.58s, D:0.12s, C:0.00s) | ArgmaxNumPi: 145258 | LPScenarios: 10000 | CoverageFraction: 0.1203 | Optimal%: 0.00% | delta_x_norm: 0.0146
+2025-09-06 18:23:47 - BendersSolver - INFO - Iter:  31 | Success: Y | FCD: 0.6329 | CostMaster: 2.5404e+05 | CostArgmax: 2.5405e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.00s, W:0.03s, A:1.53s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 150258 | LPScenarios: 10000 | CoverageFraction: 0.1334 | Optimal%: 0.00% | delta_x_norm: 0.0070
+2025-09-06 18:23:49 - BendersSolver - INFO - Iter:  32 | Success: N | FCD: 0.3803 | CostMaster: 2.5405e+05 | CostArgmax: 2.5406e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.00s, W:0.03s, A:1.57s, S:0.64s, D:0.13s, C:0.01s) | ArgmaxNumPi: 155258 | LPScenarios: 10000 | CoverageFraction: 0.1354 | Optimal%: 0.00% | delta_x_norm: 0.0143
+2025-09-06 18:23:52 - BendersSolver - INFO - Iter:  33 | Success: Y | FCD: 0.7757 | CostMaster: 2.5406e+05 | CostArgmax: 2.5407e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.39s | (M:0.00s, W:0.03s, A:1.63s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 160258 | LPScenarios: 10000 | CoverageFraction: 0.1414 | Optimal%: 0.00% | delta_x_norm: 0.0066
+2025-09-06 18:23:54 - BendersSolver - INFO - Iter:  34 | Success: N | FCD: 0.2165 | CostMaster: 2.5407e+05 | CostArgmax: 2.5407e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.44s | (M:0.00s, W:0.03s, A:1.68s, S:0.59s, D:0.12s, C:0.01s) | ArgmaxNumPi: 165258 | LPScenarios: 10000 | CoverageFraction: 0.1484 | Optimal%: 0.00% | delta_x_norm: 0.0165
+2025-09-06 18:23:57 - BendersSolver - INFO - Iter:  35 | Success: Y | FCD: 0.7581 | CostMaster: 2.5407e+05 | CostArgmax: 2.5408e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.44s | (M:0.00s, W:0.03s, A:1.72s, S:0.56s, D:0.12s, C:0.00s) | ArgmaxNumPi: 170258 | LPScenarios: 10000 | CoverageFraction: 0.1481 | Optimal%: 0.00% | delta_x_norm: 0.0084
+2025-09-06 18:23:59 - BendersSolver - INFO - Iter:  36 | Success: N | FCD: 0.2295 | CostMaster: 2.5408e+05 | CostArgmax: 2.5409e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.70s | (M:0.00s, W:0.03s, A:1.92s, S:0.60s, D:0.14s, C:0.01s) | ArgmaxNumPi: 175258 | LPScenarios: 10000 | CoverageFraction: 0.1410 | Optimal%: 0.00% | delta_x_norm: 0.0194
+2025-09-06 18:24:02 - BendersSolver - INFO - Iter:  37 | Success: Y | FCD: 0.9788 | CostMaster: 2.5409e+05 | CostArgmax: 2.5409e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.56s | (M:0.00s, W:0.03s, A:1.87s, S:0.53s, D:0.12s, C:0.01s) | ArgmaxNumPi: 180258 | LPScenarios: 10000 | CoverageFraction: 0.1637 | Optimal%: 0.00% | delta_x_norm: 0.0053
+2025-09-06 18:24:04 - BendersSolver - INFO - Iter:  38 | Success: N | FCD: 0.1832 | CostMaster: 2.5409e+05 | CostArgmax: 2.5410e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.64s | (M:0.00s, W:0.03s, A:1.87s, S:0.61s, D:0.12s, C:0.01s) | ArgmaxNumPi: 185258 | LPScenarios: 10000 | CoverageFraction: 0.1552 | Optimal%: 0.00% | delta_x_norm: 0.0197
+2025-09-06 18:24:07 - BendersSolver - INFO - Iter:  39 | Success: Y | FCD: 0.7634 | CostMaster: 2.5410e+05 | CostArgmax: 2.5411e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.63s | (M:0.00s, W:0.03s, A:1.92s, S:0.55s, D:0.12s, C:0.01s) | ArgmaxNumPi: 190258 | LPScenarios: 10000 | CoverageFraction: 0.1741 | Optimal%: 0.00% | delta_x_norm: 0.0059
+2025-09-06 18:24:10 - BendersSolver - INFO - Iter:  40 | Success: N | FCD: 0.2548 | CostMaster: 2.5411e+05 | CostArgmax: 2.5411e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.77s | (M:0.00s, W:0.03s, A:1.97s, S:0.64s, D:0.12s, C:0.01s) | ArgmaxNumPi: 195258 | LPScenarios: 10000 | CoverageFraction: 0.1764 | Optimal%: 0.00% | delta_x_norm: 0.0182
+2025-09-06 18:24:12 - BendersSolver - INFO - Iter:  41 | Success: Y | FCD: 0.9914 | CostMaster: 2.5411e+05 | CostArgmax: 2.5412e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.47s | (M:0.00s, W:0.03s, A:1.70s, S:0.61s, D:0.12s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.1925 | Optimal%: 0.00% | delta_x_norm: 0.0053
+2025-09-06 18:24:15 - BendersSolver - INFO - Iter:  42 | Success: N | FCD: 0.2110 | CostMaster: 2.5412e+05 | CostArgmax: 2.5412e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.00s, W:0.03s, A:1.51s, S:0.63s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.1778 | Optimal%: 0.00% | delta_x_norm: 0.0181
+2025-09-06 18:24:17 - BendersSolver - INFO - Iter:  43 | Success: Y | FCD: 0.7601 | CostMaster: 2.5412e+05 | CostArgmax: 2.5413e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.00s, W:0.03s, A:1.52s, S:0.61s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.1979 | Optimal%: 0.00% | delta_x_norm: 0.0052
+2025-09-06 18:24:19 - BendersSolver - INFO - Iter:  44 | Success: N | FCD: 0.3095 | CostMaster: 2.5413e+05 | CostArgmax: 2.5413e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.00s, W:0.03s, A:1.53s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.1967 | Optimal%: 0.00% | delta_x_norm: 0.0157
+2025-09-06 18:24:21 - BendersSolver - INFO - Iter:  45 | Success: Y | FCD: 1.1112 | CostMaster: 2.5413e+05 | CostArgmax: 2.5414e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.21s | (M:0.00s, W:0.03s, A:1.53s, S:0.51s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2149 | Optimal%: 0.00% | delta_x_norm: 0.0045
+2025-09-06 18:24:24 - BendersSolver - INFO - Iter:  46 | Success: N | FCD: 0.2457 | CostMaster: 2.5414e+05 | CostArgmax: 2.5414e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.00s, W:0.03s, A:1.53s, S:0.59s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2053 | Optimal%: 0.00% | delta_x_norm: 0.0157
+2025-09-06 18:24:26 - BendersSolver - INFO - Iter:  47 | Success: Y | FCD: 0.9245 | CostMaster: 2.5414e+05 | CostArgmax: 2.5414e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.00s, W:0.03s, A:1.54s, S:0.61s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2178 | Optimal%: 0.00% | delta_x_norm: 0.0045
+2025-09-06 18:24:28 - BendersSolver - INFO - Iter:  48 | Success: N | FCD: 0.2880 | CostMaster: 2.5414e+05 | CostArgmax: 2.5414e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.27s | (M:0.00s, W:0.03s, A:1.53s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2150 | Optimal%: 0.00% | delta_x_norm: 0.0152
+2025-09-06 18:24:31 - BendersSolver - INFO - Iter:  49 | Success: Y | FCD: 1.0039 | CostMaster: 2.5414e+05 | CostArgmax: 2.5415e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.00s, W:0.03s, A:1.55s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2229 | Optimal%: 0.00% | delta_x_norm: 0.0051
+2025-09-06 18:24:33 - BendersSolver - INFO - Iter:  50 | Success: N | FCD: 0.1582 | CostMaster: 2.5415e+05 | CostArgmax: 2.5415e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.32s | (M:0.00s, W:0.03s, A:1.54s, S:0.62s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2126 | Optimal%: 0.00% | delta_x_norm: 0.0161
+2025-09-06 18:24:35 - BendersSolver - INFO - Iter:  51 | Success: Y | FCD: 0.7401 | CostMaster: 2.5415e+05 | CostArgmax: 2.5415e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.25s | (M:0.00s, W:0.03s, A:1.54s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2332 | Optimal%: 0.00% | delta_x_norm: 0.0045
+2025-09-06 18:24:37 - BendersSolver - INFO - Iter:  52 | Success: N | FCD: 0.2116 | CostMaster: 2.5415e+05 | CostArgmax: 2.5415e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.25s | (M:0.00s, W:0.03s, A:1.54s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2294 | Optimal%: 0.00% | delta_x_norm: 0.0145
+2025-09-06 18:24:40 - BendersSolver - INFO - Iter:  53 | Success: Y | FCD: 0.7670 | CostMaster: 2.5415e+05 | CostArgmax: 2.5415e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.00s, W:0.03s, A:1.54s, S:0.59s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2409 | Optimal%: 0.00% | delta_x_norm: 0.0041
+2025-09-06 18:24:42 - BendersSolver - INFO - Iter:  54 | Success: N | FCD: 0.2977 | CostMaster: 2.5415e+05 | CostArgmax: 2.5415e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.28s | (M:0.00s, W:0.03s, A:1.55s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2400 | Optimal%: 0.00% | delta_x_norm: 0.0139
+2025-09-06 18:24:44 - BendersSolver - INFO - Iter:  55 | Success: Y | FCD: 0.9942 | CostMaster: 2.5415e+05 | CostArgmax: 2.5415e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.00s, W:0.03s, A:1.54s, S:0.56s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2446 | Optimal%: 0.00% | delta_x_norm: 0.0043
+2025-09-06 18:24:47 - BendersSolver - INFO - Iter:  56 | Success: N | FCD: 0.1862 | CostMaster: 2.5415e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.00s, W:0.03s, A:1.55s, S:0.59s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2363 | Optimal%: 0.00% | delta_x_norm: 0.0146
+2025-09-06 18:24:49 - BendersSolver - INFO - Iter:  57 | Success: Y | FCD: 0.7296 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.00s, W:0.03s, A:1.54s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2521 | Optimal%: 0.00% | delta_x_norm: 0.0040
+2025-09-06 18:24:51 - BendersSolver - INFO - Iter:  58 | Success: N | FCD: 0.2841 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.26s | (M:0.00s, W:0.03s, A:1.55s, S:0.54s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2468 | Optimal%: 0.00% | delta_x_norm: 0.0144
+2025-09-06 18:24:54 - BendersSolver - INFO - Iter:  59 | Success: Y | FCD: 1.0204 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.00s, W:0.03s, A:1.55s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2553 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:24:56 - BendersSolver - INFO - Iter:  60 | Success: N | FCD: 0.2194 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.56s, S:0.62s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2531 | Optimal%: 0.00% | delta_x_norm: 0.0148
+2025-09-06 18:24:58 - BendersSolver - INFO - Iter:  61 | Success: Y | FCD: 0.8627 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.01s, W:0.03s, A:1.55s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2526 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:25:01 - BendersSolver - INFO - Iter:  62 | Success: N | FCD: 0.2423 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.00s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2601 | Optimal%: 0.00% | delta_x_norm: 0.0139
+2025-09-06 18:25:03 - BendersSolver - INFO - Iter:  63 | Success: Y | FCD: 0.9116 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.58s, S:0.58s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2548 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:25:05 - BendersSolver - INFO - Iter:  64 | Success: N | FCD: 0.2123 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.47s | (M:0.01s, W:0.03s, A:1.58s, S:0.70s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2557 | Optimal%: 0.00% | delta_x_norm: 0.0142
+2025-09-06 18:25:08 - BendersSolver - INFO - Iter:  65 | Success: Y | FCD: 0.9056 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.01s, W:0.03s, A:1.57s, S:0.63s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2589 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:25:10 - BendersSolver - INFO - Iter:  66 | Success: N | FCD: 0.2473 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.42s | (M:0.01s, W:0.03s, A:1.56s, S:0.67s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2722 | Optimal%: 0.00% | delta_x_norm: 0.0143
+2025-09-06 18:25:12 - BendersSolver - INFO - Iter:  67 | Success: Y | FCD: 0.9872 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.26s | (M:0.01s, W:0.03s, A:1.57s, S:0.50s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2671 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:25:15 - BendersSolver - INFO - Iter:  68 | Success: N | FCD: 0.1485 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.01s, W:0.03s, A:1.57s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2544 | Optimal%: 0.00% | delta_x_norm: 0.0152
+2025-09-06 18:25:17 - BendersSolver - INFO - Iter:  69 | Success: Y | FCD: 0.6525 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.58s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2661 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:25:19 - BendersSolver - INFO - Iter:  70 | Success: N | FCD: 0.1701 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.41s | (M:0.01s, W:0.03s, A:1.58s, S:0.66s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2667 | Optimal%: 0.00% | delta_x_norm: 0.0159
+2025-09-06 18:25:22 - BendersSolver - INFO - Iter:  71 | Success: Y | FCD: 0.8945 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.56s, S:0.62s, D:0.18s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2786 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:25:24 - BendersSolver - INFO - Iter:  72 | Success: N | FCD: 0.1051 | CostMaster: 2.5416e+05 | CostArgmax: 2.5416e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.56s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2713 | Optimal%: 0.00% | delta_x_norm: 0.0170
+2025-09-06 18:25:27 - BendersSolver - INFO - Iter:  73 | Success: Y | FCD: 0.6677 | CostMaster: 2.5416e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.01s, W:0.03s, A:1.56s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2786 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:25:29 - BendersSolver - INFO - Iter:  74 | Success: N | FCD: 0.1778 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.01s, W:0.03s, A:1.56s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2734 | Optimal%: 0.00% | delta_x_norm: 0.0165
+2025-09-06 18:25:31 - BendersSolver - INFO - Iter:  75 | Success: Y | FCD: 0.9513 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.01s, W:0.03s, A:1.57s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2809 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:25:33 - BendersSolver - INFO - Iter:  76 | Success: N | FCD: 0.1379 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.01s, W:0.03s, A:1.56s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2829 | Optimal%: 0.00% | delta_x_norm: 0.0168
+2025-09-06 18:25:36 - BendersSolver - INFO - Iter:  77 | Success: Y | FCD: 0.8624 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.01s, W:0.03s, A:1.58s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2775 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:25:38 - BendersSolver - INFO - Iter:  78 | Success: N | FCD: 0.1063 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.57s, S:0.66s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2889 | Optimal%: 0.00% | delta_x_norm: 0.0172
+2025-09-06 18:25:41 - BendersSolver - INFO - Iter:  79 | Success: Y | FCD: 0.7120 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.01s, W:0.03s, A:1.56s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2885 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:25:43 - BendersSolver - INFO - Iter:  80 | Success: N | FCD: 0.1006 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.01s, W:0.03s, A:1.58s, S:0.63s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2881 | Optimal%: 0.00% | delta_x_norm: 0.0172
+2025-09-06 18:25:45 - BendersSolver - INFO - Iter:  81 | Success: Y | FCD: 0.7155 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.01s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2973 | Optimal%: 0.00% | delta_x_norm: 0.0040
+2025-09-06 18:25:48 - BendersSolver - INFO - Iter:  82 | Success: N | FCD: 0.1945 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.57s, S:0.66s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2834 | Optimal%: 0.00% | delta_x_norm: 0.0167
+2025-09-06 18:25:50 - BendersSolver - INFO - Iter:  83 | Success: Y | FCD: 1.1366 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.01s, W:0.03s, A:1.57s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2984 | Optimal%: 0.00% | delta_x_norm: 0.0039
+2025-09-06 18:25:52 - BendersSolver - INFO - Iter:  84 | Success: N | FCD: 0.0786 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.26s | (M:0.01s, W:0.03s, A:1.57s, S:0.52s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2887 | Optimal%: 0.00% | delta_x_norm: 0.0177
+2025-09-06 18:25:54 - BendersSolver - INFO - Iter:  85 | Success: Y | FCD: 0.6003 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.01s, W:0.03s, A:1.58s, S:0.53s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3028 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:25:57 - BendersSolver - INFO - Iter:  86 | Success: N | FCD: 0.1361 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.32s | (M:0.01s, W:0.03s, A:1.57s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3069 | Optimal%: 0.00% | delta_x_norm: 0.0177
+2025-09-06 18:25:59 - BendersSolver - INFO - Iter:  87 | Success: Y | FCD: 0.9380 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.57s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3091 | Optimal%: 0.00% | delta_x_norm: 0.0036
+2025-09-06 18:26:01 - BendersSolver - INFO - Iter:  88 | Success: N | FCD: 0.1185 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.32s | (M:0.01s, W:0.03s, A:1.57s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3079 | Optimal%: 0.00% | delta_x_norm: 0.0185
+2025-09-06 18:26:04 - BendersSolver - INFO - Iter:  89 | Success: Y | FCD: 0.9187 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.57s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3126 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:26:06 - BendersSolver - INFO - Iter:  90 | Success: N | FCD: 0.1103 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.58s, S:0.63s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3124 | Optimal%: 0.00% | delta_x_norm: 0.0193
+2025-09-06 18:26:09 - BendersSolver - INFO - Iter:  91 | Success: Y | FCD: 0.8061 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.01s, W:0.03s, A:1.57s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3143 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:26:11 - BendersSolver - INFO - Iter:  92 | Success: N | FCD: 0.0751 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.01s, W:0.03s, A:1.57s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3061 | Optimal%: 0.00% | delta_x_norm: 0.0180
+2025-09-06 18:26:13 - BendersSolver - INFO - Iter:  93 | Success: Y | FCD: 0.5855 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.57s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3224 | Optimal%: 0.00% | delta_x_norm: 0.0045
+2025-09-06 18:26:16 - BendersSolver - INFO - Iter:  94 | Success: N | FCD: 0.3028 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.01s, W:0.03s, A:1.59s, S:0.61s, D:0.15s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3138 | Optimal%: 0.00% | delta_x_norm: 0.0162
+2025-09-06 18:26:18 - BendersSolver - INFO - Iter:  95 | Success: Y | FCD: 1.4975 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.01s, W:0.03s, A:1.58s, S:0.57s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3178 | Optimal%: 0.00% | delta_x_norm: 0.0042
+2025-09-06 18:26:20 - BendersSolver - INFO - Iter:  96 | Success: N | FCD: 0.1126 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.31s | (M:0.01s, W:0.03s, A:1.58s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3229 | Optimal%: 0.00% | delta_x_norm: 0.0176
+2025-09-06 18:26:23 - BendersSolver - INFO - Iter:  97 | Success: Y | FCD: 0.7599 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.59s, S:0.59s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3132 | Optimal%: 0.00% | delta_x_norm: 0.0038
+2025-09-06 18:26:25 - BendersSolver - INFO - Iter:  98 | Success: N | FCD: 0.0844 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.58s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3197 | Optimal%: 0.00% | delta_x_norm: 0.0178
+2025-09-06 18:26:27 - BendersSolver - INFO - Iter:  99 | Success: Y | FCD: 1.0265 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.29s | (M:0.01s, W:0.03s, A:1.58s, S:0.53s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3318 | Optimal%: 0.00% | delta_x_norm: 0.0037
+2025-09-06 18:26:30 - BendersSolver - INFO - Iter: 100 | Success: N | FCD: 0.2822 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.01s, W:0.03s, A:1.59s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3269 | Optimal%: 0.00% | delta_x_norm: 0.0178
+2025-09-06 18:26:32 - BendersSolver - INFO - Iter: 101 | Success: Y | FCD: 0.9187 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3363 | Optimal%: 0.00% | delta_x_norm: 0.0050
+2025-09-06 18:26:34 - BendersSolver - INFO - Iter: 102 | Success: N | FCD: 0.3259 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.58s, S:0.60s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3241 | Optimal%: 0.00% | delta_x_norm: 0.0162
+2025-09-06 18:26:37 - BendersSolver - INFO - Iter: 103 | Success: Y | FCD: 0.7743 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.58s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3493 | Optimal%: 0.00% | delta_x_norm: 0.0055
+2025-09-06 18:26:39 - BendersSolver - INFO - Iter: 104 | Success: N | FCD: 0.3324 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.39s | (M:0.01s, W:0.03s, A:1.59s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3368 | Optimal%: 0.00% | delta_x_norm: 0.0127
+2025-09-06 18:26:41 - BendersSolver - INFO - Iter: 105 | Success: Y | FCD: 0.8921 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.39s | (M:0.01s, W:0.03s, A:1.58s, S:0.63s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3500 | Optimal%: 0.00% | delta_x_norm: 0.0040
+2025-09-06 18:26:44 - BendersSolver - INFO - Iter: 106 | Success: N | FCD: 0.2537 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.58s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3589 | Optimal%: 0.00% | delta_x_norm: 0.0111
+2025-09-06 18:26:46 - BendersSolver - INFO - Iter: 107 | Success: N | FCD: 0.4090 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.01s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3474 | Optimal%: 0.00% | delta_x_norm: 0.0041
+2025-09-06 18:26:48 - BendersSolver - INFO - Iter: 108 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: N | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5355 | Optimal%: 0.00% | delta_x_norm: 0.0030
+2025-09-06 18:26:51 - BendersSolver - INFO - Iter: 109 | Success: N | FCD: 0.1778 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3754 | Optimal%: 0.00% | delta_x_norm: 0.0060
+2025-09-06 18:26:53 - BendersSolver - INFO - Iter: 110 | Success: Y | FCD: 0.7289 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.01s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4449 | Optimal%: 0.00% | delta_x_norm: 0.0022
+2025-09-06 18:26:55 - BendersSolver - INFO - Iter: 111 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.39s | (M:0.01s, W:0.03s, A:1.59s, S:0.61s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4643 | Optimal%: 0.00% | delta_x_norm: 0.0050
+2025-09-06 18:26:58 - BendersSolver - INFO - Iter: 112 | Success: N | FCD: 0.3840 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.32s | (M:0.01s, W:0.03s, A:1.58s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4164 | Optimal%: 0.00% | delta_x_norm: 0.0100
+2025-09-06 18:27:00 - BendersSolver - INFO - Iter: 113 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.39s | (M:0.01s, W:0.03s, A:1.59s, S:0.62s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4860 | Optimal%: 0.00% | delta_x_norm: 0.0039
+2025-09-06 18:27:02 - BendersSolver - INFO - Iter: 114 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.31s | (M:0.01s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4855 | Optimal%: 0.00% | delta_x_norm: 0.0074
+2025-09-06 18:27:05 - BendersSolver - INFO - Iter: 115 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.32s | (M:0.01s, W:0.03s, A:1.58s, S:0.55s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5088 | Optimal%: 0.00% | delta_x_norm: 0.0149
+2025-09-06 18:27:07 - BendersSolver - INFO - Iter: 116 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.59s, S:0.56s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4719 | Optimal%: 0.00% | delta_x_norm: 0.0294
+2025-09-06 18:27:09 - BendersSolver - INFO - Iter: 117 | Success: Y | FCD: 1.0000 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4970 | Optimal%: 0.00% | delta_x_norm: 0.0589
+2025-09-06 18:27:12 - BendersSolver - INFO - Iter: 118 | Success: Y | FCD: 0.6207 | CostMaster: 2.5418e+05 | CostArgmax: 2.5418e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.45s | (M:0.01s, W:0.14s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4281 | Optimal%: 0.00% | delta_x_norm: 0.1163
+2025-09-06 18:27:14 - BendersSolver - INFO - Iter: 119 | Success: Y | FCD: 0.8776 | CostMaster: 2.5418e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.46s | (M:0.01s, W:0.03s, A:1.61s, S:0.67s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4751 | Optimal%: 0.00% | delta_x_norm: 0.2266
+2025-09-06 18:27:17 - BendersSolver - INFO - Iter: 120 | Success: Y | FCD: 0.5406 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.60e+01 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.60s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3852 | Optimal%: 0.00% | delta_x_norm: 0.4382
+2025-09-06 18:27:19 - BendersSolver - INFO - Iter: 121 | Success: N | FCD: -0.3613 | CostMaster: 2.5416e+05 | CostArgmax: 2.5418e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.61s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.1136 | Optimal%: 0.00% | delta_x_norm: 0.8505
+2025-09-06 18:27:22 - BendersSolver - INFO - Iter: 122 | Success: N | FCD: 0.1760 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.43s | (M:0.01s, W:0.03s, A:1.61s, S:0.63s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3120 | Optimal%: 0.00% | delta_x_norm: 0.4048
+2025-09-06 18:27:24 - BendersSolver - INFO - Iter: 123 | Success: N | FCD: 0.3316 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.61s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4438 | Optimal%: 0.00% | delta_x_norm: 0.1921
+2025-09-06 18:27:26 - BendersSolver - INFO - Iter: 124 | Success: N | FCD: -0.0261 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.60s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3634 | Optimal%: 0.00% | delta_x_norm: 0.1045
+2025-09-06 18:27:29 - BendersSolver - INFO - Iter: 125 | Success: N | FCD: 0.0536 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.42s | (M:0.01s, W:0.03s, A:1.61s, S:0.63s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4183 | Optimal%: 0.00% | delta_x_norm: 0.0669
+2025-09-06 18:27:31 - BendersSolver - INFO - Iter: 126 | Success: N | FCD: -0.2003 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.01s, W:0.03s, A:1.61s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3808 | Optimal%: 0.00% | delta_x_norm: 0.0428
+2025-09-06 18:27:33 - BendersSolver - INFO - Iter: 127 | Success: N | FCD: 0.4865 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.01s, W:0.03s, A:1.60s, S:0.52s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4409 | Optimal%: 0.00% | delta_x_norm: 0.0274
+2025-09-06 18:27:36 - BendersSolver - INFO - Iter: 128 | Success: Y | FCD: 0.9352 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.61s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3435 | Optimal%: 0.00% | delta_x_norm: 0.0175
+2025-09-06 18:27:38 - BendersSolver - INFO - Iter: 129 | Success: Y | FCD: 0.6399 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.61s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4211 | Optimal%: 0.00% | delta_x_norm: 0.0396
+2025-09-06 18:27:40 - BendersSolver - INFO - Iter: 130 | Success: Y | FCD: 0.6797 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.60s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4697 | Optimal%: 0.00% | delta_x_norm: 0.0278
+2025-09-06 18:27:43 - BendersSolver - INFO - Iter: 131 | Success: N | FCD: 0.2839 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.40s | (M:0.01s, W:0.03s, A:1.60s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4703 | Optimal%: 0.00% | delta_x_norm: 0.0421
+2025-09-06 18:27:45 - BendersSolver - INFO - Iter: 132 | Success: N | FCD: 0.2793 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.01s, W:0.03s, A:1.60s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4957 | Optimal%: 0.00% | delta_x_norm: 0.0222
+2025-09-06 18:27:48 - BendersSolver - INFO - Iter: 133 | Success: Y | FCD: 0.8597 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.44s | (M:0.01s, W:0.03s, A:1.61s, S:0.64s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4900 | Optimal%: 0.00% | delta_x_norm: 0.0103
+2025-09-06 18:27:50 - BendersSolver - INFO - Iter: 134 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.60s, S:0.57s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5563 | Optimal%: 0.00% | delta_x_norm: 0.0252
+2025-09-06 18:27:52 - BendersSolver - INFO - Iter: 135 | Success: Y | FCD: 0.6690 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.60s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5031 | Optimal%: 0.00% | delta_x_norm: 0.0382
+2025-09-06 18:27:55 - BendersSolver - INFO - Iter: 136 | Success: Y | FCD: 0.5140 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.33s | (M:0.01s, W:0.03s, A:1.60s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5028 | Optimal%: 0.00% | delta_x_norm: 0.0756
+2025-09-06 18:27:57 - BendersSolver - INFO - Iter: 137 | Success: Y | FCD: 0.6043 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.34s | (M:0.01s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6066 | Optimal%: 0.00% | delta_x_norm: 0.1454
+2025-09-06 18:27:59 - BendersSolver - INFO - Iter: 138 | Success: N | FCD: -0.2853 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.37s | (M:0.01s, W:0.03s, A:1.60s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4134 | Optimal%: 0.00% | delta_x_norm: 0.2712
+2025-09-06 18:28:02 - BendersSolver - INFO - Iter: 139 | Success: N | FCD: 0.1116 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.35s | (M:0.01s, W:0.03s, A:1.60s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5604 | Optimal%: 0.00% | delta_x_norm: 0.1305
+2025-09-06 18:28:04 - BendersSolver - INFO - Iter: 140 | Success: N | FCD: -0.2134 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.41s | (M:0.01s, W:0.03s, A:1.60s, S:0.62s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5230 | Optimal%: 0.00% | delta_x_norm: 0.0675
+2025-09-06 18:28:07 - BendersSolver - INFO - Iter: 141 | Success: N | FCD: -0.4818 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.43s | (M:0.01s, W:0.03s, A:1.60s, S:0.63s, D:0.15s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5875 | Optimal%: 0.00% | delta_x_norm: 0.0413
+2025-09-06 18:28:09 - BendersSolver - INFO - Iter: 142 | Success: N | FCD: -0.1021 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.01s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4321 | Optimal%: 0.00% | delta_x_norm: 0.0170
+2025-09-06 18:28:11 - BendersSolver - INFO - Iter: 143 | Success: N | FCD: -0.4620 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.01s, W:0.03s, A:1.59s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4884 | Optimal%: 0.00% | delta_x_norm: 0.0260
+2025-09-06 18:28:14 - BendersSolver - INFO - Iter: 144 | Success: N | FCD: 0.4854 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.01s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4366 | Optimal%: 0.00% | delta_x_norm: 0.0066
+2025-09-06 18:28:16 - BendersSolver - INFO - Iter: 145 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.38s | (M:0.04s, W:0.03s, A:1.59s, S:0.58s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4740 | Optimal%: 0.00% | delta_x_norm: 0.0056
+2025-09-06 18:28:18 - BendersSolver - INFO - Iter: 146 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.40s | (M:0.04s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4533 | Optimal%: 0.00% | delta_x_norm: 0.0079
+2025-09-06 18:28:21 - BendersSolver - INFO - Iter: 147 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.59s, S:0.61s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4686 | Optimal%: 0.00% | delta_x_norm: 0.0119
+2025-09-06 18:28:23 - BendersSolver - INFO - Iter: 148 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.39s | (M:0.04s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4562 | Optimal%: 0.00% | delta_x_norm: 0.0231
+2025-09-06 18:28:26 - BendersSolver - INFO - Iter: 149 | Success: N | FCD: -1.6792 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4169 | Optimal%: 0.00% | delta_x_norm: 0.0447
+2025-09-06 18:28:28 - BendersSolver - INFO - Iter: 150 | Success: N | FCD: -0.4202 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.60s, S:0.58s, D:0.15s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4490 | Optimal%: 0.00% | delta_x_norm: 0.0172
+2025-09-06 18:28:30 - BendersSolver - INFO - Iter: 151 | Success: Y | FCD: 0.7132 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.04s, W:0.03s, A:1.59s, S:0.57s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4859 | Optimal%: 0.00% | delta_x_norm: 0.0127
+2025-09-06 18:28:33 - BendersSolver - INFO - Iter: 152 | Success: Y | FCD: 0.6381 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4440 | Optimal%: 0.00% | delta_x_norm: 0.0215
+2025-09-06 18:28:35 - BendersSolver - INFO - Iter: 153 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.39s | (M:0.04s, W:0.03s, A:1.59s, S:0.58s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4839 | Optimal%: 0.00% | delta_x_norm: 0.0321
+2025-09-06 18:28:37 - BendersSolver - INFO - Iter: 154 | Success: N | FCD: 0.3164 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4320 | Optimal%: 0.00% | delta_x_norm: 0.0577
+2025-09-06 18:28:40 - BendersSolver - INFO - Iter: 155 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.45s | (M:0.04s, W:0.03s, A:1.60s, S:0.63s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4714 | Optimal%: 0.00% | delta_x_norm: 0.0273
+2025-09-06 18:28:42 - BendersSolver - INFO - Iter: 156 | Success: Y | FCD: 0.5025 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.60s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4233 | Optimal%: 0.00% | delta_x_norm: 0.0540
+2025-09-06 18:28:45 - BendersSolver - INFO - Iter: 157 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: N | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4853 | Optimal%: 0.00% | delta_x_norm: 0.1049
+2025-09-06 18:28:47 - BendersSolver - INFO - Iter: 158 | Success: Y | FCD: 0.6629 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.60e+01 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.60s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3483 | Optimal%: 0.00% | delta_x_norm: 0.2092
+2025-09-06 18:28:49 - BendersSolver - INFO - Iter: 159 | Success: N | FCD: -0.2932 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.47s | (M:0.05s, W:0.03s, A:1.61s, S:0.62s, D:0.15s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.2656 | Optimal%: 0.00% | delta_x_norm: 0.4118
+2025-09-06 18:28:52 - BendersSolver - INFO - Iter: 160 | Success: N | FCD: 0.2225 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3616 | Optimal%: 0.00% | delta_x_norm: 0.2002
+2025-09-06 18:28:54 - BendersSolver - INFO - Iter: 161 | Success: N | FCD: -0.0843 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.60s, S:0.60s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4097 | Optimal%: 0.00% | delta_x_norm: 0.0960
+2025-09-06 18:28:57 - BendersSolver - INFO - Iter: 162 | Success: N | FCD: -1.5559 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.05s, W:0.03s, A:1.60s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3353 | Optimal%: 0.00% | delta_x_norm: 0.0555
+2025-09-06 18:28:59 - BendersSolver - INFO - Iter: 163 | Success: N | FCD: -0.7305 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.60s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3541 | Optimal%: 0.00% | delta_x_norm: 0.0321
+2025-09-06 18:29:02 - BendersSolver - INFO - Iter: 164 | Success: N | FCD: -0.4856 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.60s, S:0.59s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3859 | Optimal%: 0.00% | delta_x_norm: 0.0272
+2025-09-06 18:29:04 - BendersSolver - INFO - Iter: 165 | Success: N | FCD: -0.1975 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.04s, W:0.03s, A:1.60s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3842 | Optimal%: 0.00% | delta_x_norm: 0.0150
+2025-09-06 18:29:06 - BendersSolver - INFO - Iter: 166 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.39s | (M:0.04s, W:0.03s, A:1.60s, S:0.58s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3971 | Optimal%: 0.00% | delta_x_norm: 0.0060
+2025-09-06 18:29:09 - BendersSolver - INFO - Iter: 167 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.34s | (M:0.04s, W:0.03s, A:1.59s, S:0.54s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4452 | Optimal%: 0.00% | delta_x_norm: 0.0109
+2025-09-06 18:29:11 - BendersSolver - INFO - Iter: 168 | Success: N | FCD: -0.8204 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.47s | (M:0.04s, W:0.03s, A:1.61s, S:0.64s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4303 | Optimal%: 0.00% | delta_x_norm: 0.0217
+2025-09-06 18:29:14 - BendersSolver - INFO - Iter: 169 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.44s | (M:0.05s, W:0.04s, A:1.59s, S:0.62s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4733 | Optimal%: 0.00% | delta_x_norm: 0.0070
+2025-09-06 18:29:16 - BendersSolver - INFO - Iter: 170 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.42s | (M:0.04s, W:0.03s, A:1.59s, S:0.61s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4444 | Optimal%: 0.00% | delta_x_norm: 0.0130
+2025-09-06 18:29:18 - BendersSolver - INFO - Iter: 171 | Success: N | FCD: -1.3612 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.48s | (M:0.05s, W:0.03s, A:1.58s, S:0.63s, D:0.18s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5139 | Optimal%: 0.00% | delta_x_norm: 0.0260
+2025-09-06 18:29:21 - BendersSolver - INFO - Iter: 172 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.42s | (M:0.05s, W:0.03s, A:1.57s, S:0.63s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4857 | Optimal%: 0.00% | delta_x_norm: 0.0105
+2025-09-06 18:29:23 - BendersSolver - INFO - Iter: 173 | Success: N | FCD: -0.3910 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5097 | Optimal%: 0.00% | delta_x_norm: 0.0208
+2025-09-06 18:29:26 - BendersSolver - INFO - Iter: 174 | Success: N | FCD: -0.1288 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.32s | (M:0.05s, W:0.03s, A:1.57s, S:0.53s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4340 | Optimal%: 0.00% | delta_x_norm: 0.0122
+2025-09-06 18:29:28 - BendersSolver - INFO - Iter: 175 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.33s | (M:0.04s, W:0.03s, A:1.57s, S:0.56s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5191 | Optimal%: 0.00% | delta_x_norm: 0.0073
+2025-09-06 18:29:30 - BendersSolver - INFO - Iter: 176 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.57s, S:0.58s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4722 | Optimal%: 0.00% | delta_x_norm: 0.0095
+2025-09-06 18:29:33 - BendersSolver - INFO - Iter: 177 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.58s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4993 | Optimal%: 0.00% | delta_x_norm: 0.0189
+2025-09-06 18:29:35 - BendersSolver - INFO - Iter: 178 | Success: N | FCD: -0.1539 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.33s | (M:0.05s, W:0.03s, A:1.58s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4822 | Optimal%: 0.00% | delta_x_norm: 0.0363
+2025-09-06 18:29:37 - BendersSolver - INFO - Iter: 179 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.57s, S:0.59s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5017 | Optimal%: 0.00% | delta_x_norm: 0.0176
+2025-09-06 18:29:40 - BendersSolver - INFO - Iter: 180 | Success: Y | FCD: 0.8245 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.33s | (M:0.05s, W:0.03s, A:1.57s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5210 | Optimal%: 0.00% | delta_x_norm: 0.0344
+2025-09-06 18:29:42 - BendersSolver - INFO - Iter: 181 | Success: N | FCD: 0.4964 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.05s, W:0.03s, A:1.57s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4828 | Optimal%: 0.00% | delta_x_norm: 0.0688
+2025-09-06 18:29:45 - BendersSolver - INFO - Iter: 182 | Success: Y | FCD: 0.9230 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.56s | (M:0.05s, W:0.03s, A:1.58s, S:0.76s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4627 | Optimal%: 0.00% | delta_x_norm: 0.0342
+2025-09-06 18:29:47 - BendersSolver - INFO - Iter: 183 | Success: Y | FCD: 0.5286 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.58s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4780 | Optimal%: 0.00% | delta_x_norm: 0.0700
+2025-09-06 18:29:49 - BendersSolver - INFO - Iter: 184 | Success: N | FCD: -0.3611 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.58s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4141 | Optimal%: 0.00% | delta_x_norm: 0.1339
+2025-09-06 18:29:52 - BendersSolver - INFO - Iter: 185 | Success: N | FCD: -0.7189 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.58s, S:0.63s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4755 | Optimal%: 0.00% | delta_x_norm: 0.0735
+2025-09-06 18:29:54 - BendersSolver - INFO - Iter: 186 | Success: N | FCD: -1.4960 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4166 | Optimal%: 0.00% | delta_x_norm: 0.0374
+2025-09-06 18:29:57 - BendersSolver - INFO - Iter: 187 | Success: N | FCD: -1.2358 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.59s, S:0.61s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4797 | Optimal%: 0.00% | delta_x_norm: 0.0221
+2025-09-06 18:29:59 - BendersSolver - INFO - Iter: 188 | Success: N | FCD: -0.5292 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.04s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4717 | Optimal%: 0.00% | delta_x_norm: 0.0238
+2025-09-06 18:30:01 - BendersSolver - INFO - Iter: 189 | Success: N | FCD: -0.0739 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.39s | (M:0.05s, W:0.03s, A:1.58s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5265 | Optimal%: 0.00% | delta_x_norm: 0.0114
+2025-09-06 18:30:04 - BendersSolver - INFO - Iter: 190 | Success: N | FCD: 0.1412 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.04s, W:0.03s, A:1.58s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5025 | Optimal%: 0.00% | delta_x_norm: 0.0110
+2025-09-06 18:30:06 - BendersSolver - INFO - Iter: 191 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.58s, S:0.61s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5365 | Optimal%: 0.00% | delta_x_norm: 0.0042
+2025-09-06 18:30:09 - BendersSolver - INFO - Iter: 192 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.58s, S:0.57s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5979 | Optimal%: 0.00% | delta_x_norm: 0.0073
+2025-09-06 18:30:11 - BendersSolver - INFO - Iter: 193 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.35s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4964 | Optimal%: 0.00% | delta_x_norm: 0.0138
+2025-09-06 18:30:13 - BendersSolver - INFO - Iter: 194 | Success: N | FCD: -1.4407 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.37s | (M:0.04s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4048 | Optimal%: 0.00% | delta_x_norm: 0.0219
+2025-09-06 18:30:16 - BendersSolver - INFO - Iter: 195 | Success: N | FCD: 0.1033 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5097 | Optimal%: 0.00% | delta_x_norm: 0.0055
+2025-09-06 18:30:18 - BendersSolver - INFO - Iter: 196 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.59s, S:0.56s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4945 | Optimal%: 0.00% | delta_x_norm: 0.0059
+2025-09-06 18:30:20 - BendersSolver - INFO - Iter: 197 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.39s | (M:0.04s, W:0.03s, A:1.57s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4648 | Optimal%: 0.00% | delta_x_norm: 0.0049
+2025-09-06 18:30:23 - BendersSolver - INFO - Iter: 198 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4665 | Optimal%: 0.00% | delta_x_norm: 0.0093
+2025-09-06 18:30:25 - BendersSolver - INFO - Iter: 199 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.33s | (M:0.05s, W:0.03s, A:1.58s, S:0.53s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4686 | Optimal%: 0.00% | delta_x_norm: 0.0185
+2025-09-06 18:30:27 - BendersSolver - INFO - Iter: 200 | Success: N | FCD: -2.0464 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.41s | (M:0.05s, W:0.03s, A:1.58s, S:0.61s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3592 | Optimal%: 0.00% | delta_x_norm: 0.0368
+2025-09-06 18:30:30 - BendersSolver - INFO - Iter: 201 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.35s | (M:0.06s, W:0.03s, A:1.59s, S:0.54s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4859 | Optimal%: 0.00% | delta_x_norm: 0.0152
+2025-09-06 18:30:32 - BendersSolver - INFO - Iter: 202 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: N | TimeIter: 2.34s | (M:0.06s, W:0.03s, A:1.58s, S:0.53s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4013 | Optimal%: 0.00% | delta_x_norm: 0.0305
+2025-09-06 18:30:35 - BendersSolver - INFO - Iter: 203 | Success: N | FCD: 0.2051 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.05s, W:0.03s, A:1.58s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4324 | Optimal%: 0.00% | delta_x_norm: 0.0604
+2025-09-06 18:30:37 - BendersSolver - INFO - Iter: 204 | Success: N | FCD: -0.9050 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.59s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3594 | Optimal%: 0.00% | delta_x_norm: 0.0304
+2025-09-06 18:30:39 - BendersSolver - INFO - Iter: 205 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.47s | (M:0.06s, W:0.03s, A:1.59s, S:0.64s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4261 | Optimal%: 0.00% | delta_x_norm: 0.0133
+2025-09-06 18:30:42 - BendersSolver - INFO - Iter: 206 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: N | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.59s, S:0.59s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4019 | Optimal%: 0.00% | delta_x_norm: 0.0262
+2025-09-06 18:30:44 - BendersSolver - INFO - Iter: 207 | Success: N | FCD: 0.2212 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.35s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3783 | Optimal%: 0.00% | delta_x_norm: 0.0522
+2025-09-06 18:30:47 - BendersSolver - INFO - Iter: 208 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: N | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.59s, S:0.57s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5379 | Optimal%: 0.00% | delta_x_norm: 0.0261
+2025-09-06 18:30:49 - BendersSolver - INFO - Iter: 209 | Success: Y | FCD: 0.5204 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.44s | (M:0.05s, W:0.03s, A:1.58s, S:0.64s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3626 | Optimal%: 0.00% | delta_x_norm: 0.0484
+2025-09-06 18:30:51 - BendersSolver - INFO - Iter: 210 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.60e+01 | CutAdded: N | TimeIter: 2.41s | (M:0.05s, W:0.03s, A:1.60s, S:0.59s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4216 | Optimal%: 0.00% | delta_x_norm: 0.0952
+2025-09-06 18:30:54 - BendersSolver - INFO - Iter: 211 | Success: N | FCD: -0.4848 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.59s, S:0.56s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3363 | Optimal%: 0.00% | delta_x_norm: 0.1897
+2025-09-06 18:30:56 - BendersSolver - INFO - Iter: 212 | Success: Y | FCD: 0.6578 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.60e+01 | CutAdded: Y | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3913 | Optimal%: 0.00% | delta_x_norm: 0.0939
+2025-09-06 18:30:58 - BendersSolver - INFO - Iter: 213 | Success: N | FCD: 0.2495 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4009 | Optimal%: 0.00% | delta_x_norm: 0.1876
+2025-09-06 18:31:01 - BendersSolver - INFO - Iter: 214 | Success: N | FCD: -0.0398 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.3862 | Optimal%: 0.00% | delta_x_norm: 0.0941
+2025-09-06 18:31:03 - BendersSolver - INFO - Iter: 215 | Success: N | FCD: 0.4713 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.47s | (M:0.05s, W:0.03s, A:1.59s, S:0.65s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4497 | Optimal%: 0.00% | delta_x_norm: 0.0470
+2025-09-06 18:31:06 - BendersSolver - INFO - Iter: 216 | Success: N | FCD: 0.1442 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4338 | Optimal%: 0.00% | delta_x_norm: 0.0269
+2025-09-06 18:31:08 - BendersSolver - INFO - Iter: 217 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.35s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4908 | Optimal%: 0.00% | delta_x_norm: 0.0167
+2025-09-06 18:31:10 - BendersSolver - INFO - Iter: 218 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: N | TimeIter: 2.36s | (M:0.06s, W:0.03s, A:1.59s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4842 | Optimal%: 0.00% | delta_x_norm: 0.0224
+2025-09-06 18:31:13 - BendersSolver - INFO - Iter: 219 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: N | TimeIter: 2.47s | (M:0.05s, W:0.03s, A:1.60s, S:0.64s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5034 | Optimal%: 0.00% | delta_x_norm: 0.0448
+2025-09-06 18:31:15 - BendersSolver - INFO - Iter: 220 | Success: N | FCD: -0.6064 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.50s | (M:0.05s, W:0.03s, A:1.58s, S:0.69s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4859 | Optimal%: 0.00% | delta_x_norm: 0.0877
+2025-09-06 18:31:18 - BendersSolver - INFO - Iter: 221 | Success: N | FCD: 0.3694 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4952 | Optimal%: 0.00% | delta_x_norm: 0.0434
+2025-09-06 18:31:20 - BendersSolver - INFO - Iter: 222 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: N | TimeIter: 2.41s | (M:0.05s, W:0.03s, A:1.58s, S:0.62s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4597 | Optimal%: 0.00% | delta_x_norm: 0.0225
+2025-09-06 18:31:23 - BendersSolver - INFO - Iter: 223 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: N | TimeIter: 2.48s | (M:0.06s, W:0.03s, A:1.58s, S:0.67s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5232 | Optimal%: 0.00% | delta_x_norm: 0.0434
+2025-09-06 18:31:25 - BendersSolver - INFO - Iter: 224 | Success: N | FCD: 0.1024 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.58s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4896 | Optimal%: 0.00% | delta_x_norm: 0.0866
+2025-09-06 18:31:27 - BendersSolver - INFO - Iter: 225 | Success: Y | FCD: 0.7694 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.42s | (M:0.05s, W:0.03s, A:1.58s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5274 | Optimal%: 0.00% | delta_x_norm: 0.0430
+2025-09-06 18:31:30 - BendersSolver - INFO - Iter: 226 | Success: N | FCD: 0.2343 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5094 | Optimal%: 0.00% | delta_x_norm: 0.0866
+2025-09-06 18:31:32 - BendersSolver - INFO - Iter: 227 | Success: N | FCD: 0.3879 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.05s, W:0.03s, A:1.58s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5015 | Optimal%: 0.00% | delta_x_norm: 0.0484
+2025-09-06 18:31:35 - BendersSolver - INFO - Iter: 228 | Success: N | FCD: -0.1753 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.06s, W:0.03s, A:1.60s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4621 | Optimal%: 0.00% | delta_x_norm: 0.0323
+2025-09-06 18:31:37 - BendersSolver - INFO - Iter: 229 | Success: N | FCD: -0.8822 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.38s | (M:0.06s, W:0.03s, A:1.59s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4529 | Optimal%: 0.00% | delta_x_norm: 0.0302
+2025-09-06 18:31:39 - BendersSolver - INFO - Iter: 230 | Success: N | FCD: -0.3553 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.39s | (M:0.05s, W:0.03s, A:1.59s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5097 | Optimal%: 0.00% | delta_x_norm: 0.0188
+2025-09-06 18:31:42 - BendersSolver - INFO - Iter: 231 | Success: N | FCD: -0.3156 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.58s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4907 | Optimal%: 0.00% | delta_x_norm: 0.0156
+2025-09-06 18:31:44 - BendersSolver - INFO - Iter: 232 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.58s, S:0.62s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5210 | Optimal%: 0.00% | delta_x_norm: 0.0072
+2025-09-06 18:31:47 - BendersSolver - INFO - Iter: 233 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.45s | (M:0.04s, W:0.03s, A:1.60s, S:0.63s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5314 | Optimal%: 0.00% | delta_x_norm: 0.0131
+2025-09-06 18:31:49 - BendersSolver - INFO - Iter: 234 | Success: N | FCD: -0.5718 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.59s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5256 | Optimal%: 0.00% | delta_x_norm: 0.0253
+2025-09-06 18:31:51 - BendersSolver - INFO - Iter: 235 | Success: N | FCD: -0.3756 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.05s, W:0.03s, A:1.59s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5000 | Optimal%: 0.00% | delta_x_norm: 0.0087
+2025-09-06 18:31:54 - BendersSolver - INFO - Iter: 236 | Success: N | FCD: 0.3308 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5482 | Optimal%: 0.00% | delta_x_norm: 0.0061
+2025-09-06 18:31:56 - BendersSolver - INFO - Iter: 237 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.37s | (M:0.04s, W:0.03s, A:1.59s, S:0.57s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6210 | Optimal%: 0.00% | delta_x_norm: 0.0022
+2025-09-06 18:31:59 - BendersSolver - INFO - Iter: 238 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.42s | (M:0.05s, W:0.03s, A:1.60s, S:0.60s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6094 | Optimal%: 0.00% | delta_x_norm: 0.0044
+2025-09-06 18:32:01 - BendersSolver - INFO - Iter: 239 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6153 | Optimal%: 0.00% | delta_x_norm: 0.0088
+2025-09-06 18:32:03 - BendersSolver - INFO - Iter: 240 | Success: N | FCD: -2.6677 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5058 | Optimal%: 0.00% | delta_x_norm: 0.0163
+2025-09-06 18:32:06 - BendersSolver - INFO - Iter: 241 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.38s | (M:0.04s, W:0.03s, A:1.59s, S:0.58s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6177 | Optimal%: 0.00% | delta_x_norm: 0.0045
+2025-09-06 18:32:08 - BendersSolver - INFO - Iter: 242 | Success: N | FCD: -0.6520 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.59s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4955 | Optimal%: 0.00% | delta_x_norm: 0.0073
+2025-09-06 18:32:11 - BendersSolver - INFO - Iter: 243 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.43s | (M:0.04s, W:0.03s, A:1.59s, S:0.63s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6005 | Optimal%: 0.00% | delta_x_norm: 0.0068
+2025-09-06 18:32:13 - BendersSolver - INFO - Iter: 244 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.41s | (M:0.04s, W:0.03s, A:1.58s, S:0.62s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5007 | Optimal%: 0.00% | delta_x_norm: 0.0066
+2025-09-06 18:32:15 - BendersSolver - INFO - Iter: 245 | Success: N | FCD: -3.3593 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.41s | (M:0.05s, W:0.03s, A:1.59s, S:0.60s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5429 | Optimal%: 0.00% | delta_x_norm: 0.0132
+2025-09-06 18:32:18 - BendersSolver - INFO - Iter: 246 | Success: Y | FCD: 0.5141 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.58s, S:0.54s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4993 | Optimal%: 0.00% | delta_x_norm: 0.0056
+2025-09-06 18:32:20 - BendersSolver - INFO - Iter: 247 | Success: N | FCD: -0.3162 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.46s | (M:0.05s, W:0.03s, A:1.59s, S:0.64s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4626 | Optimal%: 0.00% | delta_x_norm: 0.0252
+2025-09-06 18:32:22 - BendersSolver - INFO - Iter: 248 | Success: N | FCD: -0.5240 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5266 | Optimal%: 0.00% | delta_x_norm: 0.0138
+2025-09-06 18:32:25 - BendersSolver - INFO - Iter: 249 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5372 | Optimal%: 0.00% | delta_x_norm: 0.0054
+2025-09-06 18:32:27 - BendersSolver - INFO - Iter: 250 | Success: N | FCD: -1.5745 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.37s | (M:0.04s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5105 | Optimal%: 0.00% | delta_x_norm: 0.0092
+2025-09-06 18:32:30 - BendersSolver - INFO - Iter: 251 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5247 | Optimal%: 0.00% | delta_x_norm: 0.0030
+2025-09-06 18:32:32 - BendersSolver - INFO - Iter: 252 | Success: N | FCD: 0.1353 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.46s | (M:0.05s, W:0.03s, A:1.60s, S:0.63s, D:0.15s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4642 | Optimal%: 0.00% | delta_x_norm: 0.0052
+2025-09-06 18:32:34 - BendersSolver - INFO - Iter: 253 | Success: N | FCD: 0.2313 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.44s | (M:0.04s, W:0.03s, A:1.60s, S:0.62s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5087 | Optimal%: 0.00% | delta_x_norm: 0.0096
+2025-09-06 18:32:37 - BendersSolver - INFO - Iter: 254 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.45s | (M:0.05s, W:0.03s, A:1.59s, S:0.63s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5215 | Optimal%: 0.00% | delta_x_norm: 0.0048
+2025-09-06 18:32:39 - BendersSolver - INFO - Iter: 255 | Success: N | FCD: -0.7471 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.49s | (M:0.05s, W:0.03s, A:1.60s, S:0.65s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4949 | Optimal%: 0.00% | delta_x_norm: 0.0087
+2025-09-06 18:32:42 - BendersSolver - INFO - Iter: 256 | Success: N | FCD: 0.2506 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.41s | (M:0.05s, W:0.03s, A:1.60s, S:0.59s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5055 | Optimal%: 0.00% | delta_x_norm: 0.0033
+2025-09-06 18:32:44 - BendersSolver - INFO - Iter: 257 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.59s, S:0.59s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5349 | Optimal%: 0.00% | delta_x_norm: 0.0033
+2025-09-06 18:32:47 - BendersSolver - INFO - Iter: 258 | Success: N | FCD: -0.4680 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.30s | (M:0.05s, W:0.03s, A:1.59s, S:0.50s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4389 | Optimal%: 0.00% | delta_x_norm: 0.0065
+2025-09-06 18:32:49 - BendersSolver - INFO - Iter: 259 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.40s | (M:0.04s, W:0.03s, A:1.59s, S:0.59s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4972 | Optimal%: 0.00% | delta_x_norm: 0.0029
+2025-09-06 18:32:51 - BendersSolver - INFO - Iter: 260 | Success: N | FCD: -1.1627 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.04s, W:0.03s, A:1.60s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4574 | Optimal%: 0.00% | delta_x_norm: 0.0058
+2025-09-06 18:32:54 - BendersSolver - INFO - Iter: 261 | Success: N | FCD: 0.2908 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 8.19e+03 | CutAdded: Y | TimeIter: 2.53s | (M:0.05s, W:0.03s, A:1.61s, S:0.69s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5260 | Optimal%: 0.00% | delta_x_norm: 0.0022
+2025-09-06 18:32:56 - BendersSolver - INFO - Iter: 262 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: N | TimeIter: 2.44s | (M:0.05s, W:0.03s, A:1.60s, S:0.63s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5636 | Optimal%: 0.00% | delta_x_norm: 0.0013
+2025-09-06 18:32:59 - BendersSolver - INFO - Iter: 263 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.41s | (M:0.05s, W:0.03s, A:1.59s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4976 | Optimal%: 0.00% | delta_x_norm: 0.0027
+2025-09-06 18:33:01 - BendersSolver - INFO - Iter: 264 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.39s | (M:0.04s, W:0.03s, A:1.59s, S:0.59s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4748 | Optimal%: 0.00% | delta_x_norm: 0.0053
+2025-09-06 18:33:03 - BendersSolver - INFO - Iter: 265 | Success: N | FCD: -1.5855 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.60s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4315 | Optimal%: 0.00% | delta_x_norm: 0.0093
+2025-09-06 18:33:06 - BendersSolver - INFO - Iter: 266 | Success: N | FCD: 0.3029 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.59s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4576 | Optimal%: 0.00% | delta_x_norm: 0.0029
+2025-09-06 18:33:08 - BendersSolver - INFO - Iter: 267 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.59s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4891 | Optimal%: 0.00% | delta_x_norm: 0.0028
+2025-09-06 18:33:11 - BendersSolver - INFO - Iter: 268 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.59s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5242 | Optimal%: 0.00% | delta_x_norm: 0.0055
+2025-09-06 18:33:13 - BendersSolver - INFO - Iter: 269 | Success: N | FCD: -0.7223 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.33s | (M:0.05s, W:0.03s, A:1.59s, S:0.52s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5003 | Optimal%: 0.00% | delta_x_norm: 0.0043
+2025-09-06 18:33:15 - BendersSolver - INFO - Iter: 270 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.50s | (M:0.05s, W:0.03s, A:1.60s, S:0.67s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4889 | Optimal%: 0.00% | delta_x_norm: 0.0039
+2025-09-06 18:33:18 - BendersSolver - INFO - Iter: 271 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.57s, S:0.57s, D:0.16s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6031 | Optimal%: 0.00% | delta_x_norm: 0.0048
+2025-09-06 18:33:20 - BendersSolver - INFO - Iter: 272 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.35s | (M:0.05s, W:0.03s, A:1.57s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5082 | Optimal%: 0.00% | delta_x_norm: 0.0068
+2025-09-06 18:33:23 - BendersSolver - INFO - Iter: 273 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.45s | (M:0.06s, W:0.03s, A:1.57s, S:0.65s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5489 | Optimal%: 0.00% | delta_x_norm: 0.0112
+2025-09-06 18:33:25 - BendersSolver - INFO - Iter: 274 | Success: N | FCD: -4.1714 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.39s | (M:0.06s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4196 | Optimal%: 0.00% | delta_x_norm: 0.0223
+2025-09-06 18:33:27 - BendersSolver - INFO - Iter: 275 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.32s | (M:0.06s, W:0.03s, A:1.57s, S:0.53s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5068 | Optimal%: 0.00% | delta_x_norm: 0.0095
+2025-09-06 18:33:30 - BendersSolver - INFO - Iter: 276 | Success: Y | FCD: 0.6679 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.36s | (M:0.06s, W:0.03s, A:1.57s, S:0.55s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4689 | Optimal%: 0.00% | delta_x_norm: 0.0187
+2025-09-06 18:33:32 - BendersSolver - INFO - Iter: 277 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: N | TimeIter: 2.41s | (M:0.06s, W:0.03s, A:1.58s, S:0.60s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5102 | Optimal%: 0.00% | delta_x_norm: 0.0388
+2025-09-06 18:33:34 - BendersSolver - INFO - Iter: 278 | Success: N | FCD: -1.9377 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.36s | (M:0.06s, W:0.03s, A:1.58s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5071 | Optimal%: 0.00% | delta_x_norm: 0.0733
+2025-09-06 18:33:37 - BendersSolver - INFO - Iter: 279 | Success: Y | FCD: 0.9517 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 3.20e+01 | CutAdded: Y | TimeIter: 2.49s | (M:0.06s, W:0.03s, A:1.58s, S:0.66s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5259 | Optimal%: 0.00% | delta_x_norm: 0.0362
+2025-09-06 18:33:39 - BendersSolver - INFO - Iter: 280 | Success: N | FCD: 0.2645 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 6.40e+01 | CutAdded: Y | TimeIter: 2.36s | (M:0.05s, W:0.03s, A:1.58s, S:0.56s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5865 | Optimal%: 0.00% | delta_x_norm: 0.0719
+2025-09-06 18:33:42 - BendersSolver - INFO - Iter: 281 | Success: N | FCD: -0.3673 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: Y | TimeIter: 2.40s | (M:0.06s, W:0.03s, A:1.57s, S:0.59s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5010 | Optimal%: 0.00% | delta_x_norm: 0.0427
+2025-09-06 18:33:44 - BendersSolver - INFO - Iter: 282 | Success: N | FCD: 0.2544 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.43s | (M:0.06s, W:0.03s, A:1.58s, S:0.62s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5071 | Optimal%: 0.00% | delta_x_norm: 0.0228
+2025-09-06 18:33:46 - BendersSolver - INFO - Iter: 283 | Success: N | FCD: -0.2305 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.58s, S:0.60s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5226 | Optimal%: 0.00% | delta_x_norm: 0.0257
+2025-09-06 18:33:49 - BendersSolver - INFO - Iter: 284 | Success: N | FCD: -0.3339 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.58s, S:0.62s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5206 | Optimal%: 0.00% | delta_x_norm: 0.0145
+2025-09-06 18:33:51 - BendersSolver - INFO - Iter: 285 | Success: N | FCD: -0.2143 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.06s, W:0.03s, A:1.57s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5288 | Optimal%: 0.00% | delta_x_norm: 0.0120
+2025-09-06 18:33:54 - BendersSolver - INFO - Iter: 286 | Success: N | FCD: 0.0369 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 4.10e+03 | CutAdded: Y | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.57s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4915 | Optimal%: 0.00% | delta_x_norm: 0.0090
+2025-09-06 18:33:56 - BendersSolver - INFO - Iter: 287 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: N | TimeIter: 2.43s | (M:0.04s, W:0.03s, A:1.57s, S:0.64s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5921 | Optimal%: 0.00% | delta_x_norm: 0.0050
+2025-09-06 18:33:58 - BendersSolver - INFO - Iter: 288 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.37s | (M:0.05s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5684 | Optimal%: 0.00% | delta_x_norm: 0.0081
+2025-09-06 18:34:01 - BendersSolver - INFO - Iter: 289 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.43s | (M:0.05s, W:0.03s, A:1.57s, S:0.63s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5917 | Optimal%: 0.00% | delta_x_norm: 0.0141
+2025-09-06 18:34:03 - BendersSolver - INFO - Iter: 290 | Success: N | FCD: -1.6523 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.45s | (M:0.05s, W:0.03s, A:1.58s, S:0.65s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4849 | Optimal%: 0.00% | delta_x_norm: 0.0190
+2025-09-06 18:34:06 - BendersSolver - INFO - Iter: 291 | Success: N | FCD: -0.0005 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.05e+03 | CutAdded: Y | TimeIter: 2.35s | (M:0.04s, W:0.03s, A:1.58s, S:0.57s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5427 | Optimal%: 0.00% | delta_x_norm: 0.0061
+2025-09-06 18:34:08 - BendersSolver - INFO - Iter: 292 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: N | TimeIter: 2.34s | (M:0.05s, W:0.03s, A:1.57s, S:0.55s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.6281 | Optimal%: 0.00% | delta_x_norm: 0.0043
+2025-09-06 18:34:10 - BendersSolver - INFO - Iter: 293 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.48s | (M:0.05s, W:0.03s, A:1.58s, S:0.67s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5006 | Optimal%: 0.00% | delta_x_norm: 0.0051
+2025-09-06 18:34:13 - BendersSolver - INFO - Iter: 294 | Success: N | FCD: -2.0098 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.02e+03 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.57s, S:0.58s, D:0.14s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4522 | Optimal%: 0.00% | delta_x_norm: 0.0094
+2025-09-06 18:34:15 - BendersSolver - INFO - Iter: 295 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: N | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.57s, S:0.59s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5409 | Optimal%: 0.00% | delta_x_norm: 0.0047
+2025-09-06 18:34:18 - BendersSolver - INFO - Iter: 296 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.58s, S:0.57s, D:0.14s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5001 | Optimal%: 0.00% | delta_x_norm: 0.0063
+2025-09-06 18:34:20 - BendersSolver - INFO - Iter: 297 | Success: N | FCD: -1.9780 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 5.12e+02 | CutAdded: Y | TimeIter: 2.35s | (M:0.05s, W:0.03s, A:1.58s, S:0.55s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4479 | Optimal%: 0.00% | delta_x_norm: 0.0119
+2025-09-06 18:34:22 - BendersSolver - INFO - Iter: 298 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: N | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.57s, S:0.58s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4716 | Optimal%: 0.00% | delta_x_norm: 0.0047
+2025-09-06 18:34:25 - BendersSolver - INFO - Iter: 299 | Success: Y | FCD: 1.0000 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 1.28e+02 | CutAdded: N | TimeIter: 2.40s | (M:0.05s, W:0.03s, A:1.58s, S:0.60s, D:0.13s, C:0.00s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.5026 | Optimal%: 0.00% | delta_x_norm: 0.0093
+2025-09-06 18:34:27 - BendersSolver - INFO - Iter: 300 | Success: N | FCD: -1.0869 | CostMaster: 2.5417e+05 | CostArgmax: 2.5417e+05 | Rho: 2.56e+02 | CutAdded: Y | TimeIter: 2.38s | (M:0.05s, W:0.03s, A:1.58s, S:0.58s, D:0.13s, C:0.01s) | ArgmaxNumPi: 200000 | LPScenarios: 10000 | CoverageFraction: 0.4615 | Optimal%: 0.00% | delta_x_norm: 0.0185
+2025-09-06 18:34:27 - BendersSolver - INFO - Reached maximum iterations.
+2025-09-06 18:34:27 - BendersSolver - INFO - --- Benders Decomposition Loop Finished ---
+2025-09-06 18:34:27 - BendersSolver - INFO - --- Starting Solution Validation ---
+2025-09-06 18:34:27 - BendersSolver - INFO - Validating incumbent solution using control variate method...
+2025-09-06 18:34:27 - BendersSolver - INFO - Configuration: N1=200,000 LP solves, N2=10,000,000 GPU evaluations, 95.0% confidence
+2025-09-06 18:34:27 - src.control_variate_validator - INFO - Random seed set to 123456 for reproducible results
+2025-09-06 18:34:27 - src.control_variate_validator - INFO - Starting control variate validation with N1=200000, N2=10000000, confidence=0.95
+2025-09-06 18:34:27 - src.control_variate_validator - INFO - Generating independent scenario samples...
+2025-09-06 18:34:36 - src.control_variate_validator - INFO - Computing control variate estimates using 10000000 scenarios...
+2025-09-06 18:34:36 - src.control_variate_validator - INFO - N2=10000000 exceeds MAX_OMEGA=1000000. Using batched processing for large sample.
+2025-09-06 18:34:36 - src.control_variate_validator - INFO - Processing 10000000 scenarios in batches of 1000000
+2025-09-06 18:34:49 - src.argmax_operation - INFO - Disabled TF32
+2025-09-06 18:34:50 - src.control_variate_validator - INFO - Computing exact LP values using 200000 scenarios...
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Computing correction term and final estimate...
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Monte Carlo statistics from exact LP values:
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Mean: 200996.303888
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Standard deviation: 10286.810301
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Sample size: 200000
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Standard error: 23.002007
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Traditional MC CI (95%): [200951.220510, 201041.387267]
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Traditional MC CI width: 90.166757
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Difference statistics:
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Min difference: -0.009841
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Max difference: 5355.304363
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Mean difference (Δ): 241.987247
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Std of differences: 259.621130
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Sample size for correction: 200000
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Q standard deviation: 10286.810301
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   D standard deviation: 259.621130
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Validation complete in 31.28s. Second-stage value function E[Q(x,ω)]: 201050.7600
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Second-stage CI (95.0%): [201044.3367, 201057.1834]
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Second-stage CI width: 12.8467
+2025-09-06 18:34:58 - src.control_variate_validator - INFO - Timing breakdown:
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Scenario generation: 9.20s (29.4%)
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   GPU computation: 13.41s (42.9%)
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   LP computation: 8.66s (27.7%)
+2025-09-06 18:34:58 - src.control_variate_validator - INFO -   Other (correction & stats): 0.00s (0.0%)
+2025-09-06 18:34:58 - BendersSolver - INFO - Validation completed successfully in 31.28s
+2025-09-06 18:34:58 - BendersSolver - INFO - Expected total cost (c^T x + E[Q(x,ω)]): 254339.906799 [254333.483449, 254346.330148]
+2025-09-06 18:34:58 - BendersSolver - INFO - Total cost CI width: 12.846698
+2025-09-06 18:34:58 - BendersSolver - INFO - Detailed validation results written to: logs/validation_unknown_20250906_183458.log
+2025-09-06 18:34:58 - BendersSolver - INFO - BendersSolver cleanup called.

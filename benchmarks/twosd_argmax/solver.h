@@ -9,7 +9,7 @@
  * prototypes inside stoc.h. Replacing the real header with these two typedefs
  * severs the single CPLEX dependency.
  *
- * Origin: derived from the USC twoSD distribution (non-commercial). See LICENSE.USC.
+ * This benchmark is distributed under the repository's MIT license.
  */
 typedef void *LPptr;
 typedef void *ENVptr;

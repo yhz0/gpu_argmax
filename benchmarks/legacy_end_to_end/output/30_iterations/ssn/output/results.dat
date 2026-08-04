@@ -1,0 +1,480 @@
+====================================================================================================================================
+Stage optimization problem for given input s_t = (x_t, omega_t) is in the following form : 
+
+				 h_t(s_t) = c_t*x_t + min d_t*u_t
+				                      s.t. D_t u_t = b_t - C_t x_t,
+
+with the following linear dynamics: x_{t+} = a_{t+} + A_{t+}x_t + B_{t+}u_t.
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+====================================================================================================================================
+-------------------------------------------------------- Problem Information -------------------------------------------------------
+====================================================================================================================================
+Problem                            : ssn
+Number of stages                   : 2
+------------------------------------------------------------------------------------------------------------------------------------
+Stage 0
+Number of decision variables (u_t) = 89		(Continuous = 89	Integer = 0	Binary = 0)
+Number of constraints              = 1
+Number of random variables (omega) = 0
+------------------------------------------------------------------------------------------------------------------------------------
+Stage 1
+Number of decision variables (u_t) = 706		(Continuous = 706	Integer = 0	Binary = 0)
+Number of constraints              = 175
+Number of random variables (omega) = 86		(a_t = 0; b_t = 86; c_t = 0; d_t = 0; A_t = 0; B_t = 0; C_t = 0; D_t = 0)
+====================================================================================================================================
+
+====================================================================================================================================
+Replication-1
+
+--------------------------------------- Problem Information ----------------------------------------
+
+Problem                                : TIME1
+First Stage Rows                       : 1
+First Stage Columns                    : 89
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1627
+Lower bound estimate                   : 9.854022
+Total time                             : 24.812163
+Total time to solve master             : 10.035251
+Total time to solve subproblems        : 1.151518
+Total time in argmax procedure         : 12.890041
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-2
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 2055
+Lower bound estimate                   : 9.876021
+Total time                             : 45.652863
+Total time to solve master             : 13.459475
+Total time to solve subproblems        : 1.445024
+Total time in argmax procedure         : 29.768426
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-3
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1621
+Lower bound estimate                   : 10.032600
+Total time                             : 26.244591
+Total time to solve master             : 10.145642
+Total time to solve subproblems        : 1.125987
+Total time in argmax procedure         : 14.236135
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-4
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1729
+Lower bound estimate                   : 9.118748
+Total time                             : 30.002770
+Total time to solve master             : 11.045574
+Total time to solve subproblems        : 1.237216
+Total time in argmax procedure         : 16.884670
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-5
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1236
+Lower bound estimate                   : 10.210027
+Total time                             : 15.790188
+Total time to solve master             : 7.463194
+Total time to solve subproblems        : 0.880921
+Total time in argmax procedure         : 6.915154
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-6
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1408
+Lower bound estimate                   : 9.681627
+Total time                             : 19.307658
+Total time to solve master             : 8.623556
+Total time to solve subproblems        : 0.982486
+Total time in argmax procedure         : 9.017396
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-7
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1662
+Lower bound estimate                   : 9.131630
+Total time                             : 28.000940
+Total time to solve master             : 10.431732
+Total time to solve subproblems        : 1.182434
+Total time in argmax procedure         : 15.552283
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-8
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1645
+Lower bound estimate                   : 9.583575
+Total time                             : 26.579945
+Total time to solve master             : 10.296829
+Total time to solve subproblems        : 1.168702
+Total time in argmax procedure         : 14.287278
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-9
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1327
+Lower bound estimate                   : 9.120054
+Total time                             : 17.794794
+Total time to solve master             : 8.027540
+Total time to solve subproblems        : 0.924100
+Total time in argmax procedure         : 8.265251
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-10
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1871
+Lower bound estimate                   : 9.944504
+Total time                             : 35.148060
+Total time to solve master             : 11.793203
+Total time to solve subproblems        : 1.342975
+Total time in argmax procedure         : 21.134510
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-11
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1247
+Lower bound estimate                   : 8.299524
+Total time                             : 15.627033
+Total time to solve master             : 7.562576
+Total time to solve subproblems        : 0.887968
+Total time in argmax procedure         : 6.613528
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-12
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1581
+Lower bound estimate                   : 10.471152
+Total time                             : 25.250433
+Total time to solve master             : 9.794946
+Total time to solve subproblems        : 1.141120
+Total time in argmax procedure         : 13.601388
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-13
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1697
+Lower bound estimate                   : 10.276831
+Total time                             : 29.048575
+Total time to solve master             : 10.676295
+Total time to solve subproblems        : 1.214204
+Total time in argmax procedure         : 16.380763
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-14
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1905
+Lower bound estimate                   : 10.036359
+Total time                             : 35.462622
+Total time to solve master             : 12.316224
+Total time to solve subproblems        : 1.321108
+Total time in argmax procedure         : 20.798934
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-15
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1434
+Lower bound estimate                   : 9.599295
+Total time                             : 20.638871
+Total time to solve master             : 8.840055
+Total time to solve subproblems        : 1.006837
+Total time in argmax procedure         : 10.157064
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-16
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1832
+Lower bound estimate                   : 9.596205
+Total time                             : 35.447302
+Total time to solve master             : 11.191750
+Total time to solve subproblems        : 1.287684
+Total time in argmax procedure         : 22.081835
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-17
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 2159
+Lower bound estimate                   : 10.047157
+Total time                             : 54.243201
+Total time to solve master             : 13.377757
+Total time to solve subproblems        : 1.504333
+Total time in argmax procedure         : 38.325795
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-18
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 2049
+Lower bound estimate                   : 9.868807
+Total time                             : 46.118016
+Total time to solve master             : 13.419019
+Total time to solve subproblems        : 1.436295
+Total time in argmax procedure         : 30.275284
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-19
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 2037
+Lower bound estimate                   : 9.635538
+Total time                             : 46.694136
+Total time to solve master             : 13.399031
+Total time to solve subproblems        : 1.449462
+Total time in argmax procedure         : 30.825356
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-20
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1603
+Lower bound estimate                   : 10.089575
+Total time                             : 24.843066
+Total time to solve master             : 10.027800
+Total time to solve subproblems        : 1.125867
+Total time in argmax procedure         : 12.931054
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-21
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1656
+Lower bound estimate                   : 9.125532
+Total time                             : 27.244259
+Total time to solve master             : 10.315653
+Total time to solve subproblems        : 1.172872
+Total time in argmax procedure         : 14.962998
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-22
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 2188
+Lower bound estimate                   : 9.525539
+Total time                             : 50.678242
+Total time to solve master             : 14.260964
+Total time to solve subproblems        : 1.564479
+Total time in argmax procedure         : 33.792790
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-23
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1316
+Lower bound estimate                   : 8.984722
+Total time                             : 17.543544
+Total time to solve master             : 7.996901
+Total time to solve subproblems        : 0.938379
+Total time in argmax procedure         : 8.033641
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-24
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1456
+Lower bound estimate                   : 10.054836
+Total time                             : 22.414319
+Total time to solve master             : 9.059614
+Total time to solve subproblems        : 1.037588
+Total time in argmax procedure         : 11.598337
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-25
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 872
+Lower bound estimate                   : 10.536634
+Total time                             : 8.800190
+Total time to solve master             : 5.135172
+Total time to solve subproblems        : 0.630939
+Total time in argmax procedure         : 2.675078
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-26
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1491
+Lower bound estimate                   : 10.182542
+Total time                             : 21.295176
+Total time to solve master             : 9.212241
+Total time to solve subproblems        : 1.047179
+Total time in argmax procedure         : 10.338624
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-27
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1514
+Lower bound estimate                   : 9.802848
+Total time                             : 28.016788
+Total time to solve master             : 9.616799
+Total time to solve subproblems        : 1.096009
+Total time in argmax procedure         : 16.549103
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-28
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1784
+Lower bound estimate                   : 9.431730
+Total time                             : 31.122011
+Total time to solve master             : 10.771783
+Total time to solve subproblems        : 1.233250
+Total time in argmax procedure         : 18.296363
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-29
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 2128
+Lower bound estimate                   : 9.355206
+Total time                             : 47.461867
+Total time to solve master             : 13.955755
+Total time to solve subproblems        : 1.502613
+Total time in argmax procedure         : 30.871247
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+Replication-30
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 1381
+Lower bound estimate                   : 9.233977
+Total time                             : 19.275126
+Total time to solve master             : 8.533670
+Total time to solve subproblems        : 0.972504
+Total time in argmax procedure         : 9.162013
+Total time in verifying optimality     : 0.000000
+
+====================================================================================================================================
+
+----------------------------------------- Compromise solution --------------------------------------
+
+
+====================================================================================================================================
+
+----------------------------------------- Compromise solution --------------------------------------
+
+Compromise lower bound estimate          : 51461.529820
+Compromise raw linear objective          : 282.700466304332
+Compromise quadratic contribution        : 51178.829353428744
+Compromise incumbent constant shift      : 0.000000000000
+Compromise normalized comparable LB      : 9.423348876811
+Compromise objective reconstruction error: -3.637978807092e-11
+Compromise equality residual             : 6.046274592109e-13
+
+-------------------------------------------- Evaluation --------------------------------------------
+
+Upper bound estimate                   : 9.964470
+Error in estimation                    : 0.008393
+Confidence interval at 95%             : [9.922655, 10.006285]
+Number of observations                 : 502234
+Compromise validation wall time (seconds): 78.440894
+
+Wall-clock optimization phase (seconds)   : 784.326882
+Wall-clock validation phase (seconds)     : 78.440894

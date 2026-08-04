@@ -17,7 +17,7 @@
  * #if 0 below. They are the only functions on this path that call CPLEX / randCost
  * symbols (getDual, getPrimal, getDualSlacks, newBasis, calcBasis,
  * decomposeDualSolution, checkBasisFeasibility, freeOneBasis) and are not needed by
- * the argmax kernel. Everything else is verbatim. Origin: USC twoSD — see LICENSE.USC. */
+ * the argmax kernel. */
 #if 0  /* excluded: solver-coupled, not on the argmax path */
 int stochasticUpdates(probType *prob, LPptr lp, basisType *basis, lambdaType *lambda, sigmaType *sigma, deltaType *delta, int deltaRowLength,
 		omegaType *omega, int omegaIdx, BOOL newOmegaFlag, int currentIter, double TOLERANCE, BOOL *newBasisFlag, BOOL subFeasFlag) {

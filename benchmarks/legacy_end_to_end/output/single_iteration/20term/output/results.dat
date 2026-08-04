@@ -1,0 +1,56 @@
+====================================================================================================================================
+Stage optimization problem for given input s_t = (x_t, omega_t) is in the following form : 
+
+				 h_t(s_t) = c_t*x_t + min d_t*u_t
+				                      s.t. D_t u_t = b_t - C_t x_t,
+
+with the following linear dynamics: x_{t+} = a_{t+} + A_{t+}x_t + B_{t+}u_t.
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+====================================================================================================================================
+-------------------------------------------------------- Problem Information -------------------------------------------------------
+====================================================================================================================================
+Problem                            : 20
+Number of stages                   : 2
+------------------------------------------------------------------------------------------------------------------------------------
+Stage 0
+Number of decision variables (u_t) = 63		(Continuous = 63	Integer = 0	Binary = 0)
+Number of constraints              = 3
+Number of random variables (omega) = 0
+------------------------------------------------------------------------------------------------------------------------------------
+Stage 1
+Number of decision variables (u_t) = 764		(Continuous = 764	Integer = 0	Binary = 0)
+Number of constraints              = 124
+Number of random variables (omega) = 40		(a_t = 0; b_t = 40; c_t = 0; d_t = 0; A_t = 0; B_t = 0; C_t = 0; D_t = 0)
+====================================================================================================================================
+
+====================================================================================================================================
+Replication-1
+
+--------------------------------------- Problem Information ----------------------------------------
+
+Problem                                : TIME1
+First Stage Rows                       : 3
+First Stage Columns                    : 63
+
+------------------------------------------- Optimization -------------------------------------------
+
+Algorithm                              : Two-stage Stochastic Decomposition
+Number of iterations                   : 323
+Lower bound estimate                   : 253475.235739
+Total time                             : 2.771688
+Total time to solve master             : 1.595651
+Total time to solve subproblems        : 0.388225
+Total time in argmax procedure         : 0.717168
+Total time in verifying optimality     : 0.000000
+
+-------------------------------------------- Evaluation --------------------------------------------
+
+Upper bound estimate                   : 254761.919735
+Error in estimation                    : 0.006631
+Confidence interval at 95%             : [253917.242867, 255606.596602]
+Number of observations                 : 436
+
+Wall-clock optimization phase (seconds)   : 2.309023
+Wall-clock validation phase (seconds)     : 0.093524

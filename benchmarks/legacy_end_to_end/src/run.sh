@@ -1,0 +1,1 @@
+./twoSD ssn ./spInput/ ./spOutput/
