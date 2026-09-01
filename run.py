@@ -28,9 +28,9 @@ def main():
     parser_build_saa.add_argument("--num-threads", type=int, help="Number of threads for Gurobi.")
 
 
-    # Incumbent Benders subcommand
-    parser_incumbent_benders = subparsers.add_parser("incumbent_benders", help="Run the Benders solver with incumbent strategy.")
-    parser_incumbent_benders.add_argument("--config", type=str, required=True, help="Path to a YAML configuration file.")
+    # Simplified SD subcommand
+    parser_simplified_sd = subparsers.add_parser("simplified_sd", help="Run the simplified SD solver.")
+    parser_simplified_sd.add_argument("--config", type=str, required=True, help="Path to a YAML configuration file.")
 
     # SMPS reader subcommand
     parser_smps_reader = subparsers.add_parser("smps_reader", help="Run the SMPS reader script.")
@@ -54,7 +54,7 @@ def main():
             num_threads=args.num_threads
         )
         builder.run_pipeline(solve_model=True, save_hdf5=True, hdf5_filepath=f"{os.path.basename(args.core_file).split('.')[0]}_{args.num_scenarios}scen_results.h5")
-    elif args.command == "incumbent_benders":
+    elif args.command == "simplified_sd":
         from scripts.run_incumbent_benders_solver import BendersSolver
         
         config = ConfigLoader.load_yaml_config(args.config)

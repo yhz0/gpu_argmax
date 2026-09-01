@@ -53,7 +53,7 @@ uv run python run.py build_saa \
   --sto-file "smps_data/$NAME/$NAME.sto" \
   --num-scenarios 100 --random-seed 42 --num-threads "$THREADS"
 
-uv run python run.py incumbent_benders \
+uv run python run.py simplified_sd \
   --config "configs/${NAME}_config.yaml"
 ```
 
@@ -126,7 +126,7 @@ the limits of comparing this legacy end-to-end procedure with GPU-SD.
 | Argmax scaling figure | `scripts/plotting/plot_scaling.py` with `--no-extrapolate` | `benchmarks/figures/table1_scaling.{pdf,png}` |
 | Matrix-alignment schematic | Static figure | Manuscript figure source |
 | Tables 2--3 | SMPS files; `run.py smps_reader` | Printed dimensions |
-| Tables 4--9 | `run.py incumbent_benders` above | `benchmarks/results/gpu_end_to_end_logs/` |
+| Tables 4--9 | `run.py simplified_sd` above | `benchmarks/results/gpu_end_to_end_logs/` |
 | SSN distribution figure | `eval_q_distribution.py`, then `plot_ssn_kde.py` | `benchmarks/figures/ssn_kde.png`; intermediate HDF5 generated on demand |
 | Appendix pool-size table | Pool-size command above | `benchmarks/results/pool_sweep_n25600_20260803.csv` |
 | Appendix legacy end-to-end table | Archived traditional-SD runs | `benchmarks/legacy_end_to_end/output/` |

@@ -148,7 +148,7 @@ Use positive capacities, batch sizes, worker counts, and sample counts. Keep
 5. Run the solver:
 
    ```sh
-   uv run python run.py incumbent_benders --config configs/<instance>_config.yaml
+   uv run python run.py simplified_sd --config configs/<instance>_config.yaml
    ```
 
 6. Inspect the iteration output, `<model>_incumbent.h5`, and, when validation
