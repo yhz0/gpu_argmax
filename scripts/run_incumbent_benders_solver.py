@@ -4,6 +4,7 @@ from typing import Optional, Tuple
 import numpy as np
 import scipy.linalg # Used in original script, ensure it's available
 import h5py # For loading initial basis
+from gurobipy import GRB
 import logging
 from pathlib import Path
 import sys
@@ -25,15 +26,20 @@ class BendersSolver:
     Orchestrates the Benders decomposition algorithm using a regularized master problem,
     a parallelized second-stage solver, and a GPU-accelerated argmax operation for cut selection.
     """
-    def __init__(self, config, logger_name='BendersSolver'):
+    def __init__(self, config, logger_name='BendersSolver', *,
+                 argmax_cls=ArgmaxOperation, scenario_file=None):
         """
         Initializes the BendersSolver with a configuration dictionary.
 
         Args:
             config (dict): A dictionary containing all the necessary parameters for the solver.
             logger_name (str): The name for the logger instance.
+            argmax_cls: Argmax implementation with the ArgmaxOperation interface.
+            scenario_file: Optional .npy array of fixed short RHS deviations.
         """
         self.config = config
+        self.argmax_cls = argmax_cls
+        self.scenario_file = scenario_file
         self.logger = logging.getLogger(logger_name)
 
         self.reader: SMPSReader = None
@@ -66,7 +72,7 @@ class BendersSolver:
         self.logger.info("SMPSReader loaded and data extracted.")
 
         # 2. Initialize ArgmaxOperation
-        self.argmax_op = ArgmaxOperation.from_smps_reader(
+        self.argmax_op = self.argmax_cls.from_smps_reader(
             reader=self.reader,
             MAX_PI=self.config['MAX_PI'],
             MAX_OMEGA=self.config['MAX_OMEGA'],
@@ -105,12 +111,18 @@ class BendersSolver:
         # 5. Generate Sample Pool (short_delta_r)
         # set seed for reproducibility
         np.random.seed(42)
-        sample_pool_rhs_realizations = self.reader.sample_stochastic_rhs_batch(
-            num_samples=self.config['NUM_SAMPLES_FOR_POOL']
-        )
-        self.short_delta_r = self.reader.get_short_delta_r(sample_pool_rhs_realizations)
-        self.argmax_op.add_scenarios(self.short_delta_r) 
-        self.logger.info(f"Sample pool of {self.short_delta_r.shape[0]} scenarios (short_delta_r) generated and added to ArgmaxOperation.")
+        count = self.config['NUM_SAMPLES_FOR_POOL']
+        if self.scenario_file is None:
+            sample = self.reader.sample_stochastic_rhs_batch(num_samples=count)
+            self.short_delta_r = self.reader.get_short_delta_r(sample)
+        else:
+            self.short_delta_r = np.load(self.scenario_file, allow_pickle=False)
+            if (self.short_delta_r.shape != (count, self.argmax_op.R_SPARSE_LEN)
+                    or count > self.argmax_op.MAX_OMEGA
+                    or not np.isfinite(self.short_delta_r).all()):
+                raise ValueError("Invalid fixed scenario array or insufficient pool capacity")
+        self.argmax_op.add_scenarios(self.short_delta_r)
+        self.logger.info("Added %d scenarios to ArgmaxOperation.", count)
 
         # 6. Load Initial Basis and x_init from input HDF5
         h5_path = self.config['input_h5_basis_file']
@@ -529,6 +541,7 @@ class BendersSolver:
         
         self.logger.info("--- Starting Benders Decomposition Loop (Incumbent Strategy) ---")
         max_iterations = self.config['max_iterations']
+        last_regularized_objective = None
 
         for iter_count in range(1, max_iterations + 1):
             iter_time_start = time.time()
@@ -536,7 +549,7 @@ class BendersSolver:
             # 1. Solve Master Problem
             x_candidate, master_total_obj_candidate, master_status, master_time = self._solve_master_problem()
             
-            if master_status != 2:
+            if master_status != GRB.OPTIMAL:
                 self.logger.error(f"Iteration {iter_count}: Master problem solve failed with status {master_status}. Stopping.")
                 break
             
@@ -681,13 +694,25 @@ class BendersSolver:
             self._log_iteration_data(iteration_metrics)
 
             if iter_count == max_iterations:
+                last_regularized_objective = cost_from_master
                 self.logger.info("Reached maximum iterations.")
 
         self.logger.info("--- Benders Decomposition Loop Finished ---")
 
+        incumbent_model_value = None
+        if last_regularized_objective is not None:
+            # Include the last cut update. No proximal term and no further master solve.
+            value = float(self.master_problem.calculate_estimated_objective(self.x_incumbent))
+            if np.isfinite(value):
+                incumbent_model_value = value
+                self.logger.info("Final model value at incumbent (no proximal term): %.17g",
+                                 incumbent_model_value)
+            else:
+                self.logger.error("No finite final model value at incumbent (%s).", value)
+
         # Persist the final incumbent x̄ so downstream tools can reuse it
         # (e.g. scripts/eval_q_distribution.py for the Figure 2 SSN KDE).
-        self._save_incumbent()
+        self._save_incumbent(last_regularized_objective, incumbent_model_value)
 
         # Validate the incumbent solution
         if self.config.get('enable_validation', True):
@@ -695,7 +720,7 @@ class BendersSolver:
 
         self.cleanup()
 
-    def _save_incumbent(self):
+    def _save_incumbent(self, last_regularized_objective=None, incumbent_model_value=None):
         """Persist the final incumbent x̄ to HDF5.
 
         Reuses the same dataset path build_saa.py writes (``/solution/primal/x``) so the
@@ -716,6 +741,18 @@ class BendersSolver:
                 dset.attrs['problem_name'] = problem_name
                 dset.attrs['source'] = 'incumbent_benders'
                 dset.attrs['num_vars'] = x.shape[0]
+                if last_regularized_objective is not None:
+                    master = hf.create_group('master')
+                    # CostMaster is at the last candidate, before the last cut update.
+                    # The model value is at the incumbent, after it.
+                    master.attrs['last_regularized_objective'] = last_regularized_objective
+                    if incumbent_model_value is not None:
+                        master.attrs['incumbent_model_value'] = incumbent_model_value
+                    master.attrs['eta_lower_bound'] = self.master_problem.eta_lower_bound
+                    cuts = list(self.master_problem.stored_cuts.values())
+                    master.create_dataset('alpha', data=[cut['alpha_k'] for cut in cuts])
+                    beta = np.asarray([cut['beta_k'] for cut in cuts], dtype=np.float64)
+                    master.create_dataset('beta', data=beta.reshape(len(cuts), x.size))
             self.logger.info(f"Saved incumbent x̄ ({x.shape[0]} vars) to {out_path}")
         except Exception as e:
             self.logger.error(f"Failed to save incumbent to {out_path}: {e}", exc_info=True)
