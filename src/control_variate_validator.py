@@ -276,9 +276,6 @@ class ControlVariateValidator:
         
         if num_scenarios <= batch_size:
             # Single batch processing
-            # Disable TF32 for higher precision in validation
-            self.argmax_op._configure_tf32(False)
-            
             self.argmax_op.clear_scenarios()
             self.argmax_op.add_scenarios(short_delta_r_scenarios)
             _, scores = self.argmax_op.find_optimal_basis_fast(x, touch_lru=False)
