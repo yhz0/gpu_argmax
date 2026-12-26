@@ -184,6 +184,14 @@ class BendersSolver:
         self.master_problem.set_regularization_center(self.x_incumbent)
         
         x_next, master_total_obj_val, status_code = self.master_problem.solve()
+        for focus in (2, 3):
+            if status_code != GRB.SUBOPTIMAL:
+                break
+            if focus == 3:
+                self.rho = min(self.rho * 2, self.config['max_rho'])
+                self.master_problem.set_regularization_strength(self.rho)
+            self.master_problem.model.reset()
+            x_next, master_total_obj_val, status_code = self.master_problem.solve(NumericFocus=focus)
         solve_time = time.time() - start_time
         return x_next, master_total_obj_val, status_code, solve_time
 
